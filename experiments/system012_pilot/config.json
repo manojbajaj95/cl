@@ -1,0 +1,5 @@
+{
+ "dev": {"shock": 250, "group": ["n1052", "n4", "n1024"]},
+ "test": {"shock": 1000, "group": ["n1045", "n5", "n1251"]},
+ "params": {"theta_promote": 0.7, "theta_s2": 0.6, "tau_floor": 0.5, "rule_precision": 0.7}
+}

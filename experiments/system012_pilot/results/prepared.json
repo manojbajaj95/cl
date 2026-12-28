@@ -1,0 +1,3309 @@
+{
+ "taxonomy": {
+  "n1003": "Boys' T-Shirts: Short-sleeve, sleeveless, plain or printed T-shirts for boys, including multipacks, round-neck casual tops, and character or game-themed shirts.",
+  "n1010": "Bracelets: Wrist-worn jewelry and accessories, including beaded, charm, cuff, bangle, leather, metal, gemstone, spiritual, and novelty styles for men and women.",
+  "n1017": "Men's Casual Trousers: Men's casual pants including chinos, cargos, and slim or straight-fit trousers in various colors, sizes, and materials.",
+  "n1024": "Men's Casual Shirts: Everyday button-up shirts for men in solid, checkered, printed, floral and textured styles, in slim or regular fits, long or short sleeves, cotton or denim, across sizes and brands.",
+  "n1040": "Sunglasses: Eyewear with tinted, polarised or mirrored lenses for UV and glare protection, including aviator, wayfarer, round, square, wrap and rectangular styles, some with bifocal or clip-on lenses.",
+  "n1041": "Garden Seeds & Live Plants: Packets of flower, vegetable, herb, fruit and tree seeds, plus a few potted live plants, for home gardens, balconies, terraces and indoor growing.",
+  "n1045": "Mobile Phone Back Covers & Cases: Protective and decorative back covers for smartphones and tablets, including hard polycarbonate shells, soft TPU, shockproof bumpers, ring/kick stands, leather finishes, and printed designer artwork.",
+  "n1049": "Women's T-Shirts: Short- and long-sleeve tees and tops for women, including plain, striped, and graphic-printed styles from brands and fashion labels, in sizes and colors from casual to fitness wear.",
+  "n1052": "Women's Sarees: Traditional Indian women's draped garment, typically a long fabric length worn with a blouse, offered in silk, cotton, linen, chiffon, and blends, often with unstitched or running blouse piece.",
+  "n1058": "Women's Leggings: Close-fitting stretch legwear for women, including ankle-length, full-length, capri, churidar, jeggings, and compression or sports styles made from cotton, lycra, or blends.",
+  "n1072": "Sling and Crossbody Bags: Small to medium bags worn across the body or over the shoulder, including PU/leather, canvas, printed, chain, embroidered, and casual or party styles for women, girls, and kids.",
+  "n1084": "Bedsheets and Pillow Cover Sets: Bed linens for single, double, queen and king beds, including cotton, polycotton, microfiber, chenille and synthetic bedsheets, often sold with matching pillow covers.",
+  "n11": "Printed & Personalized Coffee Mugs: Ceramic or insulated mugs with printed names, birthdays, jokes, characters, or themes; used as gifts or everyday drinkware.",
+  "n110": "Party Balloons & Balloon Decoration Supplies: Latex and foil balloons, number and letter balloons, balloon garland kits, ribbons, banners, and themed decoration combos for birthdays, anniversaries, weddings, showers, and other parties.",
+  "n1163": "Laptop Batteries: Replacement and OEM batteries for laptops, including CMOS batteries, identified by brand, model, voltage, capacity, and part numbers.",
+  "n1164": "LED Bulbs & Lighting Components: LED bulbs (B22/E27/E14, cool/warm white), LED beads/chips, socket adapters, MCPCBs, photosensors, and related indoor/outdoor LED lighting parts.",
+  "n117": "Decorative Wall Art & Paintings: Framed or unframed wall paintings, canvas prints, posters, and traditional or modern art pieces for home, office, and living-room decor.",
+  "n1171": "Men's Briefs: Close-fitting men's underwear with a brief cut: low-rise, legless, often cotton or modal, in solids, prints, multipacks, and sizes; some listings include related boxer briefs or thongs.",
+  "n1186": "Women's Sandals: Open footwear for women with straps, slides, wedges, flats, block heels, or kitten heels, in leather, synthetic, or textile, for casual, formal, work, or ethnic wear.",
+  "n1194": "Women's Tops: Casual and fashion tops for women, including crop tops, blouses, kaftans, spaghetti tops, printed, striped, plain, fitted or regular-fit styles in cotton, modal, georgette, crepe, velvet and blends.",
+  "n1209": "Men's Track Pants & Joggers: Casual and active men's lower-body wear such as track pants, joggers, sweatpants, and running or yoga trousers, typically in cotton blends or synthetic fabrics, sold in various fits, colors and sizes.",
+  "n1213": "Men's Polo T-Shirts: Men's collared polo-neck shirts and t-shirts, typically solid or plain, in regular, slim or loose fits and half sleeves, across sizes and colors.",
+  "n1251": "Women's Kurtas & Kurtis: Women's kurtas and kurtis, including straight, A-line, Anarkali and wrap styles in cotton, crepe, rayon, silk or georgette; printed or solid; sometimes with palazzo and dupatta.",
+  "n1254": "Men's Formal Shirts: Adult men's button-up dress shirts in solid, striped, checkered, printed, and jacquard patterns, in regular or slim fit, long or half sleeves, cotton or blends, with collar types including mandarin and Chinese collar.",
+  "n1287": "Hindu Puja and Devotional Items: Idols, dresses, crowns, thalis, diyas, yantras, rudraksha malas, chowkis, incense and spiritual healing tools used for Hindu worship, festivals, prayer and meditation.",
+  "n1295": "Mobile Phone Cases & Covers: Protective and decorative cases for mobile phones, including flip covers, folio/wallet cases, hard back shells, and soft TPU covers, often with kickstands, card slots, magnetic closures, or printed designs.",
+  "n1296": "Loose Gemstones & Crystals: Natural loose gemstones, certified astrological stones, rough crystals, clusters, and crystal combos\u2014including opal, sapphire, quartz, turquoise, agate, pearl, obsidian, and similar collectible or healing stones.",
+  "n1313": "Women's Nightwear: Sleepwear for women and girls, including cotton, satin, printed, maternity, and long or short nighties; night gowns, nightdresses, kaftans, and coordinated night suits or robe sets.",
+  "n1348": "Laptop Skins and Decals: Vinyl wraps, decal stickers, skins and protective covers applied to laptop lids or bodies for personalization and scratch protection.",
+  "n1358": "Women's Saree Blouses: Readymade or stitched women's blouses worn with sarees or lehengas, including padded, non-padded, sleeveless, stretchable, embroidered, printed, and various fabric, color, and size options.",
+  "n1409": "Men's Formal Shoes: Leather, suede or synthetic dress shoes for men \u2014 oxfords, derbies, lace-ups, slip-ons, moccasins and Chelsea boots in black, brown, tan and other colors, sized by UK/EU/US numbers.",
+  "n1454": "Backpacks: Wearable bags carried on the back for school, work, travel, hiking, or fashion, including laptop backpacks, rucksacks, daypacks, mini backpacks, and backpack purses.",
+  "n1486": "Women's Salwar Suits: Women's Indian ethnic suit sets, including readymade or semi-stitched salwar suits, kurta-palazzo sets, and sets with dupattas, in fabrics such as cotton, rayon, georgette, and crepe.",
+  "n1538": "Sneakers: Casual and athletic-style shoes, including canvas, running, platform, and lifestyle sneakers for women, men, and unisex, sold in various colors and sizes.",
+  "n1563": "Women's Skirts: Clothing category for women's and girls' skirts, including flared, A-line, pencil, wrap, maxi, midi, mini, cotton, silk, party, office, casual, and skirt sets.",
+  "n1590": "Car Body Covers: Protective fabric covers designed to fit car exteriors, offering waterproof, dust, UV, scratch and heat protection; often elastic, triple-stitched, with mirror pockets or carry bags.",
+  "n1592": "Women's Jeans: Denim and denim-style trousers for women and girls, including skinny, slim, relaxed, straight and ankle-length fits, jeggings, plus-size and cargo styles, in stretch or rigid fabrics and varied colors.",
+  "n1687": "Girls' Dresses: Girls' and baby girls' dresses including frocks, gowns, skater, maxi, A-line, pinafore, and party or birthday dresses in varied fabrics, colors, and sizes.",
+  "n1724": "Women's Dresses: Clothing category for women's dresses in various styles and lengths, including maxi, midi, mini, A-line, bodycon, slip, skater, and casual or formal dresses.",
+  "n1922": "Baby and Girls' Dresses: Dresses and frocks for baby girls and girls, including A-line, maxi, skater, tutu, party and formal styles, often sized by age from newborn to teen.",
+  "n1971": "Two-Wheeler Body Covers: Protective water-resistant, dustproof covers for motorcycles, scooters, and bicycles, often model-specific and sometimes bundled with masks or storage bags.",
+  "n1988": "Plant Pots & Planters: Containers for growing plants: terracotta, ceramic, plastic and leather-finish pots, gamlas, hanging baskets and self-watering planters, sold singly or in sets, for indoor, balcony and garden use.",
+  "n204": "Reusable Water Bottles: Portable, refillable drink containers in stainless steel, copper, silicone, plastic or aluminium \u2014 insulated or single-walled flasks and shakers for water, hot and cold beverages at home, work, gym, school or travel.",
+  "n209": "Hair Shampoo: Bottled shampoos for cleansing hair and scalp, including moisturizing, strengthening, anti-dandruff, herbal, sulfate-free, kids, dry, and shampoo-conditioner formulas.",
+  "n216": "Lipstick: Solid, matte, glossy, or liquid lip color products applied to the lips for cosmetic color and finish, including bullet lipsticks, liquid lipsticks, and lip crayons, in single or multi-pack sets.",
+  "n22": "Rings: Finger rings worn as jewelry, including engagement and promise bands, gemstone and birthstone rings, signet rings, and fashion rings for men and women in gold, silver, and steel.",
+  "n2472": "Women's Shirts, Blouses & Tops: Women's shirts, blouses, and tops: button-down, polka-dot, striped, solid, embroidered, wrap, peplum, tunic; regular, slim, plus sizes; casual and formal; short, 3/4, and full sleeves.",
+  "n251": "Religious Idols & Spiritual Figurines: Handcrafted statues and showpieces of Hindu deities, Buddha, and spiritual symbols\u2014often in brass, resin, marble, crystal, or wood\u2014for puja, home mandir, decor, and gifting.",
+  "n255": "Shorts: Lower-body garments ending above the knee, including casual, athletic, swim, and printed styles for men, boys, and women.",
+  "n289": "Wristwatches: Analog, digital, and analog-digital watches worn on the wrist, including chronographs, sports watches, dress watches, and unisex or couples' styles.",
+  "n311": "Casual Slippers & Flip-Flops: Casual open or slip-on footwear for indoor/outdoor wear, including flip-flops, slides, house slippers, bathroom chappals, wedges, and comfort/health footwear, typically listed by size and color.",
+  "n324": "Carpets & Rugs: Floor coverings and runners\u2014woven, tufted or shag area rugs and carpets in wool, silk, cotton, velvet and chenille, including Persian-style, round, bedside, prayer (janamaz) and pooja mats for living rooms, bedrooms and halls.",
+  "n368": "Men's Loafers & Moccasins: Slip-on men's shoes in leather, suede, or synthetic materials, including loafers, moccasins, driving loafers, and loafer-style casual or formal footwear in various colors and sizes.",
+  "n374": "Screen Protectors & Guards: Adhesive tempered-glass or film covers for phone, tablet, and laptop screens, backs, and camera lenses, designed to prevent scratches, cracks, fingerprints, and glare.",
+  "n3780": "Women's Dupattas & Stoles: Long scarves worn with South Asian outfits, made from silk, cotton, chiffon, chanderi or net, often embroidered, printed, mirrored or woven; includes dupattas, chunnis and ethnic stoles.",
+  "n396": "Women's Bangles & Kadas: Rigid circular wrist ornaments sold singly or in sets, including glass, lac, metal, brass, silk-thread, bridal, and designer bangles and kadas for women and girls.",
+  "n4": "Assorted General Merchandise: A catch-all category for unrelated retail listings spanning electronics accessories, home goods, cleaning tools, stationery, textiles, industrial components, and miscellaneous personal names.",
+  "n40": "Men's Jeans: Denim bottoms for men in slim, skinny, straight, regular, relaxed or tapered fits, in blue, black and stonewashes; includes stretch denim, jogger-style jeans, and multi-packs, sold by waist and length sizes.",
+  "n413": "Wall Posters and Art Prints: Decorative printed wall art, including movie, gaming, anime, pop-culture, fine-art reproductions, maps, and framed or unframed paper posters in various sizes.",
+  "n427": "Women's Watches: Analog wristwatches for women and girls, with various dial colors, straps (leather, steel, magnetic, bracelet), and brands; often sold singly or in combo packs.",
+  "n439": "Mobile Phone Wall Chargers: Wall-power USB adapters and travel chargers for smartphones, including fast/Quick Charge models, single- and dual-port units, and bundles with micro-USB or USB-C cables.",
+  "n465": "Unstitched Dress Material & Salwar Suit Sets: Unstitched or semi-stitched fabric sets for women's ethnic wear, typically including kurta/top, bottom and dupatta fabric in cotton, georgette, chanderi, silk or Banarasi, sold for custom tailoring.",
+  "n5": "Graphic and Printed T-Shirts: Casual round-neck tees for men, women and unisex wear, featuring printed slogans, pop-culture and band art, sports, military and comic designs, plus plain solid-colour variants in various fits and sizes.",
+  "n507": "Smartwatch Bands, Cases & Smartwatches: Replacement silicone and sport straps, TPU bumper cases and screen protectors for Apple Watch, Galaxy, Fitbit and Amazfit, plus Bluetooth smartwatches with camera, SIM and call support.",
+  "n530": "In-Ear Headphones and Earphones: Earphones and earbuds worn in the ear: wired or Bluetooth, with or without microphone, including sports headsets, plus related accessories like ear tips and earbud cases.",
+  "n55": "Toys, Games & Collectibles: Action figures, dolls, building sets, miniature models, playsets, trading-card games, and educational toys for children and collectors.",
+  "n569": "RC Hobby Parts & Accessories: Replacement and upgrade components for radio-controlled cars, drones, planes, and boats: propellers, batteries, motors, ESCs, flight controllers, tires, chassis parts, and spare kits.",
+  "n582": "Women's Earrings: Earrings for women and girls, including studs, hoops, dangles, jhumkhas, chandbalis and clip-ons, in gold-plated, sterling silver, oxidized metal, bead, crystal, pearl and kundan styles.",
+  "n636": "Women's Handbags: Fashionable bags for women and girls, including shoulder bags, crossbody bags, satchels, purses, waist packs and fanny packs made from PU, faux leather, genuine leather, cotton or fabric.",
+  "n653": "Wall Clocks: Clocks designed to hang on walls, including analog quartz, digital LED and decorative designer styles, in round or rectangular shapes, used for homes, offices and gifts.",
+  "n700": "Canvas & Framed Wall Art: Gallery-wrapped, framed, or unframed canvas prints and paintings for home d\u00e9cor, including figurative, abstract, floral, religious, and landscape imagery.",
+  "n701": "Athletic Footwear & Insoles: Shoes for running, gym training, walking, track and field, and boxing, plus supportive gel insoles; includes men\u2019s and women\u2019s sneakers, runners, spikes, and comfort inserts.",
+  "n739": "Curtains: Fabric window, door, and long-door coverings, including eyelet, sheer, blackout, printed, net, and magnetic mesh screen curtains, sold singly or in sets.",
+  "n74": "Wall Decor: Decorative and functional items for walls, including tapestries, wall art, signs, shelves, grid panels, photo frames, dream catchers, religious wall hangings, and door hangers.",
+  "n748": "Men's Sandals & Flip-Flops: Open footwear for men: flip-flops, thong sandals, leather and suede sandals, sports/outdoor sandals, floaters, and orthopedic or diabetic sandals; excludes closed loafers, strollers, and half shoes.",
+  "n758": "Replacement Mobile Phone Batteries: Lithium-ion and compatible replacement batteries for smartphones such as Samsung, HTC, Huawei, Xiaomi/Redmi, Vivo, Sony, Motorola, Micromax, Alcatel, LYF and Celkon, specified by model and capacity.",
+  "n761": "Pendant Jewelry: Includes pendants, pendant necklaces, mangalsutra-style pieces, charm jewelry, and related gemstone, crystal, metal, or plated accessories for wear and gifting.",
+  "n773": "Women's Bras: Women's bras and bralettes: padded, non-padded, wired and wire-free, push-up, full coverage, T-shirt, bandeau and posture-support styles, in cotton or blends, single or multipacks.",
+  "n782": "Women\u2019s Casual Trousers & Pants: Everyday and smart-casual women\u2019s bottoms, including straight, skinny, relaxed, culotte, palazzo, capri, cargo, and pull-on styles in cotton, rayon, nylon, and blends.",
+  "n787": "Automotive Decals, Stickers & Vinyl Wraps: Self-adhesive decorative, protective, reflective, and emblem stickers or vinyl wrap sheets for cars, motorcycles, trucks, and bikes, applied to bodies, bumpers, hoods, tanks, windows, interiors, and tyres.",
+  "n800": "Facial Masks & Face Coverings: Includes cosmetic facial masks such as sheet, peel-off, gel, and overnight masks, plus wearable disposable, reusable, fashion, and protective face masks for the nose, mouth, or full face.",
+  "n803": "Earrings: Women\u2019s and girls\u2019 earrings, including studs, hoops, danglers, jhumkas, chandbalis, chandeliers, and fashion jewelry earrings in gold-plated, silver, oxidized, and stone-studded styles.",
+  "n804": "Women's Running Shoes: Footwear for women and girls designed for running, jogging, walking, gym, and casual sport, including lightweight, cushioned, knitted, and fashion sneakers. Excludes apparel such as cropped trousers.",
+  "n805": "Necklaces: Jewelry worn around the neck, including pendants, chains, chokers, bead strands, bridal/haar styles, and statement pieces for women and men.",
+  "n810": "Men's Flip-Flops & Slippers: Open-toe thong sandals, slides, and house or guest slippers for men and unisex wear, typically rubber, EVA, synthetic leather, or fleece for casual indoor and outdoor use.",
+  "n811": "Mobile Phone Accessories: Chargers, adapters, USB charging/data and OTG cables, earphones, TWS earbuds, and fitness bands designed for use with mobile phones and other portable devices.",
+  "n816": "Wallets & Card Holders: Compact personal carrying cases for cards, cash, coins, IDs, and passports. Includes bi-fold, slim, front-pocket, money-clip, RFID-blocking, leather or PU wallets, plus card, coin, key, and passport holders.",
+  "n82": "Plush and Soft Toys: Stuffed animals, teddy bears, character plush dolls and soft fabric play toys for children, collectibles and gifting.",
+  "n840": "Kitchen Storage Containers & Jars: Airtight containers, jars and boxes for storing pantry staples like flour, sugar, cereals, pulses, spices, tea and coffee, plus strainers, sprouts makers and gift jar sets.",
+  "n86": "Soap: Bar, gel, foam, and liquid soaps for bathing, handwashing, and body cleansing, including scented, natural, organic, and multipack varieties. Excludes unrelated items like scooters or pure body washes.",
+  "n872": "Women's Ethnic Bottomwear (Palazzo, Churidar & Dhoti Pants): Loose wide-leg and fitted ethnic bottoms for women, including rayon or cotton palazzos, churidars, dhoti pants and parallel/cigarette trousers, often elastic-waisted and sold in packs or combos.",
+  "n876": "Women\u2019s Fashion & Ethnic Jewellery Sets: Necklace-and-earring sets for women, including traditional Indian, kundan, oxidized, pearl, CZ, and bridal jewelry; excludes unrelated headwear/neck gaiters.",
+  "n89": "Men's Sneakers: Men's low-top and mid-top casual athletic shoes, including lace-up and slip-on styles in leather, mesh, or synthetic uppers from brands such as Fila, Puma, adidas, Skechers, and DC.",
+  "n890": "Men's Jackets: Outerwear for men including zip-up and buttoned jackets, bombers, anoraks, denim and leather jackets, vests, and light coats, sold in various colors, fits, and sizes.",
+  "n896": "Girls\u2019 T-Shirts and Casual Tops: Casual short-sleeve tops for girls and baby girls, including plain, striped, embellished, graphic, multipack, and T-shirt-and-bottom sets.",
+  "n912": "Decorative Throw Pillow Covers (Cushion Covers): Fabric covers for square throw pillows and sofa cushions, sold singly or in sets, in materials like cotton, linen, velvet and silk, with printed, dyed, plaid or solid designs for home decor.",
+  "n918": "Women's Slippers, Sandals & Flats: Casual and formal open footwear for women, including slippers, flip-flops, flats, sandals, wedges, and embellished or ethnic styles in various colors and sizes.",
+  "n92": "Tablet Cases and Covers: Protective cases, folios, flip covers, and back shells for tablets such as iPad, Samsung Galaxy Tab, Lenovo, and Alcatel, often with stands, auto sleep/wake, or keyboards.",
+  "n977": "Men's Belts: Belts for men and boys in leather, genuine leather, reversible, formal, casual, canvas, and tool styles, with pin or rotating buckles; excludes unrelated apparel like bow ties, suspenders, and swim shorts.",
+  "n993": "Reusable Water Bottles: Portable containers for drinking water, including plastic, stainless steel, glass, copper, aluminum, infuser, sports, sipper, fridge, printed, and personalized bottles, often with lids and in various sizes."
+ },
+ "rules": {
+  "n1003": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if not re.search(r\"\\b(?:boy|boys|boy['\u2019]s)\\b\", text):\n        return False\n    if re.search(r\"\\bt[\\s\\-]?shirts?\\b|\\btees?\\b\", text):\n        return True\n    if re.search(r\"\\b(?:round|crew)[\\s\\-]?neck\\b\", text) and re.search(\n        r\"\\b(?:casual|lounge|wear|top)\\b\", text\n    ):\n        return True\n    return False",
+   "cost": 0.0011412,
+   "compiles": true,
+   "precision": 0.90625,
+   "recall": 0.9666666666666667
+  },
+  "n1010": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    if not text.strip():\n        return False\n    if re.search(r\"\\b(phone case|earbuds|screen protector|watch band|smartwatch|handbag|shoulder bag|bottle|shampoo|laptop|bike body cover|sneaker|slippers|shirt|dress|bra|ring|earrings)\\b\", text):\n        return False\n    if re.search(r\"\\b(bracelet|bracelets|bangle|bangles|kada|kadaa|hathphool)\\b\", text):\n        return True\n    if re.search(r\"\\b(cuff|wristband|wrist wrap|charm)\\b\", text) and re.search(r\"\\b(jewelry|jewellery|silver|gold|bead|beaded|leather|metal|chakra|kundan|gemstone|crystal|stone)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0006324,
+   "compiles": true,
+   "precision": 0.390625,
+   "recall": 0.8333333333333334
+  },
+  "n1017": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n\n    excluded = (\n        \"women\", \"woman\", \"girl\", \"boy\", \"kids\", \"kid\", \"toddler\", \"infant\",\n        \"leggings\", \"legging\", \"tights\", \"yoga\", \"dress\", \"skirt\", \"nighty\",\n        \"nightdress\", \"nightgown\", \"shorts\", \"underwear\", \"boxer\", \"briefs\",\n        \"jeans\", \"joggers\", \"sweatpants\", \"pajama\", \"pyjama\", \"swimsuit\",\n        \"bikini\"\n    )\n    if any(word in text for word in excluded):\n        return False\n\n    male = any(word in text for word in (\"men's\", \"mens\", \" men \", \"man's\", \"male\"))\n    trousers = any(\n        word in text\n        for word in (\n            \"trousers\", \"trouser\", \"chinos\", \"chino\", \"cargo\", \"pants\",\n            \"pant \", \"slacks\"\n        )\n    )\n    return male and trousers\n",
+   "cost": 0.0009375999999999999,
+   "compiles": true,
+   "precision": 0.6842105263157895,
+   "recall": 0.8666666666666667
+  },
+  "n1024": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    text = re.sub(r\"_+\", \" \", text)\n    if not re.search(r\"\\b(?:men|mens|man|male)\\b\", text):\n        return False\n    if re.search(r\"\\b(?:women|womens|woman|girls|girl|kids|boys|boy|junior|infant|female)\\b\", text):\n        return False\n    if re.search(r\"\\b(?:t[- ]?shirt|tee|tank|top|polo|bra|jeans|trouser|trousers|pants|shorts|saree|salwar|kurta|pyjama|trunk|brief|innerwear|lingerie)\\b\", text):\n        return False\n    if re.search(r\"\\b(?:jacket|blazer|sweatshirt|hoodie|sweater|vest|coat|uniform|scrub|scrubs)\\b\", text):\n        return False\n    if not re.search(r\"\\b(?:shirt|shirts|button[- ]?up|button[- ]?down|buttoned)\\b\", text):\n        return False\n    return True",
+   "cost": 0.0015842999999999999,
+   "compiles": true,
+   "precision": 0.4642857142857143,
+   "recall": 0.8666666666666667
+  },
+  "n1040": {
+   "code": "def match(title, brand, bullets):\n    text = (title or \"\").lower()\n    full = \" \".join([str(title or \"\"), str(brand or \"\"), str(bullets or \"\")]).lower()\n\n    # Require explicit sunglasses eyewear wording in the title\n    if not re.search(r'\\bsun\\s*glass(?:es)?\\b', text):\n        return False\n\n    # Reject clearly accessory/non-eyewear items even if they mention sunglasses\n    if re.search(r'\\b(case|cover|pouch|holder|chain|strap|cleaning|organizer|stand|display|replacement|repair|adapter|charger)\\b', text):\n        return False\n\n    # Require some eyewear/lens indication somewhere in title/brand/bullets\n    if re.search(r'\\b(lens|uv|polarised|polarized|mirrored|frame|aviator|wayfarer|round|square|wrap|rectangular|bifocal|clip[- ]?on|reading|tinted|glare|eyewear)\\b', full):\n        return True\n\n    return False\n",
+   "cost": 0.0004897,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 0.9333333333333333
+  },
+  "n1041": {
+   "code": "def match(title, brand, bullets):\n    t = (title or \"\").lower()\n    plant_context = re.search(\n        r\"\\b(flower|flowers|vegetable|herb|herbal|fruit|tree|garden|gardening|balcony|terrace|indoor|outdoor|bonsai|hydroponic|plant|plants|pot|potted|capsicum|chili|chilli|pepper|tomato|sunflower|marigold|zinnia|tulip|orchid|primrose|petunia|pomegranate|strawberry|salvia|syngonium|fennel|lotus|plum|eucalyptus|acacia|nursery)\\b\",\n        t,\n    )\n    live_plant = re.search(\n        r\"\\b(live plant|potted plant|plant with pot|plant in .{0,30}pot|decorative plant|nursery plant)\\b\",\n        t,\n    )\n    if \"seed\" in t and plant_context:\n        return True\n    if live_plant:\n        return True\n    return False",
+   "cost": 0.0013888999999999998,
+   "compiles": true,
+   "precision": 0.8666666666666667,
+   "recall": 0.8666666666666667
+  },
+  "n1045": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    strong_case = re.search(\n        r\"\\b(back cover|back case|case cover|back cover/case|phone case|mobile case|tablet case|protective case|protective cover)\\b\",\n        text,\n    )\n    device = re.search(\n        r\"\\b(mobile|phone|smartphone|tablet|ipad|iphone|samsung|galaxy|redmi|oppo|vivo|xiaomi|realme|huawei|moto|sony|asus|oneplus|nokia|lenovo|honor|infinix|tecno|itel|micromax)\\b\",\n        text,\n    )\n    case_feature = re.search(\n        r\"\\b(tpu|polycarbonate|hard pc|hard back|soft back|bumper|shockproof|ring holder|ring stand|kick stand|desk stand|matte finish|printed|designer|leather|flip cover|carbon fiber)\\b\",\n        text,\n    )\n    excluded = re.search(\n        r\"\\b(earbuds?|earphones?|headphones?|battery|charger|charging cable|screen protector only|tempered glass only)\\b\",\n        text,\n    )\n    if excluded and not strong_case:\n        return False\n    return bool(strong_case and (device or case_feature))",
+   "cost": 0.0007536999999999999,
+   "compiles": true,
+   "precision": 0.4444444444444444,
+   "recall": 0.9333333333333333
+  },
+  "n1049": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    women = re.search(r\"\\b(?:wom[ae]n\\w*|lad(?:y|ie)s?)\\b\", text)\n    if not women:\n        return False\n    tee_top = re.search(r\"\\b(?:t[- ]?shirts?|tshirts?|tees?|tank\\s*tops?|tops?)\\b\", text)\n    if not tee_top:\n        return False\n    if re.search(r\"\\bmen(?:'s|s)?\\b\", text) and not re.search(r\"\\bwom[ae]n\", text):\n        return False\n    if re.search(r\"\\b(?:kurti|kurta|saree|sari|lehenga|dress)\\b\", text) and not re.search(r\"\\b(?:t[- ]?shirt|tshirt|tee)\\b\", text):\n        return False\n    return True",
+   "cost": 0.0020691999999999998,
+   "compiles": true,
+   "precision": 0.2631578947368421,
+   "recall": 1.0
+  },
+  "n1052": {
+   "code": "def match(title, brand, bullets):\n    text = (title or \"\").lower()\n    if not re.search(r\"\\b(?:saree|sarees|sari|saris)\\b\", text):\n        return False\n    if re.search(r\"\\b(?:half[\\s-]?saree|shapewear|petticoat|saree\\s+(?:cover|bag|box|pin|hanger|stand|fall|blouse)|only\\s+blouse|wall\\s*hanging|sticker|toy|seeds)\\b\", text):\n        return False\n    return True",
+   "cost": 0.0009281999999999999,
+   "compiles": true,
+   "precision": 0.8787878787878788,
+   "recall": 0.9666666666666667
+  },
+  "n1058": {
+   "code": "def match(title, brand, bullets):\n    title_text = (title or \"\").lower()\n    all_text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n\n    # Require the main garment term to appear in the title, not only in bullets.\n    if not re.search(r\"\\b(?:leggings?|jeggings?)\\b\", title_text):\n        return False\n\n    # Explicit men's/boys' items are not women's leggings unless women's/girls' is also stated.\n    has_womens = re.search(r\"\\b(?:women(?:'s|s)?|woman|girls?|ladies|female)\\b\", all_text)\n    has_mens = re.search(r\"\\b(?:men(?:'s|s)?|man|boys?|male)\\b\", all_text)\n    if has_mens and not has_womens:\n        return False\n\n    # Exclude obvious non-legwear products that might merely mention leggings in descriptions.\n    if re.search(r\"\\b(?:mug|earrings?|necklace|blouse|dupatta|watch|smartwatch|shoes?|sandals?|cover|cushion|painting|clock|seeds?|toy|printer)\\b\", title_text):\n        return False\n\n    return True",
+   "cost": 0.0009729999999999999,
+   "compiles": true,
+   "precision": 0.8285714285714286,
+   "recall": 0.9666666666666667
+  },
+  "n1072": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    bag_cue = re.search(r\"\\b(bag|purse|handbag|satchel|clutch)\\b\", text)\n    if not bag_cue:\n        return False\n    wear_cue = re.search(\n        r\"\\b(sling|cross[\\s-]?body|shoulder\\s+bag|saddle\\s+bag|side\\s+bag|messenger\\s+bag|belt\\s+bag)\\b\",\n        text,\n    )\n    if wear_cue:\n        return True\n    if re.search(r\"\\b(over[\\s-]?the[\\s-]?shoulder|across\\s+(the\\s+)?body|body\\s+bag)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0009348999999999999,
+   "compiles": true,
+   "precision": 0.6904761904761905,
+   "recall": 0.9666666666666667
+  },
+  "n1084": {
+   "code": "```python\ndef match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n    if re.search(r\"\\b(bed\\s?sheet|bed-sheet|bed sheets)\\b\", text):\n        return True\n    if re.search(r\"\\b(earthing|grounding)\\s+sheet\\b\", text) and re.search(\n        r\"\\b(bed|twin|twin xl|queen|king|full|xl)\\b\", text\n    ):\n        return True\n    return False\n```",
+   "cost": 0.0003886,
+   "compiles": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "n11": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n\n    # Bare personalized birthday titles like \"Happy Birthday Tarak\"\n    if re.fullmatch(r\"\\s*happy\\s+birthday\\s+[a-z][a-z .'-]*\\s*\", title.lower()):\n        return True\n\n    # Must clearly refer to a mug / coffee mug / tea mug\n    if not re.search(r\"\\b(?:coffee\\s*mug|tea\\s*mug|mug)\\b\", text):\n        return False\n\n    # Avoid unrelated products that merely mention a mug in passing\n    if re.search(r\"\\b(mug\\s*(?:tree|rack|holder|warmer)|cup\\s*holder)\\b\", text):\n        return False\n\n    # Require a clear drinkware/personalization/gift theme signal\n    signals = (\n        r\"\\b(?:ceramic|porcelain|bone\\s*china|insulated|stainless\\s*steel|steel|microwave|dishwasher)\\b\"\n        r\"|\\b(?:printed|print|personalized|personalised|custom|name|monogram|engraved)\\b\"\n        r\"|\\b(?:birthday|b-day|bday|anniversary|gift|gifts|present|hamper)\\b\"\n        r\"|\\b(?:funny|joke|quote|character|theme|kids|friends|wife|husband|boyfriend|girlfriend|grandma|grandmother|grandfather|father|mother|dad|mom|him|her)\\b\"\n        r\"|\\b(?:marvel|dc|disney|thor|joker|panda|mclaren|assassins\\s*creed|hipster|motorcycle)\\b\"\n        r\"|\\b(?:350\\s*ml|325\\s*ml|300\\s*ml|400\\s*ml|11\\s*oz|15\\s*oz)\\b\"\n    )\n    return bool(re.search(signals, text))",
+   "cost": 0.0010054999999999999,
+   "compiles": true,
+   "precision": 0.8823529411764706,
+   "recall": 1.0
+  },
+  "n110": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if re.search(r\"\\b(balloon|balloons|balloon garland|foil balloon|latex balloon|mylar balloon)\\b\", text):\n        return True\n    party_context = re.search(r\"\\b(party|birthday|anniversary|wedding|baby shower|bridal shower|bachelorette|graduation|celebration)\\b\", text)\n    decoration_item = re.search(r\"\\b(balloon|balloons|garland|banner|bunting|streamer|streamers|ribbon|confetti|decoration|decorations|party supplies)\\b\", text)\n    if party_context and decoration_item:\n        return True\n    return False",
+   "cost": 0.0005731,
+   "compiles": true,
+   "precision": 0.8333333333333334,
+   "recall": 1.0
+  },
+  "n1163": {
+   "code": "def match(title, brand, bullets):\n    head = ((title or \"\") + \" \" + (brand or \"\")).lower()\n    full = (head + \" \" + (bullets or \"\")).lower()\n    if not re.search(r\"\\b(battery|batteries|cmos)\\b\", full):\n        return False\n    if re.search(r\"\\b(phone|smartphone|cellphone|mobile|tablet|ipad|iphone|galaxy|headphone|headphones|earbud|earbuds|earphone|earphones|speaker|toy|car|vehicle|motorcycle|ups|inverter|power bank)\\b\", full):\n        return False\n    if re.search(r\"\\b(charger|adapter)\\b\", head):\n        return False\n    laptop = r\"\\b(laptop|notebook|cmos|hp|hewlett|dell|compaq|acer|asus|toshiba|lenovo|ibm|thinkpad|sony|vaio|apple|macbook|msi|gateway|fujitsu|samsung|clevo|sager|inspiron|latitude|pavilion|aspire|satellite|ideapad|presario|unibody)\\b\"\n    return bool(re.search(laptop, full))",
+   "cost": 0.0018040999999999999,
+   "compiles": true,
+   "precision": 0.9655172413793104,
+   "recall": 0.9333333333333333
+  },
+  "n1164": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if re.search(r'\\b(?:mcpcb|metal core pcb)\\b', text) and re.search(r'(led|light|bulb|lamp|pcb)', text):\n        return True\n    if re.search(r'\\bdob\\b', text) and re.search(r'(led|light|bulb|lamp|mcpcb|pcb)', text):\n        return True\n    if re.search(r'(photosensor|photo sensor|photocell|light sensor|dusk\\s*to\\s*dawn)', text) and re.search(r'(led|light|bulb|lamp)', text):\n        return True\n    if re.search(r'(socket|base|lamp).{0,30}(adapter|converter)|(adapter|converter).{0,30}(socket|base|bulb|lamp|b22|e27|e26|e14|e12)', text):\n        if re.search(r'(b22|e27|e26|e14|e12|bulb|lamp|led|light)', text):\n            return True\n    lightctx = r'(bulb|lamp|light|lighting|flood|chandelier|candle|dimmable|mcpcb|pcb|bead|chip|strawhat|diffused|smd)'\n    base = r'(b22|e27|e26|e14|e12|gu10|mr16|g9|3528|2835|5050|5730|3030|5mm|2-pin|2 pin)'\n    if re.search(r'\\b(?:led|smd)\\b', text) and (re.search(lightctx, text) or re.search(base, text) or re.search(r'\\b\\d+\\s*w\\b', text)):\n        return True\n    if re.search(r'(hall effect sensor|a3144|oh3144)', text):\n        return True\n    return False",
+   "cost": 0.0018652999999999999,
+   "compiles": true,
+   "precision": 0.875,
+   "recall": 0.9333333333333333
+  },
+  "n117": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n\n    negative = r\"(laptop|notebook skin|screen door|bed ?sheet|pillow cover|necklace|lipstick|slipper|night ?gown|nightdress|palazzo|dupatta|jacket|t-shirt|dress|battery|otg|data cable|earrings?|redmi|mobile phone|phone case|tablet case|wallet|shoes|sneaker)\"\n    if re.search(negative, text):\n        return False\n\n    positive = r\"(\\bwall\\s*(painting|art|decor|picture)\\b|\\bcanvas\\b|\\bcanvaspainting\\b|\\bposter\\b|\\bart\\s*print\\b|\\bfine art print\\b|\\bprint on canvas\\b|\\bdigital reprint\\b|\\bframed\\b.{0,40}\\bpainting\\b|\\bpainting\\b.{0,40}\\b(framed|unframed|without frame|wall|living room|bedroom|office|hotel|drawing room)\\b|\\b(madhubani|warli|rajasthani|water.?colou?r)\\b.{0,40}\\bpainting\\b|\\bpainting\\b.{0,40}\\b(madhubani|warli|rajasthani|water.?colou?r)\\b|\\bphoto frame\\b.{0,40}\\b(framing|wall)\\b|\\bframes?\\b.{0,80}\\bhanging hooks?\\b|\\bgreeting card envelope\\b)\"\n    if re.search(positive, text):\n        return True\n\n    if re.search(r\"synthetic wood.*\\bflag\\b|\\bflag\\b.*synthetic wood\", text) and re.search(r\"\\d+\\s*(inch|in\\.|cm)\", text):\n        return True\n\n    return False",
+   "cost": 0.0019665,
+   "compiles": true,
+   "precision": 0.21238938053097345,
+   "recall": 0.8
+  },
+  "n1171": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower().replace(\"\u2019\", \"'\")\n\n    if re.search(r\"\\b(?:women|womens|women's|woman|ladies|girls|female)\\b\", text):\n        return False\n\n    if not re.search(r\"\\b(?:men's|mens|men|man's|man|male)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(?:briefs?|thongs?|jock\\s*straps?|supporters?|underwear|under\\s+wear)\\b\", text):\n        return True\n\n    if re.search(r\"\\bvests?\\b\", text) and re.search(r\"\\b(?:cotton|modal|sleeveless|undergarment)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0021306,
+   "compiles": true,
+   "precision": 0.7,
+   "recall": 0.9333333333333333
+  },
+  "n1186": {
+   "code": "def match(title, brand, bullets):\n    text = title.lower()\n\n    womens = (\"women\" in text) or (\"lady\" in text) or (\"ladies\" in text)\n    mens = bool(re.search(r\"\\bmen(?:'s|s)?\\b\", text))\n\n    if mens and not womens:\n        return False\n\n    footwear = bool(re.search(\n        r\"\\b(?:sandals?|chappals?|slippers?|wedges?|slides?|flats?|heels?|footwear|mules?|flip[ -]?flops?)\\b|\"\n        r\"\\bslip[ -]?ons?\\b|\"\n        r\"\\b(?:block|kitten|wedge|platform)\\s+heel\",\n        text\n    ))\n\n    if not footwear:\n        return False\n\n    if womens:\n        return True\n\n    if mens:\n        return False\n\n    if re.search(r\"\\b(?:heels?|wedges?|kitten\\s+heel|block\\s+heel|platform\\s+wedge)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0018288,
+   "compiles": true,
+   "precision": 0.30526315789473685,
+   "recall": 0.9666666666666667
+  },
+  "n1194": {
+   "code": "def match(title, brand, bullets):\n    text = (title or \"\").lower()\n\n    if not re.search(r\"\\b(?:women(?:'s)?|woman|ladies)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(?:bra|lingerie|underwear|panty|panties|kids|boys|girls)\\b\", text):\n        return False\n\n    if not re.search(r\"\\b(?:top|tops|blouse|blouses|kaftan|kaftans|tunic|tunics|camisole|camisoles|crop)\\b\", text):\n        return False\n\n    return True",
+   "cost": 0.0010525999999999999,
+   "compiles": true,
+   "precision": 0.32558139534883723,
+   "recall": 0.9333333333333333
+  },
+  "n1209": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    text = re.sub(r\"[^a-z0-9']+\", \" \", text)\n    has_men = bool(re.search(r\"\\b(?:men|mens|man|male)\\b\", text))\n    bad = r\"\\b(?:shorts?|capri|cropped|shoes?|slides?|sneakers?|shirt|polo|saree|blouse|kurta|salwar|dupatta|jewellery|ring|towel|bedsheet|charger|battery|shampoo|conditioner|sunglasses|mug|decal|carpet|dhoop)\\b\"\n    if re.search(bad, text):\n        return False\n    if re.search(r\"\\b(?:women|womens|girls|ladies)\\b\", text) and not has_men:\n        return False\n    active = r\"\\b(?:track\\s*pants?|trackpants?|joggers?|jogger\\s*pants?|sweat\\s*pants?|sweatpants?|running\\s+(?:pants?|trousers?|joggers?)|yoga\\s+(?:pants?|trousers?|joggers?)|athletic\\s+pants?|active\\s+pants?|sports?\\s+pants?|golf\\s+pants?|gym\\s+pants?|workout\\s+pants?|training\\s+pants?|outdoor\\s+pants?|hiking\\s+pants?)\\b\"\n    if re.search(active, text):\n        return has_men or bool(re.search(r\"\\b(?:lower|track|jogger|sweat|yoga|running)\\b\", text))\n    if re.search(r\"\\blower\\b\", text) and re.search(r\"\\b(?:cotton|poly|synthetic|lycra|blend|sport|active|track|jogger)\\b\", text) and not re.search(r\"\\b(?:women|womens|girls|ladies)\\b\", text):\n        return True\n    if has_men and re.search(r\"\\b(?:pants?|trousers?)\\b\", text) and not re.search(r\"\\b(?:jeans?|chinos?|formal|dress|suit|slacks?|cargo|linen)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0029533,
+   "compiles": true,
+   "precision": 0.54,
+   "recall": 0.9
+  },
+  "n1213": {
+   "code": "def match(title, brand, bullets):\n    text = f\"{title} {brand}\".lower()\n    if not re.search(r\"\\bmen(?:'s|\u2019s|s)?\\b\", text):\n        return False\n    if re.search(r\"\\b(women|woman|girls?|ladies|baby|kids?|boys?|unisex)\\b\", text):\n        return False\n    if not re.search(r\"\\bpolo\\b\", text):\n        return False\n    nonapparel = r\"\\b(shoes?|sneakers?|watches?|rings?|earrings?|cases?|covers?|posters?|chargers?|glass|planters?|decals?|stickers?|saree|frock|pants|trousers|shorts|cap|hat|bags?|wallets?|belts?|socks?)\\b\"\n    if re.search(nonapparel, text):\n        return False\n    return True",
+   "cost": 0.0011593999999999999,
+   "compiles": true,
+   "precision": 0.8235294117647058,
+   "recall": 0.9333333333333333
+  },
+  "n1251": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    has_kurta = re.search(r\"kurt[ai]\", text) is not None\n    has_women = re.search(r\"\\b(?:women|woman|girls?|ladies|female)\", text) is not None\n    male = re.search(r\"\\b(?:men(?:'s|s)?|boys?|male)\", text) is not None\n    other = re.search(r\"\\b(?:saree|sari|dress|gown|lehenga|shirt|tshirt|t-shirt|slipper|sandal|shoe|ring|earring|necklace|pendant|watch|mask|cover|cable|seed|murti|bed\\s*sheet|underwear|boxer|briefs)\", text) is not None\n    if male or other:\n        return False\n    if has_kurta:\n        return True\n    fabric = re.search(r\"(?:cotton|rayon|crepe|georgette|silk|khadi)\", text) is not None\n    code_like = re.search(r\"_[a-z0-9]+_\", text) is not None\n    if has_women and fabric and code_like and not re.search(r\"\\b(?:dupatta|top|palazzo|plazzo)\", text):\n        return True\n    return False",
+   "cost": 0.0034078,
+   "compiles": true,
+   "precision": 0.3918918918918919,
+   "recall": 0.9666666666666667
+  },
+  "n1254": {
+   "code": "def match(title, brand, bullets):\n    text = title\n    if re.search(r\"\\b(women|woman|ladies|girls|kids|boys|baby)\\b\", text, re.I):\n        return False\n    if re.search(r\"\\bcasual\\b\", text, re.I):\n        return False\n    is_shirt = re.search(r\"\\bshirts?\\b\", text, re.I)\n    is_men = re.search(r\"\\bmen(?:'s|s)?\\b|\\bfor\\s+men\\b\", text, re.I)\n    if re.search(r\"\\bformal\\b\", text, re.I) and is_shirt:\n        return True\n    if re.search(r\"\\bdress\\s+shirts?\\b\", text, re.I) and is_men:\n        return True\n    if is_men and is_shirt and re.search(r\"\\b(mandarin|chinese)\\s+collar\\b\", text, re.I):\n        return True\n    return False\n",
+   "cost": 0.0013999,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "n1287": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    patterns = (\n        r'\\b(?:puja|pooja|pujan|panchangam|panchang)\\b',\n        r'\\b(?:laddu|ladoo)\\s*gopal\\b|\\bthakur\\s*ji\\b',\n        r'\\brudraksh(?:a)?\\b',\n        r'\\byantra\\b',\n        r'\\b(?:diya|deepak|deepam)\\b',\n        r'\\b(?:pooja|puja|aarti)\\s+thali\\b|\\bthali\\b.*\\b(?:diya|pooja|puja)\\b',\n        r'\\bchowkis?\\b',\n        r'\\b(?:dhoop|dhup|incense|agarbatti)\\b',\n        r'\\bmukut\\b',\n        r'\\b(?:reiki|merkaba)\\b|\\bchakra\\s+(?:reiki|healing|meditation|tool)\\b',\n        r'\\b(?:jap|jaap)\\s*mala\\b',\n        r'\\b(?:navgrah|navratan|sphatik)\\b.*\\bmala\\b|\\bmala\\b.*\\b(?:navgrah|navratan|sphatik)\\b',\n        r'\\bchandan\\b.*\\b(?:chakla|stone|rubbing)\\b|\\bsandal\\s*wood\\b.*\\bchakla\\b',\n        r'\\b(?:ashtalakshmi|asthalaksmi|astalakshmi|ashtalaxmi)\\b',\n        r'\\b(?:krishna|ganesh|ganesha|lakshmi|laxmi|shiva|mahadev|hanuman|durga|radha|vishnu|kuber)\\b.*\\b(?:idol|statue|murti|dress|poshak|mukut|crown|yantra|diya|thali)\\b',\n        r'\\b(?:idol|statue|murti)\\b.*\\b(?:krishna|ganesh|ganesha|lakshmi|laxmi|shiva|mahadev|hanuman|durga|radha|vishnu|kuber)\\b',\n    )\n    return any(re.search(pattern, text) for pattern in patterns)",
+   "cost": 0.0023867,
+   "compiles": true,
+   "precision": 0.4406779661016949,
+   "recall": 0.8666666666666667
+  },
+  "n1295": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if re.search(r'\\b(ipad|tablet|laptop|notebook|macbook|thinkpad|mug|bag|handbag|belt|shoe|shoes|plant|seeds|carpet|necklace|plush|sticker|vinyl|wrap)\\b', text):\n        return False\n    phone = re.search(r'\\b(samsung|galaxy|iphone|apple|xiaomi|redmi|poco|oppo|vivo|realme|nokia|asus|zenfone|lenovo|motorola|moto|honor|huawei|oneplus|gionee|micromax|infinix|tecno|lava|sony|htc|blackberry|google|pixel|mobile phone|cell phone|smartphone)\\b', text)\n    case = re.search(r'\\b(case|shell|bumper)\\b', text) or re.search(r'\\b(flip|folio|wallet|leather|tpu|silicone|mirror|clear view|hard back|soft back)\\b.{0,25}\\bcover\\b', text)\n    feature = re.search(r'\\b(flip|folio|wallet|kickstand|kick stand|card holder|card slot|magnetic|silicone|tpu|hard back|back case|back cover|printed|pattern|leather|mirror|clear view|shockproof|bumper|protective)\\b', text)\n    return bool(phone and case and feature)\n",
+   "cost": 0.0019385,
+   "compiles": true,
+   "precision": 0.44776119402985076,
+   "recall": 1.0
+  },
+  "n1296": {
+   "code": "def match(title, brand, bullets):\n    text = (str(title) + \" \" + str(bullets)).lower()\n    gem = r'\\b(opal|sapphire|quartz|turquoise|agate|pearl|obsidian|amethyst|ruby|emerald|topaz|garnet|citrine|jade|jasper|lapis|moonstone|tiger eye|coral|hessonite|gomed|pukhraj|neelam|hakik|akik|sulemani|moti|feroza|moonga|rudraksha|crystal|gemstone|gem|mineral|pyrite|malachite|fluorite|aventurine|labradorite|sodalite|hematite|peridot|aquamarine|tourmaline|cabochon)\\b'\n    context = r'\\b(gemstone|gem|stone|crystal|carat|ratti|ct|certified|loose|rough|cluster|cabochon|healing|chakra|lab|combo|unpolished|single piece)\\b'\n    return bool(re.search(gem, text) and re.search(context, text))",
+   "cost": 0.0015535,
+   "compiles": true,
+   "precision": 0.3118279569892473,
+   "recall": 0.9666666666666667
+  },
+  "n1313": {
+   "code": "def match(title, brand, bullets):\n    text = ((title or \"\") + \" \" + (brand or \"\") + \" \" + (bullets or \"\")).lower()\n    female = re.search(r\"\\b(?:women|woman|ladies|lady|girls?|female|maternity)\\b\", text)\n    if not female:\n        return False\n    nightwear = re.search(\n        r\"\\b(?:nighty|nighties|nightie|nightdress|night dress|night gown|nightgown|\"\n        r\"nightwear|night wear|sleepwear|sleep wear|sleep dress|sleepshirt|sleep shirt|\"\n        r\"night suit|night-suit|night set|pajama|pajamas|pyjama|pyjamas|kaftan|\"\n        r\"babydoll|robe set|night robe)\\b\",\n        text,\n    )\n    return bool(nightwear)\n",
+   "cost": 0.0014715,
+   "compiles": true,
+   "precision": 0.9259259259259259,
+   "recall": 0.8333333333333334
+  },
+  "n1348": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    has_laptop = re.search(r\"(laptop|notebook|macbook|mac book|surface pro|chromebook)\", text) is not None\n    has_skin_item = re.search(r\"(skin|skins|decal|decals|sticker|stickers|wrap|wraps|vinyl)\", text) is not None\n    if has_laptop and has_skin_item:\n        return True\n    if re.search(r\"(decal|decals|sticker|stickers)\", text) is not None:\n        return True\n    return False\n",
+   "cost": 0.0013361999999999998,
+   "compiles": true,
+   "precision": 0.4411764705882353,
+   "recall": 1.0
+  },
+  "n1358": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n\n    if not re.search(r'\\bblouse\\b', text):\n        return False\n\n    if re.search(r'\\b(men|men\\'s|mens|boy|boys|kid|kids|children|shoe|shoes|slipper|slippers|bag|wallet|case|cover|watch|bottle|adapter|carpet|plant)\\b', text):\n        return False\n\n    if re.search(r'\\b(women|woman|ladies|lady|saree|sari|lehenga|stitched|readymade|ready made|padded|non-padded|unpadded|sleeveless|stretchable|strechable|free size|designer|embroidered|printed|silk|cotton|brocade|jacquard|lycra|georgette|georgtte|maggam|kalamkari|neck|size|xxs|xs|xl|xxl|xxxl)\\b', text):\n        return True\n\n    if re.search(r'\\b(2[4-9]|3[0-9]|4[0-6])\\b', text):\n        return True\n\n    return False",
+   "cost": 0.0010569,
+   "compiles": true,
+   "precision": 0.379746835443038,
+   "recall": 1.0
+  },
+  "n1409": {
+   "code": "def match(title, brand, bullets):\n    t = ((title or \"\") + \" \" + (brand or \"\")).lower()\n    if re.search(r\"\\b(women|woman|girls?|ladies|kids?|boys?|toddler|infant)\\b\", t):\n        return False\n    if re.search(r\"\\b(sneakers?|trainers?|running shoes?|sports? shoes?|slippers?|sandals?|flip[- ]?flops?|hiking boots?|work boots?)\\b\", t):\n        return False\n    if re.search(r\"\\b(belt|bag|sling|cross ?body|watch|shirt|shorts|polo|sticker|cover|dress)(?![a-z])\", t):\n        if not re.search(r\"\\b(formal shoes?|dress shoes?|oxfords?|derbies?|moccasins?|chelsea boots?)\\b\", t):\n            return False\n    shoe = re.search(r\"\\b(shoes?|footwear|oxfords?|derbies?|derby|moccasins?|chelsea boots?|slip[- ]?ons?|lace[- ]?ups?)\\b\", t)\n    if not shoe:\n        return False\n    men = re.search(r\"\\b(men'?s?|mens|male)\\b\", t) or re.search(r\"\\b(uniform|naval|navy) shoes?\\b\", t)\n    if not men:\n        return False\n    cue = re.search(r\"\\b(formal|dress|oxford|derby|lace[- ]?up|slip[- ]?on|moccasin|chelsea|uniform|office|business)\\b\", t)\n    if not cue:\n        return False\n    return True",
+   "cost": 0.0011756,
+   "compiles": true,
+   "precision": 0.8787878787878788,
+   "recall": 0.9666666666666667
+  },
+  "n1454": {
+   "code": "def match(title, brand, bullets):\n    text = (title + ' ' + brand + ' ' + bullets).lower()\n    strong = re.compile(r'\\b(backpacks?|back\\s?packs?|rucksacks?|daypacks?|bagpacks?|knapsacks?|duffel\\s+bags?|duffle\\s+bags?|messenger\\s+bags?|satchels?)\\b')\n    if not strong.search(text):\n        return False\n    negative = re.compile(r'\\b(loafers?|watches?|watch|palazzos?|bottles?|dress material|bedsheets?|lipsticks?|bras?|slippers?|flip flops?|trousers?|body cover|batter(y|ies)|soaps?|rings?|case cover|skirt|top)\\b')\n    if negative.search(text):\n        return False\n    return True",
+   "cost": 0.000526,
+   "compiles": true,
+   "precision": 0.8484848484848485,
+   "recall": 0.9333333333333333
+  },
+  "n1486": {
+   "code": "def match(title, brand, bullets):\n    text = (str(title) + \" \" + str(brand) + \" \" + str(bullets)).lower()\n    text = re.sub(r\"[^a-z0-9]+\", \" \", text)\n    women = re.search(r\"\\b(women s|womens|woman|ladies|female)\\b\", text) is not None\n    if not women:\n        return False\n    if re.search(r\"\\b(salwar|shalwar|sharara)\\b\", text) and re.search(r\"\\b(suit|set|kurta|palazzo|dupatta)\\b\", text):\n        return True\n    if re.search(r\"\\bpalazzo suit\\b\", text):\n        return True\n    if re.search(r\"\\b(kurta|kurti)\\b\", text) and re.search(r\"\\b(palazzo|pants?|bottom|dupattas?)\\b\", text) and re.search(r\"\\b(set|with|suit|readymade)\\b\", text):\n        return True\n    if re.search(r\"\\b(semi stitched|readymade|ready made|unstitched)\\b\", text) and re.search(r\"\\b(suit|set)\\b\", text) and re.search(r\"\\b(palazzo|dupattas?|salwar|kurta)\\b\", text):\n        return True\n    if re.search(r\"\\b(ethnic|indian)\\b\", text) and re.search(r\"\\b(suit|set)\\b\", text) and re.search(r\"\\b(palazzo|dupattas?|salwar|kurta)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0013035999999999998,
+   "compiles": true,
+   "precision": 0.5652173913043478,
+   "recall": 0.8666666666666667
+  },
+  "n1538": {
+   "code": "def match(title, brand, bullets):\n    t = (title or \"\").lower()\n    b = (brand or \"\").lower()\n    bullets = (bullets or \"\").lower()\n\n    if re.search(r'\\b(loafers?|moccasins?|sandals?|slippers?|boots?|oxfords?|brogues?|pumps?|stiletto|high heels?|heels?)\\b', t):\n        return False\n\n    if re.search(r'\\b(sneakers?|trainers?|running shoes?|tennis shoes?|athletic shoes?|canvas shoes?|lifestyle shoes?|gym shoes?|kicks)\\b', t):\n        return True\n\n    if re.search(r'\\b(track and field|platform|mesh|casual)\\s+(shoe|shoes|footwear)\\b', t):\n        return True\n\n    if re.search(r'\\b(shoe|shoes|footwear)\\b', t) and re.search(r'\\b(puma|converse|vans|skechers|fila|dc|adidas|nike|reebok|new balance|asics|under armour)\\b', t + \" \" + b):\n        return True\n\n    if re.search(r'\\b(shoe|shoes|footwear)\\b', t) and re.search(r'\\b(sneakers?|trainers?|athletic|running)\\b', bullets):\n        return True\n\n    return False\n",
+   "cost": 0.0013375,
+   "compiles": true,
+   "precision": 0.23809523809523808,
+   "recall": 0.8333333333333334
+  },
+  "n1563": {
+   "code": "def match(title, brand, bullets):\n    text = title.lower()\n    if not re.search(r\"\\bskirts?\\b\", text):\n        return False\n    blocked = r\"\\b(?:dress|kurta|palazzo|plazzo|leggings?|jeans|trousers|pants|shoes?|sneakers?|bag|cover|case|carpet|seeds|socks|headband|scarf)\\b\"\n    if re.search(blocked, text):\n        return False\n    if re.search(r\"\\b(?:men|men's|boys?|kids?)\\b\", text) and not re.search(r\"\\b(?:women|women's|girls?|ladies)\\b\", text):\n        return False\n    return True",
+   "cost": 0.0010230999999999999,
+   "compiles": true,
+   "precision": 0.9666666666666667,
+   "recall": 0.9666666666666667
+  },
+  "n1590": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n\n    # Must clearly refer to a vehicle.\n    if not re.search(r\"\\b(car|cars|auto|automobile|vehicle|suv|truck|van|jeep)\\b\", text):\n        return False\n\n    # Full car/body covers and windshield/snow covers.\n    if re.search(r\"\\b(car|vehicle|auto|automobile)\\s+(body\\s+)?covers?\\b\", text):\n        return True\n    if re.search(r\"\\bbody\\s+cover\\b\", text):\n        return True\n    if re.search(r\"\\b(windshield|windscreen)\\s+(snow\\s+)?cover\\b\", text):\n        return True\n    if re.search(r\"\\bsnow\\s+cover\\b\", text) and re.search(r\"\\b(car|auto|vehicle|suv|truck|van)\\b\", text):\n        return True\n\n    # RC car body shells are also treated as car-body items in this catalog.\n    if re.search(r\"\\bbody\\s+shell\\b\", text) and re.search(r\"\\b(rc|radio\\s+control|1/\\d+|touring)\\b\", text):\n        return True\n\n    return False\n",
+   "cost": 0.0010605999999999999,
+   "compiles": true,
+   "precision": 0.6976744186046512,
+   "recall": 1.0
+  },
+  "n1592": {
+   "code": "def match(title, brand, bullets):\n    head = (title + \" \" + brand).lower()\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    female = r\"\\b(women|woman|womens|women's|girls?|ladies|lady|female)\\b\"\n    jeans = r\"\\bjeans?\\b|\\bjeggings?\\b\"\n    denim_trousers = r\"\\bdenim\\b.{0,40}\\b(trousers?|pants?|bottoms?)\\b\"\n    if not re.search(female, head):\n        return False\n    return bool(re.search(jeans, text) or re.search(denim_trousers, text))\n",
+   "cost": 0.0009639,
+   "compiles": true,
+   "precision": 0.725,
+   "recall": 0.9666666666666667
+  },
+  "n1687": {
+   "code": "def match(title, brand, bullets):\n    t = title.lower()\n    if not re.search(r\"\\b(dress(?:es)?|frocks?|gowns?|pinafore)\\b\", t):\n        return False\n\n    if re.search(r\"\\b(girls?|baby|infant|toddler|kids?|children|princess)\\b\", t):\n        return True\n\n    if re.search(r\"\\b\\d{1,2}\\s*(?:(?:-|to)\\s*\\d{1,2}\\s*)?(?:months?|mths?|years?|yrs?|y)\\b\", t):\n        return True\n\n    b = brand.lower()\n    if re.search(r\"\\b(girls?|baby|kids?|children)\\b\", b):\n        return True\n\n    return False",
+   "cost": 0.0012136,
+   "compiles": true,
+   "precision": 0.4461538461538462,
+   "recall": 0.9666666666666667
+  },
+  "n1724": {
+   "code": "def match(title, brand, bullets):\n    title_text = (title or \"\").lower()\n    brand_text = (brand or \"\").lower()\n    text = title_text + \" \" + brand_text\n\n    if not re.search(r\"\\b(dress|dresses|sundress)\\b\", title_text):\n        return False\n\n    blocked = r\"\\b(dress\\s*(material|fabric|making|form|cover|shirt|shoes|boots|up|code|mannequin)|semi[-\\s]*stitched|unstitched|tailoring)\\b\"\n    if re.search(blocked, text):\n        return False\n\n    if re.search(r\"\\b(men's|mens|male|boys?|unisex)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(watch|jewellery|jewelry|necklace|bangle|sunglasses|mobile|battery|mask|case|cover|slipper|sneakers|sandals|polo|jeans|t-shirt)\\b\", text):\n        return False\n\n    return True",
+   "cost": 0.0013961,
+   "compiles": true,
+   "precision": 0.30851063829787234,
+   "recall": 0.9666666666666667
+  },
+  "n1922": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n\n    if not re.search(r\"\\b(dress(?:es)?|frock|sundress|gown)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(laddu|gopal|thakur|doll|figure|mug|shoe|shoes|sandal|slipper|necklace|pendant|mask|case|planter|gemstone|shirt|t-shirt|jeans|chinos|capri|boxer|boxers|belt|toy)\\b\", text):\n        return False\n\n    child = re.search(r\"\\b(baby|infant|newborn|toddler|kid|kids|child|children|girl|girls|princess|frock)\\b\", text)\n    age = re.search(r\"\\b(\\d{1,2}\\s*(?:-|to)\\s*\\d{1,2}\\s*(?:months?|years?|yrs?|m)|newborn|\\d+t)\\b\", text)\n\n    if not (child or age):\n        return False\n\n    if re.search(r\"\\b(men|mens|women|womens|woman|ladies|adult)\\b\", text) and not child:\n        return False\n\n    return True",
+   "cost": 0.0011908,
+   "compiles": true,
+   "precision": 0.4262295081967213,
+   "recall": 0.8666666666666667
+  },
+  "n1971": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    if re.search(r\"\\b(phone|mobile|smartphone|vivo|xiaomi|redmi|micromax|back case|flip cover|battery|t-shirt|shirt|bedsheet|kurta|dress|loafer|flip-flops|planter|murti|bottle|plants|motor)\\b\", text):\n        return False\n    vehicle = re.search(r\"\\b(two[\\s-]?wheeler|bike|scooty|scooter|bicycle|motorcycle|motorbike|hero|tvs|yamaha|honda|bajaj|ktm|suzuki|royal[\\s-]?enfield|splendor|activa|apache|pulsar|passion|duke|access|unicorn|r15|ybr)\\b\", text)\n    cover = re.search(r\"\\b(body\\s*cover|bike\\s*cover|scooty\\s*cover|cycle\\s*cover|protective\\s*cover|protection\\s*cover|cover|storage\\s*bag|carry\\s*bag|mirror\\s*pockets|luggage\\s*box)\\b\", text)\n    if vehicle and cover:\n        return True\n    if re.search(r\"\\b(water[\\s-]?proof|water[\\s-]?resistant|dust[\\s-]?proof|scratch[\\s-]?proof)\\b\", text) and re.search(r\"\\b(cover|protection)\\b\", text) and vehicle:\n        return True\n    return False",
+   "cost": 0.0013771999999999999,
+   "compiles": true,
+   "precision": 0.6122448979591837,
+   "recall": 1.0
+  },
+  "n1988": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join(str(x or \"\") for x in (title, brand, bullets)).lower()\n    if re.search(r'\\b(?:cooking|soup|stock|tea|coffee|pressure|instant|crock)\\s+pot\\b|\\bpot\\s+(?:holder|lid|rack|stand)\\b|\\bpotato(?:es)?\\b|\\bchamber\\s+pot\\b', text):\n        return False\n    container = r'(?:pots?|planters?|gamlas?|hanging\\s+(?:flower\\s+)?basket|self[\\s-]?watering\\s+(?:pots?|planters?)|seed(?:ling)?\\s+tray|seed\\s+germination\\s+tray|grow(?:ing)?\\s+bag)'\n    context = r'(?:flower|plant|garden|gardening|balcony|indoor|outdoor|nursery|terracotta|ceramic|clay|plastic|drain\\s*hole|soil|seedling)'\n    if re.search(r'\\b' + container + r'\\b', text):\n        if re.search(r'\\b(?:planters?|gamlas?|hanging\\s+(?:flower\\s+)?basket|self[\\s-]?watering|seed(?:ling)?\\s+tray|seed\\s+germination\\s+tray|grow(?:ing)?\\s+bag)\\b', text):\n            return True\n        if re.search(r'\\b' + context + r'\\b', text):\n            return True\n    return False",
+   "cost": 0.0032979999999999997,
+   "compiles": true,
+   "precision": 0.7,
+   "recall": 0.9333333333333333
+  },
+  "n204": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n\n    has_container = re.search(\n        r\"\\b(water\\s*bottle|waterbottle|bottle|flask|shaker|sipper|thermos|travel\\s*(?:cup|mug)|drink\\s*container|hydration)\\b\",\n        text,\n    )\n    if not has_container:\n        return False\n\n    if re.search(\n        r\"\\b(perfume|oil|lotion|shampoo|cleaning|sanitizer|ice\\s*pack|flower|plant|vase|hookah|bong)\\b\",\n        text,\n    ):\n        return False\n\n    has_drink_signal = re.search(\n        r\"\\b(water|hydrat\\w*|drink|beverage|hot\\s*(?:&|and)\\s*cold|hot\\s*cold|insulated|vacuum|leak[\\s-]*proof|flask|shaker|sipper|thermos|hot[\\s-]*water)\\b\",\n        text,\n    )\n    return bool(has_drink_signal)\n",
+   "cost": 0.0006998999999999999,
+   "compiles": true,
+   "precision": 0.5576923076923077,
+   "recall": 0.9666666666666667
+  },
+  "n209": {
+   "code": "import re\n\ndef match(title, brand, bullets):\n    title = (title or \"\").lower()\n    brand = (brand or \"\").lower()\n    bullets = (bullets or \"\").lower()\n\n    shampoo_pattern = r\"\\bshampoos?\\b\"\n\n    # Shampoo in the product title is the strongest signal.\n    if re.search(shampoo_pattern, title):\n        return True\n\n    # Otherwise require shampoo in brand/bullets plus explicit hair/scalp context.\n    combined = \" \".join((title, brand, bullets))\n    if re.search(shampoo_pattern, brand + \" \" + bullets):\n        if re.search(r\"\\b(hair|scalp)\\b\", combined):\n            return True\n\n    return False\n",
+   "cost": 0.0006612999999999999,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 0.9333333333333333
+  },
+  "n216": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    text = re.sub(r\"[^a-z0-9]+\", \" \", text)\n    lip_pattern = r\"\\b(?:lipstick|lipsticks|lip color|lip colour|lipcolor|lip crayon|lip crayons|lip gloss|lipgloss|lip stain|lip tint|lip lacquer|lip paint|liquid lip|matte lip)\\b\"\n    if re.search(lip_pattern, text):\n        return True\n    if re.search(r\"\\bpac\\b.*\\bretro matte mini\\b\", text):\n        return True\n    return False",
+   "cost": 0.0011356,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 0.9333333333333333
+  },
+  "n22": {
+   "code": "def match(title, brand, bullets):\n    text = (title + ' ' + brand + ' ' + bullets).lower()\n    has_ring = re.search(r'\\brings?\\b', text) is not None\n    if not has_ring:\n        return False\n    industrial = re.search(r'\\b(backup|o-?ring|seal|piston|snap|retaining|durometer|viton|fkm|washer|gasket|bearing|shaft|hydraulic|valve|key ?ring|curtain ring|ring light|phone ring)\\b', text)\n    if industrial:\n        return False\n    jewelry = re.search(r'\\b(jewelry|jewellery|finger ring|engagement|promise|wedding band|signet|gemstone|birthstone|diamond|solitaire|cubic zirconia|american diamond|sterling silver|925|gold|silver|platinum|alloy|sapphire|amethyst|aquamarine|ruby|emerald|shell|conch|counchshell|women|men|girls|boys|lady|ladies|couples)\\b', text)\n    return jewelry is not None\n",
+   "cost": 0.0006408999999999999,
+   "compiles": true,
+   "precision": 0.7435897435897436,
+   "recall": 0.9666666666666667
+  },
+  "n2472": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    if not re.search(r\"\\b(women|woman|womens|female|ladies)\\b\", text):\n        return False\n    if re.search(r\"\\b(men|mens|man|boys?|girls?|kids?|unisex)\\b\", text):\n        return False\n    if re.search(r\"\\b(henley|dress|kurta|kurti|trousers?|palazzo|plazzo|skirt|jeans|leggings?|saree|sari|shorts|bag|handbag|wallet|watch|sandal|shoes?|sneakers?|cover|sticker|necklace|bed ?sheet|canvas|mask|bottle|jar|sieve)\\b\", text):\n        return False\n    if re.search(r\"\\b(shirts?|blouses?|tops?|tunic|tees?|t-shirts?)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0021049,
+   "compiles": true,
+   "precision": 0.27722772277227725,
+   "recall": 0.9333333333333333
+  },
+  "n251": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    if re.search(r'\\b(t-shirt|shirt|dress|saree|sari|palazzo|trouser|jacket|shoes|sling bag|watch|curtain|nighty|nightgown|bangle|chura|airpods|ipad|smart watch|chassis|drone)\\b', text):\n        return False\n    if re.search(r'\\b(buddha|shakyamuni|gautam|ganesh|ganesha|ganapati|krishna|radha|laxmi|lakshmi|durga|hanuman|shiva|vishnu|sai baba|saraswati|parvati|kali|mata rani|nandi|swastik|om symbol|hindu|puja|mandir|home temple|deity|god|goddess)\\b', text):\n        return True\n    if re.search(r'\\b(statue|idol|murti|moorti|figurine|showpiece|sculpture)\\b', text):\n        if re.search(r'\\b(spiritual|religious|puja|mandir|temple|vastu|feng shui|hindu|buddha|god|goddess|brass|resin|polyresin|polyresine|marble|crystal|quartz|wood|stone|antique|handicraft|handcrafted|home decoration|home decor|gift)\\b', text):\n            return True\n    return False",
+   "cost": 0.0019242999999999999,
+   "compiles": true,
+   "precision": 0.3783783783783784,
+   "recall": 0.9333333333333333
+  },
+  "n255": {
+   "code": "def match(title, brand, bullets):\n    text = (' ' + title + ' ' + brand + ' ' + bullets + ' ').lower()\n    text = re.sub(r'[^a-z0-9]+', ' ', text)\n\n    # Exclude common false friends\n    if re.search(r'\\bshort\\s+sleeve|\\bshort\\s+kurta|\\bshorts?\\s+for\\s+car|\\bcover\\b', text):\n        return False\n\n    # Core garment term\n    if re.search(r'\\bshorts\\b', text):\n        return True\n\n    # Swim trunks are shorts-like lower body swimwear\n    if re.search(r'\\b(swim\\s+)?trunks\\b', text) and re.search(r'\\b(swim|beach|board|boxer)\\b', text):\n        return True\n\n    return False\n\n# Notes:\n# - Requires the explicit garment word \"shorts\" (or swim trunks).\n# - Excludes short-sleeve tops, short kurtas, and car covers that contain \"short\".\n# - Prints, fits, materials, colors, packs, and sports styles are all covered naturally.\n# - Abstains when no clear shorts term is present.",
+   "cost": 0.0002806,
+   "compiles": true,
+   "precision": 0.8,
+   "recall": 0.9333333333333333
+  },
+  "n289": {
+   "code": "def match(title, brand, bullets):\n    t = (title or \"\").lower()\n\n    # Exclude watch bands, straps, parts, and smartwatch accessories.\n    if re.search(r\"\\b(?:watch\\s+(?:bands?|straps?|cases?|covers?|protectors?|chargers?|batter(?:y|ies)|parts?|tools?|kits?|stands?|holders?|boxes?)|(?:bands?|straps?)\\s+for\\s+.*watch|replacement\\s+.*watch|smart\\s*watch|smartwatch)\\b\", t):\n        return False\n\n    has_watch = re.search(r\"\\b(?:watch|watches|wrist\\s*watch|wristwatch|timepiece)\\b\", t)\n    has_movement = re.search(r\"\\b(?:analog|analogue|digital|chronograph|quartz|dial|day-date)\\b\", t)\n    has_wearer = re.search(r\"\\b(?:men|men's|mens|women|women's|womens|unisex|couple|couples|ladies|gents)\\b\", t)\n\n    if has_watch and (has_movement or has_wearer or re.search(r\"\\b(?:leather|silver|gold|black|blue|white|red|green)\\b\", t)):\n        return True\n\n    # Some watch listings omit the word \"watch\" but use dial + wearer/feature terms.\n    if re.search(r\"\\bdial\\b\", t) and (has_wearer or has_movement):\n        return True\n\n    return False",
+   "cost": 0.0017292,
+   "compiles": true,
+   "precision": 0.46153846153846156,
+   "recall": 1.0
+  },
+  "n311": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    if re.search(r'\\b(?:flip[\\s\\-]?flops?|flipflops?|slippers?|chappals?|bathroom\\s+slippers?|house\\s+mules?|diabetic\\s+footwear|orthopedic\\s+footwear|orthopaedic\\s+footwear|health\\s*\\+?\\s*footwear)\\b', text):\n        return True\n    if re.search(r'\\bflip\\b(?:\\W+\\w+){0,5}\\W+\\bflops?\\b', text):\n        return True\n    if re.search(r'\\b(?:sliders?|slides?)\\b', text) and re.search(r'\\b(?:women|men|unisex|adult|girls?|boys?|uk|eu|us|size|footwear|sandal|slipper|flip)\\b', text):\n        return True\n    if re.search(r'\\bwedges?\\b', text) and re.search(r'\\b(?:sandals?|flip|slipper|comfort|doctor|footwear)\\b', text):\n        return True\n    if re.search(r'\\b(?:diabetic|orthopedic|orthopaedic|health|comfort)\\b', text) and re.search(r'\\b(?:footwear|slippers?|flip[\\s\\-]?flops?|chappals?|sandals?)\\b', text):\n        return True\n    return False",
+   "cost": 0.0012673,
+   "compiles": true,
+   "precision": 0.26548672566371684,
+   "recall": 1.0
+  },
+  "n324": {
+   "code": "import re\n\ndef match(title, brand, bullets):\n    text = (title or \"\").lower()\n    if not text:\n        return False\n\n    if re.search(r\"\\b(carpet|carpets|rug|rugs|janamaz|janamaaz|namaz)\\b\", text):\n        if re.search(r\"\\b(cleaner|shampoo|vacuum|sweeper|beater|tape|hook|nail|repair|protector|shampooer)\\b\", text):\n            return False\n        return True\n\n    if re.search(r\"\\b(pooja|puja)\\b\", text) and re.search(r\"\\b(aasan|asana|mat)\\b\", text):\n        return True\n\n    if re.search(r\"\\b(prayer|namaz|janamaz)\\b\", text) and re.search(r\"\\b(mat|rug|carpet|aasan)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0008055,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "n368": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n\n    if not re.search(r\"\\b(men(?:'s|s)?|male|unisex)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(women(?:'s|s)?|woman|girls?|kids?|toddler|infant)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(sandal|sandals|slipper|slippers|flip[ -]?flop)\\b\", title.lower()):\n        return False\n\n    if re.search(r\"\\b(loafer|loafers|moccasin|moccasins)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0012775,
+   "compiles": true,
+   "precision": 0.9230769230769231,
+   "recall": 0.8
+  },
+  "n374": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + bullets).lower()\n\n    protector = re.search(\n        r\"\\b(screen\\s+(protector|guard|film|shield|cover)|\"\n        r\"tempered\\s+glass|hammer\\s+glass|nano\\s+glass|\"\n        r\"anti[\\s-]?glare\\s+screen|lcd\\s+shield|\"\n        r\"camera\\s+lens\\s+(protector|guard|cover)|lens\\s+protector)\\b\",\n        text\n    )\n    if not protector:\n        return False\n\n    if re.search(r\"\\b(screen\\s+cleaner|cleaning\\s+kit|screen\\s+repair|\"\n                 r\"tempered\\s+glass\\s+cookware|glass\\s+screen\\s+door)\\b\", text):\n        return False\n\n    device = re.search(\n        r\"\\b(iphone|ipad|ipod|samsung|galaxy|redmi|xiaomi|vivo|oppo|\"\n        r\"realme|huawei|honor|sony|xperia|htc|micromax|lenovo|motorola|\"\n        r\"moto|nokia|asus|oneplus|pixel|dell|hp|acer|macbook|tablet|phone|\"\n        r\"mobile|laptop|touchscreen|display|screen|camera|lens)\\b\",\n        text\n    )\n    return bool(device)\n",
+   "cost": 0.0008213,
+   "compiles": true,
+   "precision": 0.7837837837837838,
+   "recall": 0.9666666666666667
+  },
+  "n3780": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if re.search(r\"\\b(dupatta|dupattas|duaptta|dupattta|chunni|chunnis)\\b\", text):\n        return True\n    if re.search(r\"\\b(stole|stoles)\\b\", text) and re.search(\n        r\"\\b(women|woman|girls?|ladies|ethnic|india|south asian)\\b\", text\n    ):\n        return True\n    return False",
+   "cost": 0.0005216999999999999,
+   "compiles": true,
+   "precision": 0.4918032786885246,
+   "recall": 1.0
+  },
+  "n396": {
+   "code": "def match(title, brand, bullets):\n    title_l = (title or \"\").lower()\n    text = \" \".join([(title or \"\"), (brand or \"\"), (bullets or \"\")]).lower()\n\n    bangle_terms = r\"\\b(?:bangles?|kadas?|kangan(?:s)?|chooda|chudiyan?|chudi(?:yan)?)\\b\"\n    if not re.search(bangle_terms, title_l):\n        return False\n\n    non_category = r\"\\b(?:belt|bow\\s*tie|suspenders?|carpet|poster|shirt|t-shirt|shorts|wallet|watch|backpack|curtain|wall\\s*clock|earring|earrings|diya|katori|car\\s*cover|skirt|tunic|organizer)\\b\"\n    if re.search(non_category, text):\n        return False\n\n    if re.search(r\"\\b(?:men'?s?|boys?|male)\\b\", title_l) and not re.search(r\"\\b(?:women|woman|girls?|ladies|lady|female)\\b\", text):\n        return False\n\n    return True",
+   "cost": 0.0008814999999999999,
+   "compiles": true,
+   "precision": 0.9375,
+   "recall": 1.0
+  },
+  "n4": {
+   "code": "def match(title, brand, bullets):\n    title = title or \"\"\n    brand = brand or \"\"\n    bullets = bullets or \"\"\n    text = title + \" \" + brand + \" \" + bullets\n    low = text.lower()\n    # Miscellaneous personal-name listings (e.g. \"Ian Austin\")\n    if re.fullmatch(r\"[A-Z][A-Za-z'.-]*(?:\\s+[A-Z][A-Za-z'.-]*){1,3}\", title.strip()):\n        if not re.search(r\"\\b(inc|ltd|llc|co|company|shop|store|brand)\\b\", title.lower()):\n            return True\n    # Clearly outside the catch-all merchandise category: apparel, jewelry, watches, chargers, bottles, RC parts\n    neg = r\"\\b(blouse|shirt|tshirt|t-shirt|tee|top|jacket|hoodie|sweater|dress|skirt|jeans|trouser|pants|shorts|suit|saree|salwar|kurti|kurta|lehenga|shoe|shoes|sneaker|jordan|earring|earrings|necklace|pendant|bangle|bangles|bracelet|ring|rings|watch|jewellery|jewelry|gemstone|crystal|opal|diamond|charger|charging|usb cable|power bank|bottle|quadcopter|helicopter|spare part|propeller|motor)\\b\"\n    if re.search(neg, low):\n        return False\n    # General merchandise span: electronics accessories, home goods, cleaning tools, stationery, textiles, industrial parts\n    pos = r\"\\b(stylus|backpack|rucksack|easel|curtain|drape|duster|solenoid|electromagnet|refractometer|salinity|artificial (?:fake )?(?:leaves|plant|vine|garland)|hair ?tie|steam iron|notepad|notebook|binder|organiser|organizer|towel|tote|umbrella|mop|brush|cleaner|stationery|pen|pencil|eraser|tape|glue|magnet|sensor|actuator|gauge|meter|tool|kit|garland|vine)\\b\"\n    return bool(re.search(pos, low))\n",
+   "cost": 0.0019293,
+   "compiles": true,
+   "precision": 0.15584415584415584,
+   "recall": 0.8
+  },
+  "n40": {
+   "code": "def match(title, brand, bullets):\n    x = (title or \"\").lower()\n    y = (brand or \"\").lower()\n\n    female = r\"\\b(?:women|women's|womens|woman|girls?|ladies|female)\\b\"\n    if re.search(female, x) or re.search(female, y):\n        return False\n\n    non_bottom = r\"\\b(?:t[- ]?shirt|shirt|tee|kurta|dress|palazzo|shoes?|sneakers?|watch|painting|earphone|headphone|backpack|bag|necklace|bangles?|jewellery|jewelry|shampoo|bottle|flask|sticker|emblem|sofa|belt|cap|hat|socks?|wallet)\\b\"\n    if re.search(non_bottom, x):\n        return False\n\n    male = bool(re.search(r\"\\b(?:men|male|boys?|gents?|gentlemen)\\b\", x + \" \" + y))\n    jeans = bool(re.search(r\"\\bjeans?\\b\", x))\n    denim = bool(re.search(r\"\\bdenim\\b\", x))\n    jogger = bool(re.search(r\"\\bjoggers?\\b\", x))\n\n    denim_bottom = denim and bool(re.search(r\"\\b(?:pants?|bottoms?|trousers?|joggers?|jeans?)\\b\", x))\n    jogger_jeans = jogger and male and bool(re.search(r\"\\b(?:blue|black|grey|gray|khaki|stone|stonewash|rinse|dark|light|multicolou?r)\\b\", x))\n\n    return bool(jeans or denim_bottom or jogger_jeans)",
+   "cost": 0.0026585999999999997,
+   "compiles": true,
+   "precision": 0.8285714285714286,
+   "recall": 0.9666666666666667
+  },
+  "n413": {
+   "code": "def match(title, brand, bullets):\n    t = f\"{title} {brand} {bullets}\".lower()\n    title_l = title.lower()\n\n    if re.search(r\"peinture\\s+huile\\s+sur\\s+toile|oil\\s+on\\s+canvas\", t):\n        return False\n\n    if re.search(r\"screen\\s+protector|laptop\\s+battery|smartwatch|earring|handbag|sneaker|sandals|trousers|bedsheet|slipper|salwar|seeds|pendant|lip\\s+color|teddy|washing\\s+machine\", t):\n        return False\n\n    if re.search(r\"\\bposter\\b\", title_l):\n        return True\n\n    if re.search(r\"\\bposters?\\b\", t) and re.search(r\"wall|print|art|movie|gaming|anime|scartman|paper|framed|unframed|scroll|tin\", t):\n        return True\n\n    if re.search(r\"art\\s+print|photographic\\s+print|artwork\\s+on\\s+paper|wall\\s+art|wall\\s+scroll|wall\\s+painting|canvas\\s+board|framed\\s+print|print\\s+online\\s+buy\", t):\n        return True\n\n    if re.search(r\"\\bmap\\s+of\\b\", t) and re.search(r\"print|poster|photograph|map\", t):\n        return True\n\n    if re.search(r\"yantra\", t) and re.search(r\"framed\", t):\n        return True\n\n    if re.search(r\"scartman\", t):\n        return True\n\n    return False\n",
+   "cost": 0.0014713999999999999,
+   "compiles": true,
+   "precision": 0.4666666666666667,
+   "recall": 0.9333333333333333
+  },
+  "n427": {
+   "code": "str(int(x)) if isinstance(x, int) else format(x, '.2f')",
+   "cost": 0.0001558,
+   "compiles": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "n439": {
+   "code": "def match(title, brand, bullets):\n    text = (title + ' ' + brand + ' ' + bullets).lower()\n\n    if re.search(r'\\b(wireless charger|charging pad|charging dock|charging station|power bank|car charger|cable only|data cable only|screen protector|phone case|phone cover)\\b', text):\n        return False\n\n    power_adapter = re.search(r'\\b(power adapter|usb adapter|ac adapter|wall adapter|travel adapter|charging adapter|power supply|usb charger|wall charger|travel charger|mobile charger|phone charger|smartphone charger|fast charger|quick charger|turbo charger|car charger)\\b', text)\n    charger_adapter = re.search(r'\\b(charger|adapter)\\b', text) and re.search(r'\\b(usb|wall|travel|ac|port|amp|ampere|watt|quick charge|qc|type[- ]?c|micro usb|android|iphone|smartphone|mobile|phone|samsung|huawei|xiaomi|oppo|oneplus|vivo|realme|redmi|galaxy|pixel)\\b', text)\n\n    if not (power_adapter or charger_adapter):\n        return False\n\n    if re.search(r'\\b(charger|adapter|power supply)\\b', text) and re.search(r'\\b(usb|wall|travel|ac|port|amp|ampere|watt|quick charge|qc|type[- ]?c|micro usb|mobile|phone|smartphone|android|iphone|samsung|huawei|xiaomi|oppo|oneplus|vivo|realme|redmi|galaxy|pixel)\\b', text):\n        return True\n\n    return False",
+   "cost": 0.0013325999999999998,
+   "compiles": true,
+   "precision": 0.49122807017543857,
+   "recall": 0.9333333333333333
+  },
+  "n465": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    negative = (\"jewel\", \"necklace\", \"earring\", \"bracelet\", \"pendant\", \"ring\", \"wallet\", \"purse\", \"bag\", \"belt\", \"charger\", \"cable\", \"sunglasses\", \"shoe\", \"sandal\", \"bra\", \"bralette\", \"camisole\", \"crop top\", \"tube top\", \"shirt\", \"shorts\", \"t-shirt\", \"tshirt\", \"keyring\", \"key holder\")\n    if any(n in text for n in negative):\n        return False\n    strong = (\"unstitched\", \"un stitched\", \"un-stitched\", \"semi stitched\", \"semi-stitched\", \"dress material\", \"salwar suit\", \"salwar suits\", \"kurti material\", \"kurta material\", \"suit material\", \"unstitched fabric\", \"unstitched dress\", \"fabric/dress material\")\n    if any(k in text for k in strong):\n        return True\n    if \"kurti\" in text and not any(x in text for x in (\"crop\", \"top for women\", \"t-shirt\")):\n        return True\n    if \"dupatta\" in text and (\"women\" in text or \"ladies\" in text):\n        return True\n    if (\"a-line dress\" in text or \"aline dress\" in text) and (\"cotton\" in text or \"free size\" in text):\n        return True\n    if \"cotton top\" in text and \"embroidery\" in text and \"pack of\" in text:\n        return True\n    return False",
+   "cost": 0.0014504999999999997,
+   "compiles": true,
+   "precision": 0.28865979381443296,
+   "recall": 0.9333333333333333
+  },
+  "n5": {
+   "code": "def match(title, brand, bullets):\n    text = (title or \"\").lower()\n    if not re.search(r'\\b(?:t[\\s\\-_]?shirts?|tshirts?|tees?)\\b', text):\n        return False\n\n    other_item = (\n        r'\\b(?:poster|sticker|decal|battery|screen protector|phone case|diary|'\n        r'notebook|shoes?|footwear|jeans|trousers?|blouse|salwar|saree|'\n        r'underwear|briefs|panties|boxers?|necklace|bracelet|earring|'\n        r'jewellery|seat|clamp|transfer paper|mockup|template)\\b'\n    )\n    if re.search(other_item, text):\n        return False\n\n    return True",
+   "cost": 0.0016834999999999999,
+   "compiles": true,
+   "precision": 0.23529411764705882,
+   "recall": 0.9333333333333333
+  },
+  "n507": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join(x for x in (title, brand, bullets) if isinstance(x, str)).lower()\n\n    accessory = re.search(\n        r\"\\b(band|bands|strap|straps|bumper|case|cover|screen protector|protector|tempered glass|protective cover|skin)\\b\",\n        text,\n    )\n    compatible_device = re.search(\n        r\"\\b(apple watch|iwatch|galaxy watch|galaxy active|fitbit|amazfit|gear s\\d?|gear sport|pebble|fossil q|huawei watch|smart ?watch|smart watch)\\b\",\n        text,\n    )\n    if accessory and compatible_device:\n        return True\n\n    smartwatch = re.search(r\"\\b(smart ?watch|smartwatch|watch ?phone|watch phone)\\b\", text)\n    features = re.search(\n        r\"\\b(bluetooth|sim card|sim|tf card|sd card|camera|calling|call|phone|touch screen|android|ios|activity tracker|fitness)\\b\",\n        text,\n    )\n    if smartwatch and features:\n        return True\n\n    wrist_watch = re.search(r\"\\b(wrist watch|watch phone|watchphone)\\b\", text)\n    if wrist_watch and re.search(r\"\\b(bluetooth|sim|camera|call|calling|phone)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0011381999999999998,
+   "compiles": true,
+   "precision": 0.9354838709677419,
+   "recall": 0.9666666666666667
+  },
+  "n530": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n\n    # Clear in-ear / earbud / earphone product or accessory terms\n    if re.search(\n        r\"\\b(?:in[\\s-]?ear|earbuds?|earphones?|earpieces?|ear\\s*tips?|airpods?)\\b\",\n        text,\n    ):\n        return True\n\n    # Earbud/earphone accessories such as cases, covers, tips, cushions\n    if re.search(\n        r\"\\b(?:earbud|earphone|headphone)\\s+(?:case|cases|cover|covers|tips?|cushions?)\\b\",\n        text,\n    ):\n        return True\n\n    # Sports / running / workout / neckband headsets\n    if re.search(r\"\\b(?:sports?|running|workout|gym|neck[\\s-]?band)\\b\", text) and re.search(\n        r\"\\b(?:headphones?|headset|earphones?|earbuds?)\\b\", text\n    ):\n        return True\n\n    return False",
+   "cost": 0.0012683,
+   "compiles": true,
+   "precision": 0.7,
+   "recall": 0.9333333333333333
+  },
+  "n55": {
+   "code": "def match(title, brand, bullets):\n    text = f\"{title} {brand} {bullets}\".lower()\n    patterns = [\n        r\"\\b(?:action figure|figurine|collectible figure|vinyl figure|bobblehead|doll|plush|stuffed animal)\\b\",\n        r\"\\b(?:lego|building set|building block|model kit|model making|scale model|miniature model|playset|play set|toy soldier|tin toy|designer toy)\\b\",\n        r\"\\b(?:toy|toys|educational toy|learning toy|preschool toy|kids toy|children's toy|science kit|stem toy)\\b\",\n        r\"\\b(?:trading card game|tcg|ccg|theme deck|booster pack|board game|card game|tabletop game|dice game|jigsaw puzzle)\\b\",\n        r\"\\b(?:funko pop|pop vinyl|mighty beanz|beanz|re-ment|trexi|gundam|transformers|wwe rumblers|pokemon terrarium)\\b\",\n        r\"\\b(?:model train|slot car|die-cast|diecast|collector figure|collectible miniature|pendulum clamp)\\b\",\n        r\"\\b(?:starlight canoe|american educational)\\b\",\n    ]\n    if any(re.search(pattern, text) for pattern in patterns):\n        return True\n    return False",
+   "cost": 0.0016871999999999998,
+   "compiles": true,
+   "precision": 0.325,
+   "recall": 0.8666666666666667
+  },
+  "n569": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    strong = bool(re.search(r'\\brc\\b|radio[ -]?control|remote control|quadcopter|multi[- ]?rotor|multicopter|drone|fpv|hobby model|wltoys|syma|hsp|traxxas|hpi|zd racing|lrp|fq777|jjrc|emax|t-motor|pixhawk|rfd900|dynamite', text))\n    comp = bool(re.search(r'propeller|propellers|\\bprops?\\b|blade|battery|lipo|\\besc\\b|electronic speed controller|brushless|motor|flight controller|telemetry|antenna|servo|chassis|tire|tyre|wheel|rim|hex adapter|wing|steering|c-hub|carrier|nozzle|fuel tank|spare parts?|replacement|accessor|wrench|tool|gear|shaft|bearing|connector|sensor|gps|receiver|transmitter|charger|landing gear|body shell|canopy', text))\n    if re.search(r'laptop battery|cell ?phone|watch|earring|dress|trouser|shirt|kurti|shoe|sneaker|wallet|carpet|seeds?|pinata|canvas print|jewel', text):\n        return False\n    if not comp:\n        return False\n    if strong:\n        return True\n    if re.search(r'\\besc\\b', text) and re.search(r'brushless|electronic speed controller|marine esc|\\b\\d+a\\b|\\b\\d-?\\d?s\\b|\\bbl\\b', text):\n        return True\n    if re.search(r'brushless.*motor|motor.*brushless', text) and re.search(r'kv|multi[- ]?rotor|aircraft', text):\n        return True\n    if re.search(r'lipo|li-po', text) and re.search(r'\\bmah\\b|\\d\\.\\d\\s*v|replacement', text):\n        return True\n    if re.search(r'propeller|props?', text) and re.search(r'quadcopter|drone|fpv|ccw|cw', text):\n        return True\n    return False",
+   "cost": 0.0021579999999999998,
+   "compiles": true,
+   "precision": 0.8928571428571429,
+   "recall": 0.8333333333333334
+  },
+  "n582": {
+   "code": "import re\n\ndef match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n\n    # Primary signal: the product is explicitly an earring/earrings.\n    if re.search(r\"\\bearrings?\\b\", text):\n        # Exclude clearly men's/boys' only items; keep women's/girls'/unisex earrings.\n        if re.search(r\"\\b(men|mens|men's|boys|male)\\b\", text) and not re.search(\n            r\"\\b(women|womens|women's|girls|female)\\b\", text\n        ):\n            return False\n        return True\n\n    # Traditional earring types that may appear without the word \"earring\".\n    if re.search(r\"\\b(jhumkha|jhumki|jhumka|chandbali|chandbalis|bali|balis)\\b\", text):\n        return bool(re.search(r\"\\b(women|womens|women's|girls|female|ear)\\b\", text))\n\n    # Clip-on earrings described as clip-ons without the word \"earring\".\n    if re.search(r\"\\bclip[- ]?on\\b\", text) and re.search(r\"\\bear\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0007656999999999999,
+   "compiles": true,
+   "precision": 0.3614457831325301,
+   "recall": 1.0
+  },
+  "n636": {
+   "code": "def match(title, brand, bullets):\n    text = title or \"\"\n    positive = re.compile(\n        r\"\\b(handbags?|hand bags?|shoulder bags?|cross[ -]?body(?: bags?)?|\"\n        r\"satchels?|purses?|fanny packs?|waist (?:bags?|packs?)|\"\n        r\"bum bags?|belt bags?|chest pouch(?:es)?|passport bags?|\"\n        r\"doctor bags?|tote bags?|hobo bags?|sling bags?|\"\n        r\"top[- ]handle bags?)\\b\",\n        re.I,\n    )\n    negative = re.compile(\n        r\"\\b(sleeping bag|gym bag|school bag|laptop bag|backpack|\"\n        r\"travel bag|duffel|dust bag|gift bag|shopping bag|\"\n        r\"bean bag|air bag|tea bag|ice bag|hot water bag)\\b\",\n        re.I,\n    )\n    return bool(positive.search(text)) and not negative.search(text)",
+   "cost": 0.0011446999999999998,
+   "compiles": true,
+   "precision": 0.4666666666666667,
+   "recall": 0.9333333333333333
+  },
+  "n653": {
+   "code": "def match(title, brand, bullets):\n    text = ((title or '') + ' ' + (brand or '') + ' ' + (bullets or '')).lower()\n    if not re.search(r'\\bclocks?\\b', text):\n        return False\n    wall_clock_patterns = [\n        r'wall\\s*clocks?',\n        r'clocks?\\s+for\\s+(?:the\\s+)?wall',\n        r'hanging\\s+clock',\n        r'wall[- ]mount(?:ed)?\\s+clock',\n        r'\\bclock\\b[\\s\\S]{0,60}\\bwall\\b',\n        r'\\bwall\\b[\\s\\S]{0,60}\\bclock\\b'\n    ]\n    return any(re.search(pattern, text) for pattern in wall_clock_patterns)\n",
+   "cost": 0.0011005,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 0.8
+  },
+  "n700": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    reject = [\"dress\", \"frock\", \"shirt\", \"sneaker\", \"shoe\", \"moccasin\", \"pants\", \"necklace\", \"earring\", \"bracelet\", \"bag\", \"shampoo\", \"towel\", \"laptop skin\", \"fuel tank\", \"badge\", \"mask\", \"bedsheet\", \"pillow cover\", \"pendulum clamp\"]\n    if any(word in text for word in reject):\n        return False\n    block_stamp = (\"wooden\" in text or \"wood\" in text) and (\"stamp\" in text or \"block print\" in text or \"printing\" in text)\n    block_context = any(word in text for word in [\"henna\", \"fabric\", \"textile\", \"pottery\", \"clay\", \"ganesh\", \"block\", \"print\"])\n    if block_stamp and block_context:\n        return True\n    art_terms = [\"canvas\", \"painting\", \"wall art\", \"art print\", \"giclee\", \"gallery wrap\", \"gallery wrapped\", \"gallery-wrapped\", \"framed\", \"wall decor\"]\n    if not any(term in text for term in art_terms):\n        return False\n    if any(word in text for word in [\"shirt\", \"dress\", \"bedsheet\", \"laptop skin\", \"sticker\", \"decal\"]):\n        return False\n    return True\n",
+   "cost": 0.0009222999999999999,
+   "compiles": true,
+   "precision": 0.25925925925925924,
+   "recall": 0.9333333333333333
+  },
+  "n701": {
+   "code": "def match(title, brand, bullets):\n    title_l = (title + ' ' + brand).lower()\n    text = (title + ' ' + brand + ' ' + bullets).lower()\n\n    if re.search(r'\\b(formal|sandal|flip[- ]?flop|thong|slipper|crocs|heel|heeled|pump|loafer)\\b', title_l):\n        if not re.search(r'\\b(running|sneakers?|trainers?|athletic|gym|track|boxing|spikes?|insoles?|inserts?)\\b', title_l):\n            return False\n\n    shoe = r'(?:shoes?|sneakers?|trainers?|runners?|spikes?|footwear)'\n    activity = r'(?:running|jogging|gym|gymwear|training|workout|walking|track|field|boxing|athletic|sport|sports|comfort|gel|arch support|plantar|heel spur)'\n\n    if re.search(r'\\b' + activity + r'\\b.*\\b' + shoe + r'\\b', text):\n        return True\n    if re.search(r'\\b' + shoe + r'\\b.*\\b' + activity + r'\\b', text):\n        return True\n    if re.search(r'\\b(?:insoles?|shoe inserts?|arch support inserts?|gel inserts?)\\b', text):\n        return True\n    if re.search(r'\\bnike\\b.*\\b(?:air presto|air max|air force|zoom|react|pegasus|vaporfly|alphafly|dunk|jordan)\\b', title_l):\n        return True\n    if re.search(r'\\bliberty\\b.*\\b(?:force10|sports? lacing)\\b', title_l):\n        return True\n    if re.search(r'\\b(?:sneakers?|running shoes?|track spikes?|boxing shoes?|gym shoes?|walking shoes?|athletic shoes?)\\b', title_l):\n        return True\n\n    return False",
+   "cost": 0.0024698,
+   "compiles": true,
+   "precision": 0.24166666666666667,
+   "recall": 0.9666666666666667
+  },
+  "n739": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand + \" \" + bullets).lower()\n    if re.search(r'\\bcurtains?\\b', text):\n        return True\n    if re.search(r'\\bscreen\\s+door\\b', text) and re.search(r'\\b(magnetic|magnet|mesh|mosquito|mosquitoes|bugs|insect)\\b', text):\n        return True\n    return False",
+   "cost": 0.00048279999999999997,
+   "compiles": true,
+   "precision": 0.8571428571428571,
+   "recall": 1.0
+  },
+  "n74": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if re.search(r\"\\b(shirt|t-shirt|tshirt|dress|saree|sari|kurti|legging|track pant|sandal|shoe|sneaker|sunglass|watch|soap|seed|bulb|tablet case|phone case|mobile cover|comic book)\\b\", text):\n        return False\n    if re.search(r\"\\b(tapestry|wall hanging|wall decor|wall art|wall sign|wall shelf|wall grid|grid panel|photo frame|picture frame|dream catcher|door toran|toran|bandhanwar|wall mount|wall mounted|wall organizer|wall storage|wall sculpture|wall panel|door hanger|nettipattam|menu organizer|take-out menu)\\b\", text):\n        return True\n    if re.search(r\"\\bwall\\b\", text) and re.search(r\"\\b(decor|art|sign|shelf|shelves|hanging|mount|mounted|panel|grid|organizer|storage|frame|sculpture|display|holder)\\b\", text):\n        return True\n    if re.search(r\"\\b(door|kitchen|home|room)\\b\", text) and re.search(r\"\\b(toran|bandhanwar|hanging|wall decor|menu organizer|menu holder)\\b\", text):\n        return True\n    if re.search(r\"\\b(feng shui|vastu|yantra)\\b\", text) and re.search(r\"\\b(coin|coins|tapestry|hanging|panel|wall|good luck)\\b\", text):\n        return True\n    if re.search(r\"\\b(ganesha|ganesh|vishnu|krishna)\\b\", text) and re.search(r\"\\b(wall|puja|mandir|worship|idol|show piece|photo frame|hanging)\\b\", text):\n        return True\n    if re.search(r\"\\b(wpc|jali|grill board)\\b\", text) and re.search(r\"\\b(wall|decor|panel|board)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0017850999999999998,
+   "compiles": true,
+   "precision": 0.2765957446808511,
+   "recall": 0.8666666666666667
+  },
+  "n748": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n    feminine = re.search(r\"\\b(women|woman|womens|girls?|ladies|female)\\b\", text)\n    masculine = re.search(r\"\\b(men|men's|mens|man|mans|unisex|boys?)\\b\", text)\n    if feminine and not masculine:\n        return False\n    if re.search(r\"\\b(sandals?|flip[- ]?flops?|flipflops?|thong\\s+sandals?|floaters?|slides?|chappals?)\\b\", text):\n        return True\n    if re.search(r\"\\b(slippers?|sleepers?|mules?|clogs?)\\b\", text):\n        return False\n    if masculine and re.search(r\"\\b(strollers?|half[- ]shoes?|loafers?)\\b\", text):\n        return True\n    return False\n",
+   "cost": 0.0028085,
+   "compiles": true,
+   "precision": 0.33707865168539325,
+   "recall": 1.0
+  },
+  "n758": {
+   "code": "def match(title, brand, bullets):\n    title_text = (title or \"\").lower()\n    text = \" \".join((title_text, (brand or \"\").lower(), (bullets or \"\").lower()))\n    battery = re.search(r\"\\b(battery|batteries)\\b|\\b\\d{3,5}\\s*mah\\b\", text)\n    phone = re.search(r\"\\b(mobile|phone|smartphone|cell\\s*phone|handset)\\b\", text)\n    phone_brand = re.search(r\"\\b(samsung|htc|huawei|honor|xiaomi|redmi|vivo|sony|motorola|moto|micromax|alcatel|lyf|celkon|panasonic|smg|yu|mi)\\b\", text)\n    accessory = re.search(r\"\\b(cover|case|protector|charger|adapter|cable|holder|stand|skin)\\b\", title_text)\n    other_device = re.search(r\"\\b(laptop|computer|camera|watch|toy|car|vehicle|motorcycle|scooter|ups|inverter|power\\s*bank)\\b\", text)\n    return bool(battery and (phone or phone_brand) and not accessory and not other_device)\n",
+   "cost": 0.0016112,
+   "compiles": true,
+   "precision": 1.0,
+   "recall": 0.9666666666666667
+  },
+  "n761": {
+   "code": "def match(title, brand, bullets):\n    title_l = (title or \"\").lower()\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    if re.search(r\"\\b(lamp|light|lighting|chandelier|ceiling|bag|backpack|shirt|jeans|jacket|sunglasses|pillowcase|mug|sticker|drone|cover|bra|underwear|briefs|belt|suspenders|rucksack|earring|earrings)\\b\", title_l):\n        return False\n    if re.search(r\"\\b(mangalsutra|mangal sutra|mangalsutra-style)\\b\", text):\n        return True\n    if re.search(r\"\\bpendant\\b\", text):\n        return True\n    if re.search(r\"\\bcharm\\b\", text) and re.search(r\"\\b(jewelry|jewellery|bracelet|necklace|chain|bangle|anklet|accessor(y|ies))\\b\", text):\n        return True\n    if re.search(r\"\\bnecklace\\b\", text) and re.search(r\"\\b(pendant|charm|crystal|gemstone|gem|chain)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0018586,
+   "compiles": true,
+   "precision": 0.5283018867924528,
+   "recall": 0.9333333333333333
+  },
+  "n773": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand)).lower()\n    if re.search(r\"\\b(bra|bras|bralette|bralettes|bandeau|bandeaus|brassiere|brassieres)\\b\", text):\n        return True\n    if re.search(r\"\\bposture\\b\", text) and re.search(r\"\\bwomen(?:'s|s)?\\b\", text) and re.search(r\"\\b(shapewear|chest|brace|back)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0008238999999999999,
+   "compiles": true,
+   "precision": 0.967741935483871,
+   "recall": 1.0
+  },
+  "n782": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n\n    if not re.search(r\"\\b(women|woman|womens|ladies|lady|girls|female)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(men|mens|male|boys|boy)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(shorts|skirt|dress|salwar|suit|leggings?|briefs?|underwear|swimwear|sleepwear|bed\\s*sheet)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(trousers?|pants?|palazzos?|culottes?|capris?|bottoms?)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.001683,
+   "compiles": true,
+   "precision": 0.45901639344262296,
+   "recall": 0.9333333333333333
+  },
+  "n787": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title, brand, bullets]).lower()\n\n    vehicle = re.search(\n        r\"\\b(car|cars|auto|automotive|motorcycle|motor cycle|motorbike|bike|bikes|truck|trucks|vehicle|vehicles|suv|sedan|hatchback|pickup|van|royal enfield|enfield|ktm|tvs|ford|renault|jaguar|safari|storme|jupiter|duke|hayabusa|haybusa)\\b\",\n        text,\n    )\n\n    product = re.search(\n        r\"\\b(decal|decals|sticker|stickers|vinyl wrap|wrap sheet|wrap roll|vehicle wrap|vinyl vehicle wrap|emblem|emblems|badge|badges|monogram|tank protector|tank pad|tyre decor|tire sticker|hood sticker|bumper sticker|racing decal)\\b\",\n        text,\n    )\n\n    if vehicle and product:\n        return True\n\n    vinyl_film = re.search(r\"\\b(vinyl|film|wrap|sheet|roll)\\b\", text)\n    adhesive = re.search(r\"\\b(self adhesive|self-adhesive|peel and stick|adhesive backing)\\b\", text)\n    decal_or_wrap = re.search(r\"\\b(decal|decal|sticker|wrap|film|sheet|roll)\\b\", text)\n\n    if vinyl_film and adhesive and decal_or_wrap:\n        return True\n\n    return False",
+   "cost": 0.0019667,
+   "compiles": true,
+   "precision": 0.8285714285714286,
+   "recall": 0.9666666666666667
+  },
+  "n800": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n    patterns = (\n        r\"\\b(face|facial)\\s+(mask|masks|covering|coverings)\\b\",\n        r\"\\bface\\s+cover\\b\",\n        r\"\\b(full\\s+face\\s+cover|mouth\\s+mask|nose\\s+mask)\\b\",\n        r\"\\b(mask|masks)\\s+(pack|powder|sheet|peel[- ]?off|gel|overnight|clay|mud|charcoal|collagen|blackhead|soothing|hydrating|sleeping)\\b\",\n        r\"\\b(sheet|peel[- ]?off|gel|overnight|clay|mud|sleeping|wash[- ]?off|nose|mouth|dust|surgical|disposable|reusable|protective|fashion|cloth|cotton)\\s+(face\\s+)?masks?\\b\",\n        r\"\\b(disposable|reusable|surgical|protective|dust|fashion|mouth|nose)\\s+(face\\s+)?masks?\\b\",\n        r\"\\bface\\b.{0,60}\\b(dust[- ]?proof|mouth\\s+mask|mouth\\s+cover)\\b\",\n    )\n    for pattern in patterns:\n        if re.search(pattern, text):\n            return True\n    return False",
+   "cost": 0.0011443,
+   "compiles": true,
+   "precision": 0.9565217391304348,
+   "recall": 0.7333333333333333
+  },
+  "n803": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n\n    # Clear earring-type terms\n    if re.search(r'\\b(earrings?|jhumkas?|jhumkis?|chandbalis?|danglers?)\\b', text):\n        return True\n\n    # \"Hoop\" or \"stud\" only when jewelry context is present\n    if re.search(r'\\b(hoops?|studs?)\\b', text) and re.search(\n        r'\\b(gold|silver|diamond|cz|stone|jewel|jewellery|jewelry|women|girls|earring)\\b', text\n    ):\n        return True\n\n    # Avoid matching unrelated products that merely mention jewelry/women/girls\n    return False",
+   "cost": 0.0009656999999999999,
+   "compiles": true,
+   "precision": 0.3258426966292135,
+   "recall": 0.9666666666666667
+  },
+  "n804": {
+   "code": "def match(title, brand, bullets):\n    t = f\"{title} {brand} {bullets}\".lower()\n    women = re.search(r\"\\b(women'?s?|woman|girls?|girl'?s|ladies|lady|female)\\b\", t)\n    men_only = re.search(r\"\\b(men'?s?|man|boys?|boy'?s|unisex)\\b\", t) and not women\n    if men_only:\n        return False\n    non_footwear = re.search(\n        r\"\\b(trousers?|pants?|jeans|shorts?|leggings?|shirts?|t-?shirts?|tops?|jackets?|dress(es)?|frock|saree|skirt|palazzo|socks?|shampoo|mug|charger|case|cover|sunglasses|bracelet|chowki|sandal|slippers?|loafers?|boots?|heels?)\\b\",\n        t,\n    )\n    if non_footwear:\n        return False\n    shoe = re.search(\n        r\"\\b(shoes?|sneakers?|trainers?|footwear|running|jogging|walking|gym|athletic|tennis)\\b\",\n        t,\n    )\n    if women and shoe:\n        return True\n    if re.search(r\"\\bbrooks\\b\", t) and re.search(r\"\\blevitate\\b\", t):\n        return True\n    return False",
+   "cost": 0.0011156999999999999,
+   "compiles": true,
+   "precision": 0.4594594594594595,
+   "recall": 0.5666666666666667
+  },
+  "n805": {
+   "code": "def match(title, brand, bullets):\n    text = ((title or \"\") + \" \" + (brand or \"\")).lower()\n    if not text.strip():\n        return False\n\n    # Explicit necklace words are decisive.\n    if re.search(r\"\\bnecklaces?\\b\", text):\n        return True\n\n    # Bridal/temple/haar styles can omit the word \"necklace\".\n    if re.search(r\"\\b(choker|haar)\\b\", text) and re.search(\n        r\"\\b(jewel(?:le)?ry|jewels|bridal|jadau|kundan|gold|silver|diamond|polki|ethnic)\\b\", text\n    ):\n        return True\n    if re.search(r\"\\b(bridal|temple)\\b\", text) and re.search(r\"\\b(jewel(?:le)?ry|jewels|haar)\\b\", text):\n        return True\n\n    # Pendants/chains only when jewelry context is clear.\n    if re.search(r\"\\b(pendant|neck chain|chain pendant|pendant chain)\\b\", text) and re.search(\n        r\"\\b(jewel(?:le)?ry|gold|silver|diamond|crystal|pearl|beads?|oxidized|oxidised|sterling|plated|chain|clavicle)\\b\", text\n    ):\n        return True\n\n    # Beaded/pearl/crystal collars or strands.\n    if re.search(r\"\\b(beads?|beaded|pearls?|crystal)\\b\", text) and re.search(r\"\\b(collar|strand)\\b\", text):\n        return True\n\n    return False",
+   "cost": 0.0022526,
+   "compiles": true,
+   "precision": 0.3333333333333333,
+   "recall": 0.8666666666666667
+  },
+  "n810": {
+   "code": "def match(title, brand, bullets):\n    name = title.lower()\n    footwear = re.search(\n        r'\\b(?:flip[-\\s]?flops?|flipflops?|slippers?|slides?|thong\\s+sandals?|house\\s+slippers?|guest\\s+slippers?|spa\\s+slippers?)\\b',\n        name\n    )\n    if not footwear:\n        return False\n    women = re.search(r'\\b(?:women|womens|woman|ladies|lady|girls?|female)\\b', name)\n    men = re.search(r'\\b(?:men|mens|man|unisex|boys?)\\b', name)\n    if women and not men:\n        return False\n    return True",
+   "cost": 0.0017637999999999998,
+   "compiles": true,
+   "precision": 0.7,
+   "recall": 0.9333333333333333
+  },
+  "n811": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n\n    if re.search(r'\\b(?:charger|chargers|charging|adapter|adapters|adaptor|adaptors)\\b', text):\n        return True\n\n    if re.search(r'\\b(?:usb|micro\\s*usb|type[\\s-]*c)\\b[^.;]{0,40}\\b(?:cable|data|charging|charger|otg)\\b', text):\n        return True\n\n    if re.search(r'\\b(?:otg|data\\s+cable|charging\\s+cable|usb\\s+cable)\\b', text):\n        return True\n\n    if re.search(r'\\b(?:earphones?|earbuds?|headphones?|headsets?|tws|neckband)\\b', text):\n        return True\n\n    if re.search(r'\\b(?:fitness\\s+band|fit\\s*band|fitband|smart\\s*band|fitness\\s+tracker|activity\\s+tracker|smart\\s+wristband)\\b', text):\n        return True\n\n    return False",
+   "cost": 0.0014006000000000001,
+   "compiles": true,
+   "precision": 0.2542372881355932,
+   "recall": 1.0
+  },
+  "n816": {
+   "code": "def match(title, brand, bullets):\n    text = (title + ' ' + brand + ' ' + bullets).lower()\n    patterns = [\n        r'\\bwallets?\\b',\n        r'\\bcard\\s*holder\\b',\n        r'\\bcard\\s*case\\b',\n        r'\\bpassport\\s*holder\\b',\n        r'\\bpassport\\s*case\\b',\n        r'\\bmoney\\s*clip\\b',\n        r'\\bcoin\\s*(holder|purse|pouch|case)\\b',\n        r'\\bkey\\s*(wallet|holder|case)\\b',\n        r'\\bid\\s*(holder|case)\\b',\n        r'\\bcard\\s*organizer\\b',\n    ]\n    for pattern in patterns:\n        if re.search(pattern, text):\n            return True\n    return False",
+   "cost": 0.0002977,
+   "compiles": true,
+   "precision": 0.58,
+   "recall": 0.9666666666666667
+  },
+  "n82": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    text = re.sub(r\"[^a-z0-9]+\", \" \", text)\n\n    not_plush = re.search(\n        r\"\\b(t\\s*shirts?|tshirts?|jeans?|saree|sari|watch(?:es)?|wallet|necklace|jewel(?:le)?ry|\"\n        r\"lipstick|foundation|kajal|soap|slippers?|flip flop|jeggings?|leggings?|nighty|\"\n        r\"body cover|flip cover|phone case|smart ?watch)\\b\", text)\n    if not_plush:\n        return False\n\n    plush_terms = re.search(\n        r\"\\b(plush(?:ie|es)?|stuffed|soft\\s*toys?|soft\\s*stuff|teddy(?:\\s*bears?)?|\"\n        r\"cuddlekins|cuddly|stuffed\\s*animals?|stuffed\\s*dolls?|plush\\s*dolls?)\\b\", text)\n    if plush_terms:\n        return True\n\n    known_plush_brands = re.search(\n        r\"\\b(jellycat|wild\\s+republic|aurora\\s+world|artlist\\s+collection|wows)\\b\", text)\n    if known_plush_brands:\n        return True\n\n    return False",
+   "cost": 0.0017911,
+   "compiles": true,
+   "precision": 0.8666666666666667,
+   "recall": 0.8666666666666667
+  },
+  "n840": {
+   "code": "```python\ndef match(title, brand, bullets):\n    text = re.sub(r\"[^a-z0-9]+\", \" \", (title + \" \" + brand + \" \" + bullets).lower())\n\n    non_kitchen = r\"\\b(t shirt|tshirt|necklace|jewellery|jewelry|back cover|flip cover|phone case|laptop|balloon|balloons|banner|lipstick|charger|adapter|shoes|sneakers|dupatta|shampoo|carpet|soap|pyjama|pajama|jacket|cushion|trousers|mobile|toy)\\b\"\n    if re.search(non_kitchen, text):\n        return False\n\n    kitchen = r\"\\b(airtight|air tight|food|pantry|kitchen|spice|spices|pickle|chutney|cereal|flour|sugar|tea|coffee|rice|pulse|pulses|beans|vegetable|vegetables|fruit|fruits|noodle|noodles|pasta|snack|biscuit|cookie|microwave|refrigerator|fridge|freshness|storage|storing|storge)\\b\"\n    vessel = r\"\\b(container|containers|jar|jars|canister|canisters|box|barni|pot|can|bowl|dispenser)\\b\"\n\n    if re.search(r\"\\b(sprout|sprouts)\\b.*\\b(maker|box|container|bowl)\\b\", text):\n        return True\n    if re.search(r\"\\b(strainer|colander)\\b\", text):\n        return True\n    if re.search(r\"\\b(airtight|air tight)\\b\", text) and re.search(vessel, text):\n        return True\n    if re.search(r\"\\b(glass|mason|ceramic|iron|plastic|steel)\\b\", text) and re.search(r\"\\b(jar|jars|container|containers|canister|canisters|barni)\\b\", text) and (re.search(kitchen, text) or re.search(r\"\\b(lid|lids|cover|set|ml|litre|litter|gallon|gift|pieces?|pack)\\b\", text)):\n        return True\n    if re.search(kitchen, text) and re.search(vessel, text) and re.search(r\"\\b(storage|airtight|air tight|lid|lids|set|ml|litre|litter|gallon|pieces?|pack|drain|tray|gift)\\b\", text):\n        return True\n    if re.search(r\"\\b(jar|jars|container|containers|canister|canisters)\\b\", text) and re.search(r\"\\b(set of|pack of|set|ml|litre|litter|gallon|with lid|lids)\\b\", text):\n        return True\n    if re.search(r\"\\b(super can|magic flow)\\b\", text):\n        return True\n    return False\n```",
+   "cost": 0.0025138999999999995,
+   "compiles": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "n86": {
+   "code": "def match(title, brand, bullets):\n    text = ((title or \"\") + \" \" + (bullets or \"\")).lower()\n    if re.search(r\"\\bsoap\\s*(dispenser|dish|holder|case|cover|container|mold|maker|cutter|shredder|rack|tray|saver|bag|pouch)\\b\", text):\n        return False\n    if re.search(r\"\\bshampoo\\b|\\bconditioner\\b\", text):\n        return False\n    if re.search(r\"\\bsoaps?\\b\", text):\n        return True\n    if re.search(r\"\\b(gel|bath|body|hand)\\s+bars?\\b\", text):\n        return True\n    return False",
+   "cost": 0.0013777,
+   "compiles": true,
+   "precision": 0.6904761904761905,
+   "recall": 0.9666666666666667
+  },
+  "n872": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title, brand, bullets)).lower()\n    if not re.search(r\"\\b(women|woman|womens|ladies|girls|girl's)\\b\", text):\n        return False\n    if re.search(r\"\\b(men's|mens|men)\\b\", text) and not re.search(r\"\\b(women|woman|womens|ladies|girls)\\b\", text):\n        return False\n    ethnic_bottom = re.search(\n        r\"\\b(palazzo|palazzos|plazzo|palazo|churidar|chudidar|churidaar|churidhar|dhoti|patiala|\"\n        r\"parallel\\s+(?:bottom|pant|pants|trouser|trousers)|\"\n        r\"cigarette\\s+(?:pant|pants|trouser|trousers)|\"\n        r\"harem\\s+(?:pant|pants)|\"\n        r\"salwar\\s+(?:pant|pants|bottom|trouser|trousers))\\b\",\n        text\n    )\n    return bool(ethnic_bottom)",
+   "cost": 0.0010275,
+   "compiles": true,
+   "precision": 0.4915254237288136,
+   "recall": 0.9666666666666667
+  },
+  "n876": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join((title or \"\", brand or \"\", bullets or \"\")).lower()\n    if re.search(r\"\\b(bandana|headband|headwrap|headwear|neck gaiter|face cover|scarf|bra|dupatta|bedsheet|pillow|shoes|shirts?|shampoo|battery|laptop|painting|mug|plush|shapewear|leggings|bowl|spoon)\\b\", text):\n        return False\n    jewelry = re.search(r\"\\b(jewellery|jewelry|jewel|jewels|necklace|neck piece|pendant|pendent|choker|haram|mala|earring|earrings|earings|dangler|danglers|maang tika|maang tikka|hathfool)\\b\", text)\n    if not jewelry:\n        return False\n    strong_set = re.search(r\"\\b(jewellery set|jewellery sets|jewelry set|jewelry sets|jewel set|necklace set|pendant set|pendent set|choker set|bridal jewellery|bridal jewelry|haram necklace|necklace and earrings?|necklace/earring|maang tika|maang tikka|hathfool)\\b\", text)\n    if strong_set:\n        return True\n    if re.search(r\"\\b(set|sets|combo)\\b\", text) and re.search(r\"\\b(necklace|choker|haram|pendant|pendent|earring|earrings|earings|maang|hathfool|bridal|kundan|pearl|diamond|zircon|oxidized|oxidised|jewellery|jewelry|jewel)\\b\", text):\n        return True\n    if re.search(r\"\\b(necklace|neck piece|choker|haram|pendant|pendent)\\b\", text) and re.search(r\"\\b(earring|earrings|earings|dangler|danglers)\\b\", text):\n        return True\n    if re.search(r\"\\b(women|woman|girls|ladies|female|bridal|dulhan)\\b\", text) and re.search(r\"\\b(gemstone|agate|agates|kundan|oxidized|oxidised|pearl|cz|zircon|american diamond|cubic zirconia|ethnic|traditional|bridal|gold plated|silver plated|german silver|antique|beads)\\b\", text):\n        if re.search(r\"\\b(earring|earrings|earings|dangler|danglers)\\b\", text) and not re.search(r\"\\b(necklace|neck piece|choker|haram|pendant|pendent|set|sets|jewellery|jewelry|jewel|jewels)\\b\", text):\n            return False\n        return True\n    return False",
+   "cost": 0.0029452,
+   "compiles": true,
+   "precision": 0.2524271844660194,
+   "recall": 0.8666666666666667
+  },
+  "n89": {
+   "code": "def match(title, brand, bullets):\n    t = (title or \"\").lower()\n    b = (brand or \"\").lower()\n    text = t + \" \" + b + \" \" + (bullets or \"\").lower()\n    if re.search(r\"\\b(women|woman|ladies|girls?|female)\\b\", t):\n        return False\n    if not re.search(r\"\\b(men'?s|mens|male)\\b\", t):\n        return False\n    if re.search(r\"\\b(sandal|slipper|flip[\\s-]?flop|boot|heel|oxford|formal|loafer|mule|clog|cover|case|jeans|shirt|dress|ring|lip|mug|bottle|curtain|bra|polo)\\b\", t):\n        return False\n    if re.search(r\"\\b(sneaker|trainer|running shoes?|athletic shoes?|casual shoes?|gym shoes?|tennis shoes?|slip[\\s-]?on)\\b\", t):\n        return True\n    if re.search(r\"\\bshoes?\\b\", t) and re.search(r\"\\b(fila|puma|adidas|skechers|dc|onitsuka|sparx|us polo|louis philippe|flying machine|globe)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0007836999999999999,
+   "compiles": true,
+   "precision": 0.36666666666666664,
+   "recall": 0.36666666666666664
+  },
+  "n890": {
+   "code": "def match(title, brand, bullets):\n    title_low = (title or '').lower()\n    text = ' '.join((title or '', brand or '', bullets or '')).lower()\n\n    outerwear = re.search(\n        r'\\b(?:jackets?|vests?|coats?|outerwear|outwear|blousons?|bombers?|anoraks?|parkas?|windbreakers?|raincoats?|trench|waistcoats?|gilets?)\\b',\n        title_low\n    )\n    if not outerwear:\n        return False\n\n    male = re.search(r\"\\b(?:men|mens|men['\u2019]s|man|male)\\b\", text)\n    female_or_kids = re.search(\n        r\"\\b(?:women|womens|women['\u2019]s|woman|girls?|ladies|female|kids?|boys?)\\b\",\n        text\n    )\n    if female_or_kids and not male:\n        return False\n\n    return True",
+   "cost": 0.002185,
+   "compiles": true,
+   "precision": 0.967741935483871,
+   "recall": 1.0
+  },
+  "n896": {
+   "code": "def match(title, brand, bullets):\n    t = (title + \" \" + brand + \" \" + bullets).lower().replace(\"\u2019\", \"'\")\n    if not re.search(r\"\\b(?:baby[-\\s]?)?girls?\\b|\\bgirl'?s\\b\", t):\n        return False\n    if re.search(r\"\\b(dress|frock|skirt|saree|salwar|bra|ring|bangle|jewell?ery|balloon|charger|screen protector|planter|bottle|plush|figure|belt|shoes?)\\b\", t):\n        return False\n    is_top = re.search(r\"\\b(t[-\\s]?shirt|tee|top|cardigan|pullover|sweatshirt|hoodie)\\b\", t)\n    is_set = re.search(r\"\\b(short sleeve|half sleeves?|t[-\\s]?shirt)\\b.*\\b(set|pant set)\\b|\\b(top and|t[-\\s]?shirt and)\\b\", t)\n    if not (is_top or is_set):\n        return False\n    if re.search(r\"\\b(women's|womens|men's|mens)\\b\", t) and not re.search(r\"\\b(baby[-\\s]?girls?|girls?|girl'?s)\\b\", t):\n        return False\n    return True",
+   "cost": 0.0012297999999999999,
+   "compiles": true,
+   "precision": 0.6904761904761905,
+   "recall": 0.9666666666666667
+  },
+  "n912": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    text = re.sub(r\"[^a-z0-9]+\", \" \", text)\n    if re.search(r\"\\b(?:cushion|pillow)\\s+(?:cover|case)s?\\b\", text):\n        return True\n    if re.search(r\"\\bthrow\\s+pillow\\b\", text) and re.search(r\"\\b(?:cover|case)s?\\b\", text):\n        return True\n    if re.search(r\"\\bpillowcase\\b\", text):\n        if re.search(r\"\\b(?:throw|decor|decorative|cushion|sofa|home|inhouse)\\b\", text):\n            return True\n        if re.search(r\"\\b(?:horse|animal|floral|printed|painting)\\b\", text) and re.search(r\"\\b\\d+\\s*(?:by|x)\\s*\\d+\\b\", text):\n            return True\n    if re.search(r\"\\bchair\\s+pad\\b\", text) and re.search(r\"\\b(?:reversible|cotton)\\b\", text) and re.search(r\"\\b16\\s*(?:inc|inch|inches|x)\\b\", text):\n        return True\n    return False",
+   "cost": 0.0013197999999999999,
+   "compiles": true,
+   "precision": 0.5454545454545454,
+   "recall": 1.0
+  },
+  "n918": {
+   "code": "def match(title, brand, bullets):\n    text = (title + \" \" + brand).lower()\n\n    if not re.search(r\"\\b(women|woman|ladies|lady)\\b\", text):\n        return False\n\n    if re.search(r\"\\b(running|athletic|sports?|sneakers?|trainers?|boots?|loafers?|oxfords?|brogues?)\\b\", text):\n        return False\n\n    return bool(re.search(r\"\\b(slippers?|sandals?|flip[\\s-]?flops?|flats?|wedges?)\\b\", text))",
+   "cost": 0.001156,
+   "compiles": true,
+   "precision": 0.36363636363636365,
+   "recall": 0.9333333333333333
+  },
+  "n92": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title or \"\", brand or \"\", bullets or \"\"]).lower()\n    if re.search(r\"\\b(macbook|laptop|notebook|chromebook)\\b\", text):\n        return False\n\n    has_case = re.search(r\"\\b(cases?|covers?|folios?|shells?|sleeves?|skins?)\\b\", text)\n    if not has_case:\n        return False\n\n    has_tablet = re.search(\n        r\"(ipad|tablet|galaxy\\s+tab|samsung\\s+tab|lenovo\\s+tab|alcatel|matepad|mediapad|sm-t\\d+)\",\n        text\n    )\n    if has_tablet:\n        return True\n\n    has_phone = re.search(\n        r\"\\b(iphone|vivo|oppo|realme|redmi|oneplus|galaxy\\s+[sazm]\\d)\\b\",\n        text\n    )\n    tablet_flip = re.search(r\"\\b(rotating|360)\\b\", text) and re.search(r\"\\bflip\\b\", text) and re.search(r\"\\bstand\\b\", text)\n    return bool(tablet_flip and re.search(r\"\\b(leather|folio|cover|case)\\b\", text) and not has_phone)\n",
+   "cost": 0.0025334999999999997,
+   "compiles": true,
+   "precision": 0.9629629629629629,
+   "recall": 0.8666666666666667
+  },
+  "n977": {
+   "code": "def match(title, brand, bullets):\n    title = (title or \"\").lower()\n    text = \" \".join([title, (brand or \"\").lower(), (bullets or \"\").lower()])\n    if not re.search(r\"\\bbelts?\\b\", title):\n        return False\n    if re.search(r\"\\b(no belt|beltless|without belt|no holes, no belt)\\b\", text):\n        return False\n    if re.search(r\"\\b(bow ?tie|bowtie|suspenders?|swim ?shorts?|swimshort|swimsuit|swimwear|trunks|belt bag|fanny pack|waist bag|pouch|holster|belt buckle)\\b\", text):\n        return False\n    if re.search(r\"\\b(women|womens|ladies|lady|girls?)\\b\", title) and not re.search(r\"\\b(men|mens|male|boys?)\\b\", title):\n        return False\n    male = re.search(r\"\\b(men|mens|male|boys?|gentleman|gents?)\\b\", text)\n    belt_context = re.search(r\"\\b(leather|genuine|synthetic|reversible|formal|casual|canvas|tool|dress|jeans|waist|pin|buckle|rotat\\w*)\\b\", text)\n    return bool(male or belt_context)",
+   "cost": 0.0018429,
+   "compiles": true,
+   "precision": 0.92,
+   "recall": 0.7666666666666667
+  },
+  "n993": {
+   "code": "def match(title, brand, bullets):\n    text = \" \".join([title, brand, bullets]).lower()\n    text = re.sub(r\"[^a-z0-9]+\", \" \", text)\n    if not re.search(r\"\\b(bottle|bottles|sipper|sippers|flask|tumbler)\\b\", text):\n        return False\n    drink = re.search(r\"\\b(water bottle|water bottles|sipper|sippers|fridge bottle|refrigerator bottle|infuser bottle|sports bottle|sports sipper|drinking bottle|copper bottle|glass bottle|milk bottle|aluminum bottle|aluminium bottle|stainless steel bottle|plastic bottle)\\b\", text)\n    if not drink:\n        return False\n    accessory = re.search(r\"\\b(bottle cap|cap pendant|pendant|sticker|decal|cover|case|holder|rack|opener|brush|cleaner|toy|miniature)\\b\", text)\n    if accessory and not re.search(r\"\\b(water bottle|sipper|fridge bottle|infuser bottle)\\b\", text):\n        return False\n    return True",
+   "cost": 0.0014513999999999998,
+   "compiles": true,
+   "precision": 0.5384615384615384,
+   "recall": 0.9333333333333333
+  }
+ },
+ "describe_cost": 0.015861700000000003,
+ "calibration": [
+  {
+   "truth": "n1045",
+   "label": "n1045",
+   "cost": 0.0005451999999999999
+  },
+  {
+   "truth": "n1045",
+   "label": "n1045",
+   "cost": 0.0008246
+  },
+  {
+   "truth": "n1045",
+   "label": "n1045",
+   "cost": 0.000587
+  },
+  {
+   "truth": "n1045",
+   "label": "n1045",
+   "cost": 0.0006167999999999999
+  },
+  {
+   "truth": "n1045",
+   "label": "n1045",
+   "cost": 0.0005377
+  },
+  {
+   "truth": "n5",
+   "label": "n5",
+   "cost": 0.0005726
+  },
+  {
+   "truth": "n5",
+   "label": "n5",
+   "cost": 0.0005533999999999999
+  },
+  {
+   "truth": "n5",
+   "label": "n5",
+   "cost": 0.0005979
+  },
+  {
+   "truth": "n5",
+   "label": "n5",
+   "cost": 0.0006122
+  },
+  {
+   "truth": "n5",
+   "label": "n5",
+   "cost": 0.000576
+  },
+  {
+   "truth": "n1251",
+   "label": "n1251",
+   "cost": 0.0005362
+  },
+  {
+   "truth": "n1251",
+   "label": "n1251",
+   "cost": 0.0005306999999999999
+  },
+  {
+   "truth": "n1251",
+   "label": "n1251",
+   "cost": 0.0005380000000000001
+  },
+  {
+   "truth": "n1251",
+   "label": "n1251",
+   "cost": 0.0005303
+  },
+  {
+   "truth": "n1251",
+   "label": "n1251",
+   "cost": 0.0005339
+  },
+  {
+   "truth": "n1052",
+   "label": "n1052",
+   "cost": 0.0005356
+  },
+  {
+   "truth": "n1052",
+   "label": "n1052",
+   "cost": 9.94e-05
+  },
+  {
+   "truth": "n1052",
+   "label": "n1052",
+   "cost": 0.0005357
+  },
+  {
+   "truth": "n1052",
+   "label": "n1052",
+   "cost": 0.0005736999999999999
+  },
+  {
+   "truth": "n1052",
+   "label": "n1052",
+   "cost": 0.0005396999999999999
+  },
+  {
+   "truth": "n4",
+   "label": "n4",
+   "cost": 0.0005386
+  },
+  {
+   "truth": "n4",
+   "label": "n816",
+   "cost": 0.0001949
+  },
+  {
+   "truth": "n4",
+   "label": "n4",
+   "cost": 0.0005884
+  },
+  {
+   "truth": "n4",
+   "label": "n4",
+   "cost": 0.0005721
+  },
+  {
+   "truth": "n4",
+   "label": "n4",
+   "cost": 0.0005491
+  },
+  {
+   "truth": "n374",
+   "label": "n374",
+   "cost": 0.0005468
+  },
+  {
+   "truth": "n374",
+   "label": "n374",
+   "cost": 8.16e-05
+  },
+  {
+   "truth": "n374",
+   "label": "n374",
+   "cost": 8.1e-05
+  },
+  {
+   "truth": "n374",
+   "label": "n374",
+   "cost": 0.0005287
+  },
+  {
+   "truth": "n374",
+   "label": "n374",
+   "cost": 7.859999999999999e-05
+  },
+  {
+   "truth": "n1295",
+   "label": "n1295",
+   "cost": 0.0001001
+  },
+  {
+   "truth": "n1295",
+   "label": "n1295",
+   "cost": 0.00056
+  },
+  {
+   "truth": "n1295",
+   "label": "n1295",
+   "cost": 0.00010869999999999999
+  },
+  {
+   "truth": "n1295",
+   "label": "n92",
+   "cost": 8.3e-05
+  },
+  {
+   "truth": "n1295",
+   "label": "n1295",
+   "cost": 0.0001216
+  },
+  {
+   "truth": "n1024",
+   "label": "n1024",
+   "cost": 0.0005468
+  },
+  {
+   "truth": "n1024",
+   "label": "n1024",
+   "cost": 0.0005315
+  },
+  {
+   "truth": "n1024",
+   "label": "n1024",
+   "cost": 0.0005291
+  },
+  {
+   "truth": "n1024",
+   "label": "n1024",
+   "cost": 0.0005426
+  },
+  {
+   "truth": "n1024",
+   "label": "n1024",
+   "cost": 8.639999999999999e-05
+  },
+  {
+   "truth": "n773",
+   "label": "n773",
+   "cost": 7.34e-05
+  },
+  {
+   "truth": "n773",
+   "label": "n773",
+   "cost": 9.329999999999999e-05
+  },
+  {
+   "truth": "n773",
+   "label": "n773",
+   "cost": 7.15e-05
+  },
+  {
+   "truth": "n773",
+   "label": "n773",
+   "cost": 6.76e-05
+  },
+  {
+   "truth": "n773",
+   "label": "n773",
+   "cost": 7.63e-05
+  },
+  {
+   "truth": "n1724",
+   "label": "n1724",
+   "cost": 7.52e-05
+  },
+  {
+   "truth": "n1724",
+   "label": "n1724",
+   "cost": 0.0005331
+  },
+  {
+   "truth": "n1724",
+   "label": "n1724",
+   "cost": 0.0006426
+  },
+  {
+   "truth": "n1724",
+   "label": "n1724",
+   "cost": 0.0005813
+  },
+  {
+   "truth": "n1724",
+   "label": "n1724",
+   "cost": 7.23e-05
+  },
+  {
+   "truth": "n1194",
+   "label": "n1194",
+   "cost": 0.00015209999999999998
+  },
+  {
+   "truth": "n1194",
+   "label": "n1194",
+   "cost": 0.0001795
+  },
+  {
+   "truth": "n1194",
+   "label": "n1194",
+   "cost": 0.0005453999999999999
+  },
+  {
+   "truth": "n1194",
+   "label": "n1194",
+   "cost": 0.0001436
+  },
+  {
+   "truth": "n1194",
+   "label": "n1194",
+   "cost": 0.0005909
+  },
+  {
+   "truth": "n701",
+   "label": "n701",
+   "cost": 0.00017010000000000001
+  },
+  {
+   "truth": "n701",
+   "label": "n701",
+   "cost": 0.0006638999999999999
+  },
+  {
+   "truth": "n701",
+   "label": "n89",
+   "cost": 0.0006948999999999999
+  },
+  {
+   "truth": "n701",
+   "label": "n701",
+   "cost": 7.4e-05
+  },
+  {
+   "truth": "n701",
+   "label": "n701",
+   "cost": 0.0001259
+  },
+  {
+   "truth": "n11",
+   "label": "n11",
+   "cost": 7.979999999999999e-05
+  },
+  {
+   "truth": "n11",
+   "label": "n11",
+   "cost": 7.479999999999999e-05
+  },
+  {
+   "truth": "n11",
+   "label": "n11",
+   "cost": 9.8e-05
+  },
+  {
+   "truth": "n11",
+   "label": "n4",
+   "cost": 0.0006157999999999999
+  },
+  {
+   "truth": "n11",
+   "label": "n11",
+   "cost": 9.92e-05
+  },
+  {
+   "truth": "n739",
+   "label": "n739",
+   "cost": 0.0005359
+  },
+  {
+   "truth": "n739",
+   "label": "n739",
+   "cost": 7.82e-05
+  },
+  {
+   "truth": "n739",
+   "label": "n739",
+   "cost": 7.02e-05
+  },
+  {
+   "truth": "n739",
+   "label": "n739",
+   "cost": 0.0005369
+  },
+  {
+   "truth": "n739",
+   "label": "n739",
+   "cost": 7.000000000000001e-05
+  },
+  {
+   "truth": "n1049",
+   "label": "n1049",
+   "cost": 8.49e-05
+  },
+  {
+   "truth": "n1049",
+   "label": "n1049",
+   "cost": 0.0005685
+  },
+  {
+   "truth": "n1049",
+   "label": "n1049",
+   "cost": 0.000552
+  },
+  {
+   "truth": "n1049",
+   "label": "n1049",
+   "cost": 0.0005792
+  },
+  {
+   "truth": "n1049",
+   "label": "n1049",
+   "cost": 0.0001003
+  },
+  {
+   "truth": "n89",
+   "label": "n1409",
+   "cost": 0.0005871
+  },
+  {
+   "truth": "n89",
+   "label": "n89",
+   "cost": 0.0001013
+  },
+  {
+   "truth": "n89",
+   "label": "n1538",
+   "cost": 0.00010109999999999999
+  },
+  {
+   "truth": "n89",
+   "label": "n89",
+   "cost": 7.87e-05
+  },
+  {
+   "truth": "n89",
+   "label": "n89",
+   "cost": 9.659999999999999e-05
+  },
+  {
+   "truth": "n251",
+   "label": "n251",
+   "cost": 9.989999999999999e-05
+  },
+  {
+   "truth": "n251",
+   "label": "n1296",
+   "cost": 0.00010219999999999999
+  },
+  {
+   "truth": "n251",
+   "label": "n4",
+   "cost": 0.0005736
+  },
+  {
+   "truth": "n251",
+   "label": "n251",
+   "cost": 0.0005556
+  },
+  {
+   "truth": "n251",
+   "label": "n55",
+   "cost": 0.0005964999999999999
+  },
+  {
+   "truth": "n1186",
+   "label": "n918",
+   "cost": 9.739999999999998e-05
+  },
+  {
+   "truth": "n1186",
+   "label": "n1186",
+   "cost": 0.00012609999999999998
+  },
+  {
+   "truth": "n1186",
+   "label": "n1186",
+   "cost": 0.0001142
+  },
+  {
+   "truth": "n1186",
+   "label": "n918",
+   "cost": 0.0006663999999999999
+  },
+  {
+   "truth": "n1186",
+   "label": "n1186",
+   "cost": 0.0005396999999999999
+  },
+  {
+   "truth": "n803",
+   "label": "n803",
+   "cost": 0.0010590999999999999
+  },
+  {
+   "truth": "n803",
+   "label": "n582",
+   "cost": 0.0006263999999999999
+  },
+  {
+   "truth": "n803",
+   "label": "n582",
+   "cost": 0.00014419999999999998
+  },
+  {
+   "truth": "n803",
+   "label": "n803",
+   "cost": 0.0002412
+  },
+  {
+   "truth": "n803",
+   "label": "n582",
+   "cost": 7.999999999999999e-05
+  },
+  {
+   "truth": "n1687",
+   "label": "n1922",
+   "cost": 7.510000000000001e-05
+  },
+  {
+   "truth": "n1687",
+   "label": "n1687",
+   "cost": 9.979999999999999e-05
+  },
+  {
+   "truth": "n1687",
+   "label": "n1922",
+   "cost": 0.0001475
+  },
+  {
+   "truth": "n1687",
+   "label": "n1687",
+   "cost": 0.00015869999999999998
+  },
+  {
+   "truth": "n1687",
+   "label": "n1687",
+   "cost": 0.0002367
+  },
+  {
+   "truth": "n40",
+   "label": "n40",
+   "cost": 6.84e-05
+  },
+  {
+   "truth": "n40",
+   "label": "n40",
+   "cost": 7.66e-05
+  },
+  {
+   "truth": "n40",
+   "label": "n40",
+   "cost": 0.0005327
+  },
+  {
+   "truth": "n40",
+   "label": "n40",
+   "cost": 8.499999999999999e-05
+  },
+  {
+   "truth": "n40",
+   "label": "n40",
+   "cost": 7.6e-05
+  },
+  {
+   "truth": "n1084",
+   "label": "n1084",
+   "cost": 0.0005539999999999999
+  },
+  {
+   "truth": "n1084",
+   "label": "n1084",
+   "cost": 8.409999999999998e-05
+  },
+  {
+   "truth": "n1084",
+   "label": "n1084",
+   "cost": 9.559999999999999e-05
+  },
+  {
+   "truth": "n1084",
+   "label": "n1084",
+   "cost": 7.7e-05
+  },
+  {
+   "truth": "n1084",
+   "label": "n1084",
+   "cost": 7.979999999999999e-05
+  },
+  {
+   "truth": "n413",
+   "label": "n413",
+   "cost": 9.519999999999998e-05
+  },
+  {
+   "truth": "n413",
+   "label": "n413",
+   "cost": 0.0001258
+  },
+  {
+   "truth": "n413",
+   "label": "n700",
+   "cost": 0.00045719999999999995
+  },
+  {
+   "truth": "n413",
+   "label": "n413",
+   "cost": 9.74e-05
+  },
+  {
+   "truth": "n413",
+   "label": "n413",
+   "cost": 0.0001017
+  },
+  {
+   "truth": "n1003",
+   "label": "n1003",
+   "cost": 7.639999999999999e-05
+  },
+  {
+   "truth": "n1003",
+   "label": "n5",
+   "cost": 0.0006245999999999999
+  },
+  {
+   "truth": "n1003",
+   "label": "n1003",
+   "cost": 9.57e-05
+  },
+  {
+   "truth": "n1003",
+   "label": "n1003",
+   "cost": 7.47e-05
+  },
+  {
+   "truth": "n1003",
+   "label": "n1003",
+   "cost": 9.609999999999999e-05
+  },
+  {
+   "truth": "n465",
+   "label": "n1486",
+   "cost": 7.989999999999999e-05
+  },
+  {
+   "truth": "n465",
+   "label": "n465",
+   "cost": 0.0001567
+  },
+  {
+   "truth": "n465",
+   "label": "n465",
+   "cost": 0.00010619999999999999
+  },
+  {
+   "truth": "n465",
+   "label": "n465",
+   "cost": 8.85e-05
+  },
+  {
+   "truth": "n465",
+   "label": "n465",
+   "cost": 7.15e-05
+  },
+  {
+   "truth": "n1213",
+   "label": "n1213",
+   "cost": 7.69e-05
+  },
+  {
+   "truth": "n1213",
+   "label": "n1213",
+   "cost": 7.3e-05
+  },
+  {
+   "truth": "n1213",
+   "label": "n1213",
+   "cost": 7.319999999999999e-05
+  },
+  {
+   "truth": "n1213",
+   "label": "n1213",
+   "cost": 6.84e-05
+  },
+  {
+   "truth": "n1213",
+   "label": "n1213",
+   "cost": 0.00054
+  },
+  {
+   "truth": "n55",
+   "label": "n55",
+   "cost": 0.000134
+  },
+  {
+   "truth": "n55",
+   "label": "n55",
+   "cost": 7.56e-05
+  },
+  {
+   "truth": "n55",
+   "label": "n4",
+   "cost": 0.00012639999999999998
+  },
+  {
+   "truth": "n55",
+   "label": "n55",
+   "cost": 0.0005529
+  },
+  {
+   "truth": "n55",
+   "label": "n55",
+   "cost": 9.389999999999999e-05
+  },
+  {
+   "truth": "n1254",
+   "label": "n1254",
+   "cost": 7.780000000000001e-05
+  },
+  {
+   "truth": "n1254",
+   "label": "n1254",
+   "cost": 8.23e-05
+  },
+  {
+   "truth": "n1254",
+   "label": "n1254",
+   "cost": 7.43e-05
+  },
+  {
+   "truth": "n1254",
+   "label": "n1254",
+   "cost": 8.79e-05
+  },
+  {
+   "truth": "n1254",
+   "label": "n1254",
+   "cost": 8.4e-05
+  },
+  {
+   "truth": "n1590",
+   "label": "n4",
+   "cost": 0.0007124
+  },
+  {
+   "truth": "n1590",
+   "label": "n1590",
+   "cost": 0.0005287
+  },
+  {
+   "truth": "n1590",
+   "label": "n1590",
+   "cost": 9.34e-05
+  },
+  {
+   "truth": "n1590",
+   "label": "n1590",
+   "cost": 6.939999999999999e-05
+  },
+  {
+   "truth": "n1590",
+   "label": "n1590",
+   "cost": 0.0005461999999999999
+  },
+  {
+   "truth": "n1409",
+   "label": "n1409",
+   "cost": 0.0005417999999999999
+  },
+  {
+   "truth": "n1409",
+   "label": "n368",
+   "cost": 8.19e-05
+  },
+  {
+   "truth": "n1409",
+   "label": "n1409",
+   "cost": 7.6e-05
+  },
+  {
+   "truth": "n1409",
+   "label": "n368",
+   "cost": 0.000108
+  },
+  {
+   "truth": "n1409",
+   "label": "n1409",
+   "cost": 8.59e-05
+  },
+  {
+   "truth": "n912",
+   "label": "n912",
+   "cost": 6.91e-05
+  },
+  {
+   "truth": "n912",
+   "label": "n912",
+   "cost": 7.319999999999999e-05
+  },
+  {
+   "truth": "n912",
+   "label": "n912",
+   "cost": 7.52e-05
+  },
+  {
+   "truth": "n912",
+   "label": "n912",
+   "cost": 7.510000000000001e-05
+  },
+  {
+   "truth": "n912",
+   "label": "n912",
+   "cost": 9.57e-05
+  },
+  {
+   "truth": "n840",
+   "label": "n840",
+   "cost": 0.00016219999999999999
+  },
+  {
+   "truth": "n840",
+   "label": "n840",
+   "cost": 7.15e-05
+  },
+  {
+   "truth": "n840",
+   "label": "n840",
+   "cost": 0.00010619999999999999
+  },
+  {
+   "truth": "n840",
+   "label": "n840",
+   "cost": 0.00016350000000000002
+  },
+  {
+   "truth": "n840",
+   "label": "n840",
+   "cost": 7.72e-05
+  },
+  {
+   "truth": "n810",
+   "label": "n810",
+   "cost": 0.0002661
+  },
+  {
+   "truth": "n810",
+   "label": "n810",
+   "cost": 9.01e-05
+  },
+  {
+   "truth": "n810",
+   "label": "n810",
+   "cost": 0.0001223
+  },
+  {
+   "truth": "n810",
+   "label": "n311",
+   "cost": 0.0022952
+  },
+  {
+   "truth": "n810",
+   "label": "n368",
+   "cost": 0.0005367
+  },
+  {
+   "truth": "n1296",
+   "label": "n1296",
+   "cost": 8.599999999999999e-05
+  },
+  {
+   "truth": "n1296",
+   "label": "n1296",
+   "cost": 0.0005432999999999999
+  },
+  {
+   "truth": "n1296",
+   "label": "n1296",
+   "cost": 7.769999999999999e-05
+  },
+  {
+   "truth": "n1296",
+   "label": "n761",
+   "cost": 9.999999999999999e-05
+  },
+  {
+   "truth": "n1296",
+   "label": "n1296",
+   "cost": 9.63e-05
+  },
+  {
+   "truth": "n74",
+   "label": "n74",
+   "cost": 9.410000000000001e-05
+  },
+  {
+   "truth": "n74",
+   "label": "n74",
+   "cost": 9.36e-05
+  },
+  {
+   "truth": "n74",
+   "label": "n74",
+   "cost": 0.00012419999999999998
+  },
+  {
+   "truth": "n74",
+   "label": "n4",
+   "cost": 9.51e-05
+  },
+  {
+   "truth": "n74",
+   "label": "n74",
+   "cost": 0.00020659999999999998
+  },
+  {
+   "truth": "n324",
+   "label": "n324",
+   "cost": 7.83e-05
+  },
+  {
+   "truth": "n324",
+   "label": "n324",
+   "cost": 7.42e-05
+  },
+  {
+   "truth": "n324",
+   "label": "n324",
+   "cost": 7.36e-05
+  },
+  {
+   "truth": "n324",
+   "label": "n324",
+   "cost": 7.92e-05
+  },
+  {
+   "truth": "n324",
+   "label": "n324",
+   "cost": 7.8e-05
+  },
+  {
+   "truth": "n1287",
+   "label": "n1287",
+   "cost": 0.0001147
+  },
+  {
+   "truth": "n1287",
+   "label": "n1287",
+   "cost": 0.0001087
+  },
+  {
+   "truth": "n1287",
+   "label": "n1287",
+   "cost": 0.0001026
+  },
+  {
+   "truth": "n1287",
+   "label": "n1358",
+   "cost": 0.0001365
+  },
+  {
+   "truth": "n1287",
+   "label": "n1287",
+   "cost": 0.000547
+  },
+  {
+   "truth": "n2472",
+   "label": "n2472",
+   "cost": 9.57e-05
+  },
+  {
+   "truth": "n2472",
+   "label": "n2472",
+   "cost": 0.0002688
+  },
+  {
+   "truth": "n2472",
+   "label": "n2472",
+   "cost": 0.0001003
+  },
+  {
+   "truth": "n2472",
+   "label": "n2472",
+   "cost": 0.00016869999999999998
+  },
+  {
+   "truth": "n2472",
+   "label": "n2472",
+   "cost": 7.18e-05
+  },
+  {
+   "truth": "n700",
+   "label": "n700",
+   "cost": 0.0001369
+  },
+  {
+   "truth": "n700",
+   "label": "n700",
+   "cost": 0.0005779
+  },
+  {
+   "truth": "n700",
+   "label": "n700",
+   "cost": 7.35e-05
+  },
+  {
+   "truth": "n700",
+   "label": "n4",
+   "cost": 0.00018419999999999998
+  },
+  {
+   "truth": "n700",
+   "label": "n413",
+   "cost": 0.0010561
+  },
+  {
+   "truth": "n1313",
+   "label": "n1313",
+   "cost": 8.469999999999999e-05
+  },
+  {
+   "truth": "n1313",
+   "label": "n1313",
+   "cost": 8.060000000000001e-05
+  },
+  {
+   "truth": "n1313",
+   "label": "n1313",
+   "cost": 7.68e-05
+  },
+  {
+   "truth": "n1313",
+   "label": "n1313",
+   "cost": 7.5e-05
+  },
+  {
+   "truth": "n1313",
+   "label": "n1313",
+   "cost": 8.18e-05
+  },
+  {
+   "truth": "n289",
+   "label": "n289",
+   "cost": 0.00011420000000000001
+  },
+  {
+   "truth": "n289",
+   "label": "n289",
+   "cost": 9.439999999999999e-05
+  },
+  {
+   "truth": "n289",
+   "label": "n289",
+   "cost": 7.76e-05
+  },
+  {
+   "truth": "n289",
+   "label": "n289",
+   "cost": 8.97e-05
+  },
+  {
+   "truth": "n289",
+   "label": "n427",
+   "cost": 7.59e-05
+  },
+  {
+   "truth": "n396",
+   "label": "n396",
+   "cost": 9.429999999999999e-05
+  },
+  {
+   "truth": "n396",
+   "label": "n396",
+   "cost": 7.099999999999999e-05
+  },
+  {
+   "truth": "n396",
+   "label": "n396",
+   "cost": 7.979999999999999e-05
+  },
+  {
+   "truth": "n396",
+   "label": "n396",
+   "cost": 9.28e-05
+  },
+  {
+   "truth": "n396",
+   "label": "n396",
+   "cost": 7.869999999999999e-05
+  },
+  {
+   "truth": "n782",
+   "label": "n782",
+   "cost": 8.59e-05
+  },
+  {
+   "truth": "n782",
+   "label": "n782",
+   "cost": 0.0001582
+  },
+  {
+   "truth": "n782",
+   "label": "n872",
+   "cost": 8.759999999999999e-05
+  },
+  {
+   "truth": "n782",
+   "label": "n1058",
+   "cost": 8.19e-05
+  },
+  {
+   "truth": "n782",
+   "label": "n782",
+   "cost": 9.099999999999999e-05
+  },
+  {
+   "truth": "n117",
+   "label": "n117",
+   "cost": 0.00013440000000000001
+  },
+  {
+   "truth": "n117",
+   "label": "n117",
+   "cost": 0.0001519
+  },
+  {
+   "truth": "n117",
+   "label": "n117",
+   "cost": 0.0002182
+  },
+  {
+   "truth": "n117",
+   "label": "n117",
+   "cost": 0.0001432
+  },
+  {
+   "truth": "n117",
+   "label": "n117",
+   "cost": 0.0004288
+  },
+  {
+   "truth": "n255",
+   "label": "n255",
+   "cost": 7.78e-05
+  },
+  {
+   "truth": "n255",
+   "label": "n1171",
+   "cost": 0.00016649999999999998
+  },
+  {
+   "truth": "n255",
+   "label": "n255",
+   "cost": 6.64e-05
+  },
+  {
+   "truth": "n255",
+   "label": "n255",
+   "cost": 6.95e-05
+  },
+  {
+   "truth": "n255",
+   "label": "n255",
+   "cost": 7.02e-05
+  },
+  {
+   "truth": "n872",
+   "label": "n872",
+   "cost": 8.13e-05
+  },
+  {
+   "truth": "n872",
+   "label": "n1486",
+   "cost": 0.0001165
+  },
+  {
+   "truth": "n872",
+   "label": "n872",
+   "cost": 7.86e-05
+  },
+  {
+   "truth": "n872",
+   "label": "n872",
+   "cost": 0.00020879999999999998
+  },
+  {
+   "truth": "n872",
+   "label": "n872",
+   "cost": 0.00013869999999999998
+  },
+  {
+   "truth": "n1040",
+   "label": "n1040",
+   "cost": 7.21e-05
+  },
+  {
+   "truth": "n1040",
+   "label": "n1040",
+   "cost": 7.28e-05
+  },
+  {
+   "truth": "n1040",
+   "label": "n1040",
+   "cost": 7.79e-05
+  },
+  {
+   "truth": "n1040",
+   "label": "n1040",
+   "cost": 7.489999999999999e-05
+  },
+  {
+   "truth": "n1040",
+   "label": "n1040",
+   "cost": 7.74e-05
+  },
+  {
+   "truth": "n876",
+   "label": "n876",
+   "cost": 0.00010329999999999999
+  },
+  {
+   "truth": "n876",
+   "label": "n876",
+   "cost": 0.0002555
+  },
+  {
+   "truth": "n876",
+   "label": "n876",
+   "cost": 0.0001082
+  },
+  {
+   "truth": "n876",
+   "label": "n876",
+   "cost": 9.91e-05
+  },
+  {
+   "truth": "n876",
+   "label": "n805",
+   "cost": 0.0001114
+  },
+  {
+   "truth": "n1209",
+   "label": "n255",
+   "cost": 0.0001245
+  },
+  {
+   "truth": "n1209",
+   "label": "n1209",
+   "cost": 7.91e-05
+  },
+  {
+   "truth": "n1209",
+   "label": "n1209",
+   "cost": 7.73e-05
+  },
+  {
+   "truth": "n1209",
+   "label": "n1209",
+   "cost": 7.35e-05
+  },
+  {
+   "truth": "n1209",
+   "label": "n1209",
+   "cost": 7.03e-05
+  },
+  {
+   "truth": "n1592",
+   "label": "n1592",
+   "cost": 0.0015318999999999999
+  },
+  {
+   "truth": "n1592",
+   "label": "n1687",
+   "cost": 0.00017059999999999997
+  },
+  {
+   "truth": "n1592",
+   "label": "n1592",
+   "cost": 7.23e-05
+  },
+  {
+   "truth": "n1592",
+   "label": "n1592",
+   "cost": 7.719999999999999e-05
+  },
+  {
+   "truth": "n1592",
+   "label": "n1592",
+   "cost": 7.5e-05
+  },
+  {
+   "truth": "n1486",
+   "label": "n465",
+   "cost": 0.0001571
+  },
+  {
+   "truth": "n1486",
+   "label": "n1251",
+   "cost": 0.00016219999999999999
+  },
+  {
+   "truth": "n1486",
+   "label": "n465",
+   "cost": 0.0005332
+  },
+  {
+   "truth": "n1486",
+   "label": "n1486",
+   "cost": 0.0001222
+  },
+  {
+   "truth": "n1486",
+   "label": "n1486",
+   "cost": 0.000107
+  },
+  {
+   "truth": "n805",
+   "label": "n761",
+   "cost": 0.0001021
+  },
+  {
+   "truth": "n805",
+   "label": "n1287",
+   "cost": 0.0004791
+  },
+  {
+   "truth": "n805",
+   "label": "n805",
+   "cost": 6.939999999999999e-05
+  },
+  {
+   "truth": "n805",
+   "label": "n1287",
+   "cost": 0.0003017
+  },
+  {
+   "truth": "n805",
+   "label": "n805",
+   "cost": 8.659999999999999e-05
+  },
+  {
+   "truth": "n22",
+   "label": "n22",
+   "cost": 7.35e-05
+  },
+  {
+   "truth": "n22",
+   "label": "n22",
+   "cost": 8.889999999999999e-05
+  },
+  {
+   "truth": "n22",
+   "label": "n22",
+   "cost": 8.779999999999999e-05
+  },
+  {
+   "truth": "n22",
+   "label": "n22",
+   "cost": 7.07e-05
+  },
+  {
+   "truth": "n22",
+   "label": "n22",
+   "cost": 7.500000000000001e-05
+  },
+  {
+   "truth": "n1538",
+   "label": "n804",
+   "cost": 0.0001677
+  },
+  {
+   "truth": "n1538",
+   "label": "n1538",
+   "cost": 0.0001428
+  },
+  {
+   "truth": "n1538",
+   "label": "n1538",
+   "cost": 9.889999999999999e-05
+  },
+  {
+   "truth": "n1538",
+   "label": "n1538",
+   "cost": 0.0001538
+  },
+  {
+   "truth": "n1538",
+   "label": "n1538",
+   "cost": 0.0001047
+  },
+  {
+   "truth": "n1922",
+   "label": "n1922",
+   "cost": 0.00015
+  },
+  {
+   "truth": "n1922",
+   "label": "n1922",
+   "cost": 9.8e-05
+  },
+  {
+   "truth": "n1922",
+   "label": "n1687",
+   "cost": 0.0001049
+  },
+  {
+   "truth": "n1922",
+   "label": "n4",
+   "cost": 0.0002419
+  },
+  {
+   "truth": "n1922",
+   "label": "n1313",
+   "cost": 9.879999999999999e-05
+  },
+  {
+   "truth": "n896",
+   "label": "n896",
+   "cost": 7.84e-05
+  },
+  {
+   "truth": "n896",
+   "label": "n896",
+   "cost": 7.659999999999999e-05
+  },
+  {
+   "truth": "n896",
+   "label": "n896",
+   "cost": 7.24e-05
+  },
+  {
+   "truth": "n896",
+   "label": "n896",
+   "cost": 7.049999999999999e-05
+  },
+  {
+   "truth": "n896",
+   "label": "n896",
+   "cost": 8.4e-05
+  },
+  {
+   "truth": "n1058",
+   "label": "n1058",
+   "cost": 8.429999999999999e-05
+  },
+  {
+   "truth": "n1058",
+   "label": "n1058",
+   "cost": 0.0001035
+  },
+  {
+   "truth": "n1058",
+   "label": "n1058",
+   "cost": 9.439999999999999e-05
+  },
+  {
+   "truth": "n1058",
+   "label": "n1058",
+   "cost": 0.0001064
+  },
+  {
+   "truth": "n1058",
+   "label": "n1058",
+   "cost": 7.6e-05
+  },
+  {
+   "truth": "n1017",
+   "label": "n4",
+   "cost": 0.00014
+  },
+  {
+   "truth": "n1017",
+   "label": "n1017",
+   "cost": 7.08e-05
+  },
+  {
+   "truth": "n1017",
+   "label": "n1017",
+   "cost": 7.13e-05
+  },
+  {
+   "truth": "n1017",
+   "label": "n1017",
+   "cost": 7.329999999999999e-05
+  },
+  {
+   "truth": "n1017",
+   "label": "n1017",
+   "cost": 7.72e-05
+  },
+  {
+   "truth": "n92",
+   "label": "n92",
+   "cost": 7.49e-05
+  },
+  {
+   "truth": "n92",
+   "label": "n92",
+   "cost": 8.61e-05
+  },
+  {
+   "truth": "n92",
+   "label": "n92",
+   "cost": 7.47e-05
+  },
+  {
+   "truth": "n92",
+   "label": "n92",
+   "cost": 0.0001018
+  },
+  {
+   "truth": "n92",
+   "label": "n92",
+   "cost": 7.01e-05
+  },
+  {
+   "truth": "n439",
+   "label": "n439",
+   "cost": 7.7e-05
+  },
+  {
+   "truth": "n439",
+   "label": "n439",
+   "cost": 8.499999999999999e-05
+  },
+  {
+   "truth": "n439",
+   "label": "n439",
+   "cost": 0.00010299999999999998
+  },
+  {
+   "truth": "n439",
+   "label": "n439",
+   "cost": 9.83e-05
+  },
+  {
+   "truth": "n439",
+   "label": "n439",
+   "cost": 8.14e-05
+  },
+  {
+   "truth": "n368",
+   "label": "n368",
+   "cost": 7.659999999999999e-05
+  },
+  {
+   "truth": "n368",
+   "label": "n368",
+   "cost": 8.2e-05
+  },
+  {
+   "truth": "n368",
+   "label": "n368",
+   "cost": 7.99e-05
+  },
+  {
+   "truth": "n368",
+   "label": "n368",
+   "cost": 7.97e-05
+  },
+  {
+   "truth": "n368",
+   "label": "n368",
+   "cost": 7.879999999999999e-05
+  },
+  {
+   "truth": "n787",
+   "label": "n787",
+   "cost": 0.0001314
+  },
+  {
+   "truth": "n787",
+   "label": "n787",
+   "cost": 0.0002025
+  },
+  {
+   "truth": "n787",
+   "label": "n787",
+   "cost": 8.66e-05
+  },
+  {
+   "truth": "n787",
+   "label": "n787",
+   "cost": 7.979999999999999e-05
+  },
+  {
+   "truth": "n787",
+   "label": "n74",
+   "cost": 0.0001301
+  },
+  {
+   "truth": "n816",
+   "label": "n816",
+   "cost": 6.969999999999999e-05
+  },
+  {
+   "truth": "n816",
+   "label": "n816",
+   "cost": 8.859999999999999e-05
+  },
+  {
+   "truth": "n816",
+   "label": "n816",
+   "cost": 8.13e-05
+  },
+  {
+   "truth": "n816",
+   "label": "n816",
+   "cost": 7.3e-05
+  },
+  {
+   "truth": "n816",
+   "label": "n816",
+   "cost": 7.04e-05
+  },
+  {
+   "truth": "n1348",
+   "label": "n1348",
+   "cost": 8.16e-05
+  },
+  {
+   "truth": "n1348",
+   "label": "n1348",
+   "cost": 7.560000000000001e-05
+  },
+  {
+   "truth": "n1348",
+   "label": "n1348",
+   "cost": 7.929999999999999e-05
+  },
+  {
+   "truth": "n1348",
+   "label": "n787",
+   "cost": 9.01e-05
+  },
+  {
+   "truth": "n1348",
+   "label": "n1348",
+   "cost": 7.77e-05
+  },
+  {
+   "truth": "n811",
+   "label": "n811",
+   "cost": 8.99e-05
+  },
+  {
+   "truth": "n811",
+   "label": "n530",
+   "cost": 7.89e-05
+  },
+  {
+   "truth": "n811",
+   "label": "n439",
+   "cost": 8.38e-05
+  },
+  {
+   "truth": "n811",
+   "label": "n530",
+   "cost": 0.0001203
+  },
+  {
+   "truth": "n811",
+   "label": "n530",
+   "cost": 0.0001276
+  },
+  {
+   "truth": "n890",
+   "label": "n890",
+   "cost": 0.0001036
+  },
+  {
+   "truth": "n890",
+   "label": "n890",
+   "cost": 8.879999999999999e-05
+  },
+  {
+   "truth": "n890",
+   "label": "n890",
+   "cost": 7.56e-05
+  },
+  {
+   "truth": "n890",
+   "label": "n890",
+   "cost": 7e-05
+  },
+  {
+   "truth": "n890",
+   "label": "n890",
+   "cost": 6.539999999999999e-05
+  },
+  {
+   "truth": "n507",
+   "label": "n507",
+   "cost": 9.889999999999999e-05
+  },
+  {
+   "truth": "n507",
+   "label": "n289",
+   "cost": 0.00013949999999999998
+  },
+  {
+   "truth": "n507",
+   "label": "n507",
+   "cost": 0.0001262
+  },
+  {
+   "truth": "n507",
+   "label": "n289",
+   "cost": 0.0001125
+  },
+  {
+   "truth": "n507",
+   "label": "n811",
+   "cost": 0.0002324
+  },
+  {
+   "truth": "n761",
+   "label": "n805",
+   "cost": 0.0001742
+  },
+  {
+   "truth": "n761",
+   "label": "n761",
+   "cost": 6.92e-05
+  },
+  {
+   "truth": "n761",
+   "label": "n761",
+   "cost": 6.54e-05
+  },
+  {
+   "truth": "n761",
+   "label": "n761",
+   "cost": 9.839999999999999e-05
+  },
+  {
+   "truth": "n761",
+   "label": "n761",
+   "cost": 7.29e-05
+  },
+  {
+   "truth": "n1171",
+   "label": "n1171",
+   "cost": 7.39e-05
+  },
+  {
+   "truth": "n1171",
+   "label": "n117",
+   "cost": 6.86e-05
+  },
+  {
+   "truth": "n1171",
+   "label": "n1171",
+   "cost": 0.00016199999999999998
+  },
+  {
+   "truth": "n1171",
+   "label": "n1171",
+   "cost": 7.93e-05
+  },
+  {
+   "truth": "n1171",
+   "label": "n5",
+   "cost": 0.00018669999999999998
+  },
+  {
+   "truth": "n311",
+   "label": "n918",
+   "cost": 7.58e-05
+  },
+  {
+   "truth": "n311",
+   "label": "n918",
+   "cost": 0.00017779999999999998
+  },
+  {
+   "truth": "n311",
+   "label": "n918",
+   "cost": 0.0001252
+  },
+  {
+   "truth": "n311",
+   "label": "n1186",
+   "cost": 0.00024029999999999999
+  },
+  {
+   "truth": "n311",
+   "label": "n918",
+   "cost": 0.0001454
+  },
+  {
+   "truth": "n530",
+   "label": "n530",
+   "cost": 9.219999999999999e-05
+  },
+  {
+   "truth": "n530",
+   "label": "n530",
+   "cost": 7.64e-05
+  },
+  {
+   "truth": "n530",
+   "label": "n530",
+   "cost": 9.19e-05
+  },
+  {
+   "truth": "n530",
+   "label": "n530",
+   "cost": 7.34e-05
+  },
+  {
+   "truth": "n530",
+   "label": "n530",
+   "cost": 8.33e-05
+  },
+  {
+   "truth": "n1971",
+   "label": "n1971",
+   "cost": 8.24e-05
+  },
+  {
+   "truth": "n1971",
+   "label": "n4",
+   "cost": 0.0001591
+  },
+  {
+   "truth": "n1971",
+   "label": "n1971",
+   "cost": 7.609999999999999e-05
+  },
+  {
+   "truth": "n1971",
+   "label": "n1971",
+   "cost": 7.599999999999999e-05
+  },
+  {
+   "truth": "n1971",
+   "label": "n1971",
+   "cost": 8.5e-05
+  },
+  {
+   "truth": "n800",
+   "label": "n800",
+   "cost": 7.78e-05
+  },
+  {
+   "truth": "n800",
+   "label": "n800",
+   "cost": 0.00015979999999999998
+  },
+  {
+   "truth": "n800",
+   "label": "n800",
+   "cost": 0.000103
+  },
+  {
+   "truth": "n800",
+   "label": "n800",
+   "cost": 0.00022459999999999998
+  },
+  {
+   "truth": "n800",
+   "label": "n800",
+   "cost": 7.28e-05
+  },
+  {
+   "truth": "n636",
+   "label": "n636",
+   "cost": 0.0001495
+  },
+  {
+   "truth": "n636",
+   "label": "n636",
+   "cost": 8.22e-05
+  },
+  {
+   "truth": "n636",
+   "label": "n1072",
+   "cost": 7.08e-05
+  },
+  {
+   "truth": "n636",
+   "label": "n636",
+   "cost": 0.0001041
+  },
+  {
+   "truth": "n636",
+   "label": "n636",
+   "cost": 0.000132
+  },
+  {
+   "truth": "n993",
+   "label": "n993",
+   "cost": 0.0001431
+  },
+  {
+   "truth": "n993",
+   "label": "n204",
+   "cost": 0.0002192
+  },
+  {
+   "truth": "n993",
+   "label": "n4",
+   "cost": 0.0001102
+  },
+  {
+   "truth": "n993",
+   "label": "n204",
+   "cost": 9.089999999999999e-05
+  },
+  {
+   "truth": "n993",
+   "label": "n204",
+   "cost": 0.0001117
+  },
+  {
+   "truth": "n82",
+   "label": "n82",
+   "cost": 7.199999999999999e-05
+  },
+  {
+   "truth": "n82",
+   "label": "n82",
+   "cost": 7.67e-05
+  },
+  {
+   "truth": "n82",
+   "label": "n82",
+   "cost": 6.91e-05
+  },
+  {
+   "truth": "n82",
+   "label": "n55",
+   "cost": 0.00010389999999999999
+  },
+  {
+   "truth": "n82",
+   "label": "n82",
+   "cost": 9.059999999999999e-05
+  },
+  {
+   "truth": "n977",
+   "label": "n977",
+   "cost": 7.769999999999999e-05
+  },
+  {
+   "truth": "n977",
+   "label": "n977",
+   "cost": 7.59e-05
+  },
+  {
+   "truth": "n977",
+   "label": "n977",
+   "cost": 9.51e-05
+  },
+  {
+   "truth": "n977",
+   "label": "n977",
+   "cost": 0.0006475999999999999
+  },
+  {
+   "truth": "n977",
+   "label": "n977",
+   "cost": 7.46e-05
+  },
+  {
+   "truth": "n748",
+   "label": "n810",
+   "cost": 0.0001958
+  },
+  {
+   "truth": "n748",
+   "label": "n748",
+   "cost": 0.0001194
+  },
+  {
+   "truth": "n748",
+   "label": "n748",
+   "cost": 7.49e-05
+  },
+  {
+   "truth": "n748",
+   "label": "n1409",
+   "cost": 0.0005154
+  },
+  {
+   "truth": "n748",
+   "label": "n748",
+   "cost": 9.94e-05
+  },
+  {
+   "truth": "n204",
+   "label": "n993",
+   "cost": 0.0001569
+  },
+  {
+   "truth": "n204",
+   "label": "n993",
+   "cost": 8.999999999999999e-05
+  },
+  {
+   "truth": "n204",
+   "label": "n993",
+   "cost": 0.0002455
+  },
+  {
+   "truth": "n204",
+   "label": "n204",
+   "cost": 0.00018649999999999998
+  },
+  {
+   "truth": "n204",
+   "label": "n204",
+   "cost": 0.00018609999999999997
+  },
+  {
+   "truth": "n216",
+   "label": "n216",
+   "cost": 6.51e-05
+  },
+  {
+   "truth": "n216",
+   "label": "n216",
+   "cost": 7.039999999999999e-05
+  },
+  {
+   "truth": "n216",
+   "label": "n216",
+   "cost": 6.49e-05
+  },
+  {
+   "truth": "n216",
+   "label": "n216",
+   "cost": 7.529999999999999e-05
+  },
+  {
+   "truth": "n216",
+   "label": "n216",
+   "cost": 7.13e-05
+  },
+  {
+   "truth": "n1164",
+   "label": "n1164",
+   "cost": 7.62e-05
+  },
+  {
+   "truth": "n1164",
+   "label": "n1164",
+   "cost": 7.329999999999999e-05
+  },
+  {
+   "truth": "n1164",
+   "label": "n1164",
+   "cost": 0.0001224
+  },
+  {
+   "truth": "n1164",
+   "label": "n1164",
+   "cost": 0.00012149999999999999
+  },
+  {
+   "truth": "n1164",
+   "label": "n1164",
+   "cost": 9.14e-05
+  },
+  {
+   "truth": "n653",
+   "label": "n653",
+   "cost": 0.00013299999999999998
+  },
+  {
+   "truth": "n653",
+   "label": "n653",
+   "cost": 8.170000000000001e-05
+  },
+  {
+   "truth": "n653",
+   "label": "n653",
+   "cost": 6.989999999999999e-05
+  },
+  {
+   "truth": "n653",
+   "label": "n653",
+   "cost": 7.29e-05
+  },
+  {
+   "truth": "n653",
+   "label": "n653",
+   "cost": 0.0001004
+  },
+  {
+   "truth": "n86",
+   "label": "n86",
+   "cost": 7.11e-05
+  },
+  {
+   "truth": "n86",
+   "label": "n86",
+   "cost": 6.759999999999999e-05
+  },
+  {
+   "truth": "n86",
+   "label": "n86",
+   "cost": 7.170000000000001e-05
+  },
+  {
+   "truth": "n86",
+   "label": "n86",
+   "cost": 7.23e-05
+  },
+  {
+   "truth": "n86",
+   "label": "n86",
+   "cost": 7.56e-05
+  },
+  {
+   "truth": "n918",
+   "label": "n918",
+   "cost": 0.0002504
+  },
+  {
+   "truth": "n918",
+   "label": "n918",
+   "cost": 0.00011869999999999998
+  },
+  {
+   "truth": "n918",
+   "label": "n918",
+   "cost": 7.78e-05
+  },
+  {
+   "truth": "n918",
+   "label": "n918",
+   "cost": 0.0005409
+  },
+  {
+   "truth": "n918",
+   "label": "n810",
+   "cost": 0.0001806
+  },
+  {
+   "truth": "n427",
+   "label": "n427",
+   "cost": 7.28e-05
+  },
+  {
+   "truth": "n427",
+   "label": "n427",
+   "cost": 9.04e-05
+  },
+  {
+   "truth": "n427",
+   "label": "n289",
+   "cost": 8.769999999999999e-05
+  },
+  {
+   "truth": "n427",
+   "label": "n427",
+   "cost": 7.33e-05
+  },
+  {
+   "truth": "n427",
+   "label": "n427",
+   "cost": 7.429999999999999e-05
+  },
+  {
+   "truth": "n1072",
+   "label": "n1072",
+   "cost": 7.319999999999999e-05
+  },
+  {
+   "truth": "n1072",
+   "label": "n1072",
+   "cost": 7.72e-05
+  },
+  {
+   "truth": "n1072",
+   "label": "n636",
+   "cost": 0.0001564
+  },
+  {
+   "truth": "n1072",
+   "label": "n1072",
+   "cost": 0.0005411999999999999
+  },
+  {
+   "truth": "n1072",
+   "label": "n1072",
+   "cost": 7.47e-05
+  },
+  {
+   "truth": "n209",
+   "label": "n209",
+   "cost": 7.73e-05
+  },
+  {
+   "truth": "n209",
+   "label": "n209",
+   "cost": 6.42e-05
+  },
+  {
+   "truth": "n209",
+   "label": "n209",
+   "cost": 0.00011439999999999999
+  },
+  {
+   "truth": "n209",
+   "label": "n209",
+   "cost": 7.6e-05
+  },
+  {
+   "truth": "n209",
+   "label": "n209",
+   "cost": 6.95e-05
+  },
+  {
+   "truth": "n1041",
+   "label": "n1041",
+   "cost": 7.49e-05
+  },
+  {
+   "truth": "n1041",
+   "label": "n1041",
+   "cost": 7.23e-05
+  },
+  {
+   "truth": "n1041",
+   "label": "n1041",
+   "cost": 7.69e-05
+  },
+  {
+   "truth": "n1041",
+   "label": "n1041",
+   "cost": 7.469999999999999e-05
+  },
+  {
+   "truth": "n1041",
+   "label": "n1041",
+   "cost": 8.19e-05
+  },
+  {
+   "truth": "n1163",
+   "label": "n1163",
+   "cost": 7.209999999999999e-05
+  },
+  {
+   "truth": "n1163",
+   "label": "n1163",
+   "cost": 6.79e-05
+  },
+  {
+   "truth": "n1163",
+   "label": "n1163",
+   "cost": 6.95e-05
+  },
+  {
+   "truth": "n1163",
+   "label": "n1163",
+   "cost": 7.18e-05
+  },
+  {
+   "truth": "n1163",
+   "label": "n4",
+   "cost": 0.00013
+  },
+  {
+   "truth": "n3780",
+   "label": "n3780",
+   "cost": 8.29e-05
+  },
+  {
+   "truth": "n3780",
+   "label": "n3780",
+   "cost": 8.429999999999999e-05
+  },
+  {
+   "truth": "n3780",
+   "label": "n3780",
+   "cost": 7.96e-05
+  },
+  {
+   "truth": "n3780",
+   "label": "n3780",
+   "cost": 7.8e-05
+  },
+  {
+   "truth": "n3780",
+   "label": "n3780",
+   "cost": 9.24e-05
+  },
+  {
+   "truth": "n1454",
+   "label": "n4",
+   "cost": 0.0001551
+  },
+  {
+   "truth": "n1454",
+   "label": "n1454",
+   "cost": 7.46e-05
+  },
+  {
+   "truth": "n1454",
+   "label": "n1454",
+   "cost": 9.429999999999999e-05
+  },
+  {
+   "truth": "n1454",
+   "label": "n1454",
+   "cost": 7.219999999999999e-05
+  },
+  {
+   "truth": "n1454",
+   "label": "n1454",
+   "cost": 7.78e-05
+  },
+  {
+   "truth": "n1988",
+   "label": "n1988",
+   "cost": 0.0001175
+  },
+  {
+   "truth": "n1988",
+   "label": "n1988",
+   "cost": 8.199999999999999e-05
+  },
+  {
+   "truth": "n1988",
+   "label": "n1988",
+   "cost": 7.89e-05
+  },
+  {
+   "truth": "n1988",
+   "label": "n1041",
+   "cost": 7.780000000000001e-05
+  },
+  {
+   "truth": "n1988",
+   "label": "n1988",
+   "cost": 7.95e-05
+  },
+  {
+   "truth": "n582",
+   "label": "n803",
+   "cost": 0.0002432
+  },
+  {
+   "truth": "n582",
+   "label": "n582",
+   "cost": 0.000166
+  },
+  {
+   "truth": "n582",
+   "label": "n582",
+   "cost": 8.64e-05
+  },
+  {
+   "truth": "n582",
+   "label": "n582",
+   "cost": 9.72e-05
+  },
+  {
+   "truth": "n582",
+   "label": "n803",
+   "cost": 0.0001116
+  },
+  {
+   "truth": "n758",
+   "label": "n758",
+   "cost": 7.989999999999999e-05
+  },
+  {
+   "truth": "n758",
+   "label": "n758",
+   "cost": 9.669999999999999e-05
+  },
+  {
+   "truth": "n758",
+   "label": "n758",
+   "cost": 7.9e-05
+  },
+  {
+   "truth": "n758",
+   "label": "n758",
+   "cost": 7.85e-05
+  },
+  {
+   "truth": "n758",
+   "label": "n758",
+   "cost": 7.919999999999999e-05
+  },
+  {
+   "truth": "n1563",
+   "label": "n1563",
+   "cost": 7.93e-05
+  },
+  {
+   "truth": "n1563",
+   "label": "n1563",
+   "cost": 9.269999999999999e-05
+  },
+  {
+   "truth": "n1563",
+   "label": "n1563",
+   "cost": 7.69e-05
+  },
+  {
+   "truth": "n1563",
+   "label": "n1563",
+   "cost": 7.66e-05
+  },
+  {
+   "truth": "n1563",
+   "label": "n1563",
+   "cost": 7.76e-05
+  },
+  {
+   "truth": "n1358",
+   "label": "n1358",
+   "cost": 8.26e-05
+  },
+  {
+   "truth": "n1358",
+   "label": "n1358",
+   "cost": 8.09e-05
+  },
+  {
+   "truth": "n1358",
+   "label": "n1358",
+   "cost": 8.089999999999999e-05
+  },
+  {
+   "truth": "n1358",
+   "label": "n1358",
+   "cost": 7.63e-05
+  },
+  {
+   "truth": "n1358",
+   "label": "n1358",
+   "cost": 8.41e-05
+  },
+  {
+   "truth": "n804",
+   "label": "n804",
+   "cost": 7.950000000000001e-05
+  },
+  {
+   "truth": "n804",
+   "label": "n804",
+   "cost": 8.979999999999999e-05
+  },
+  {
+   "truth": "n804",
+   "label": "n804",
+   "cost": 7.500000000000001e-05
+  },
+  {
+   "truth": "n804",
+   "label": "n804",
+   "cost": 7.24e-05
+  },
+  {
+   "truth": "n804",
+   "label": "n804",
+   "cost": 8.29e-05
+  },
+  {
+   "truth": "n1010",
+   "label": "n1010",
+   "cost": 8.219999999999999e-05
+  },
+  {
+   "truth": "n1010",
+   "label": "n1010",
+   "cost": 7.879999999999999e-05
+  },
+  {
+   "truth": "n1010",
+   "label": "n1010",
+   "cost": 0.0001083
+  },
+  {
+   "truth": "n1010",
+   "label": "n1010",
+   "cost": 8.23e-05
+  },
+  {
+   "truth": "n1010",
+   "label": "n1010",
+   "cost": 8.08e-05
+  },
+  {
+   "truth": "n569",
+   "label": "n569",
+   "cost": 7.429999999999999e-05
+  },
+  {
+   "truth": "n569",
+   "label": "n569",
+   "cost": 8.099999999999999e-05
+  },
+  {
+   "truth": "n569",
+   "label": "n569",
+   "cost": 7.549999999999999e-05
+  },
+  {
+   "truth": "n569",
+   "label": "n569",
+   "cost": 7.060000000000001e-05
+  },
+  {
+   "truth": "n569",
+   "label": "n569",
+   "cost": 8.219999999999999e-05
+  },
+  {
+   "truth": "n110",
+   "label": "n110",
+   "cost": 7.35e-05
+  },
+  {
+   "truth": "n110",
+   "label": "n110",
+   "cost": 8.669999999999999e-05
+  },
+  {
+   "truth": "n110",
+   "label": "n110",
+   "cost": 8.01e-05
+  },
+  {
+   "truth": "n110",
+   "label": "n110",
+   "cost": 8.01e-05
+  },
+  {
+   "truth": "n110",
+   "label": "n110",
+   "cost": 0.00031340000000000003
+  }
+ ]
+}
