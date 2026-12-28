@@ -1,0 +1,1 @@
+{"rules": true, "tau": 0.5, "drift": true, "theta_s2": 0.6, "theta_promote": 0.7, "n_min": 5, "min_hits": 1, "min_traffic": 20, "rule_precision": 0.7}

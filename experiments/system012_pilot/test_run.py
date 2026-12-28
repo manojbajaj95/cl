@@ -6,6 +6,7 @@ import pytest
 import analyze
 import data
 import run
+import v2
 from client import BudgetExceeded, Client, price, SAVANT, SNAP
 from skills import Memory, Skills, compile_rule, wilson_lower
 
@@ -29,7 +30,8 @@ def fake(endpoint, body):
             return completion(answer)
         state, options = json.loads(user), properties["category"]["enum"]
     title = state["product"]["title"]
-    seen = [c["correct_category"] for c in state.get("past_corrections", [])
+    past = state.get("past_corrections") or state.get("past_examples") or []
+    seen = [c.get("category") or c["correct_category"] for c in past
             if c["title"].split()[0] == title.split()[0]]
     guess = next((k for k, w in WORDS.items() if w in title), "nA")
     guess = seen[-1] if seen and seen[-1] in options else guess
@@ -183,3 +185,44 @@ def test_slice_is_disjoint_and_top_k():
     ids = [i["id"] for part in out.values() for i in part]
     assert len(ids) == len(set(ids)) == 15 + 6 + 30
     assert "n9" not in {i["label"] for i in out["exemplars"]}
+
+
+V2 = {"rules": True, "tau": 0.5, "drift": True, "theta_s2": 0.6, "theta_promote": 0.6, "n_min": 3, "min_hits": 1, "min_traffic": 5,
+      "rule_precision": 0.7}
+
+
+def test_v2_rules_save_cost_and_are_demoted_by_the_merge(setup):
+    models, stream, prepared, history = setup
+    base = v2.run_base(models, stream, prepared["taxonomy"])
+    evolving = run.run_evolving(models, stream, prepared["taxonomy"])
+    answers = v2.ours_answers(evolving, base)
+    assert answers["s1"] is evolving["s1"] and answers["s2"] is base["s2"]
+    ours = v2.route(models, stream, answers, prepared, history, V2)
+    no_s0 = v2.route(models, stream, answers, prepared, history, {**V2, "rules": False})
+    assert any(r["level"] == 0 for r in ours["records"][:300])
+    assert all(r["level"] > 0 for r in no_s0["records"]) and no_s0["calibration_cost"] == 0
+    assert any(e["event"] == "demote" and e["category"] == "nB" for e in ours["events"])
+    assert sum(r["cost"] for r in ours["records"]) < sum(r["cost"] for r in no_s0["records"])
+    late = [r for r in ours["records"][450:] if r["truth"] == "n_new"]
+    assert sum(r["pred"] == "n_new" for r in late) / len(late) > 0.8
+    frozen = run.run_frozen(models, stream, prepared["taxonomy"])
+    refresh = run.run_refresh(models, stream, prepared["taxonomy"])
+    summary = v2.summarize(stream, prepared, frozen, refresh, evolving, ours, no_s0, ours)
+    assert set(summary["kill_line"]["comparisons"]) == set(v2.BASELINES)
+    assert summary["verdict"] in ("GO", "NO-GO")
+
+
+def test_v2_memory_keeps_all_labels_oldest_first():
+    memory = v2.LabelMemory()
+    memory.add("red phone case", "n1")
+    memory.add("red phone case cover", "n2")
+    assert [r["category"] for r in memory.retrieve("red phone case cover")] == ["n1", "n2"]
+
+
+def test_v2_fresh_split_excludes_used_titles():
+    rows = [(i, {"TITLE": f"T{i}", "BRAND": "", "BULLET_POINTS": "", "BROWSE_NODE_ID": str(i % 3)})
+            for i in range(90)]
+    used = {f"t{i}" for i in range(60)}
+    fresh = v2.fresh_split(rows, used, {"n0", "n1"}, size=20)
+    assert {i["label"] for i in fresh} <= {"n0", "n1"}
+    assert len(fresh) == 20 and not {i["title"].lower() for i in fresh} & used

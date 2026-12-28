@@ -30,10 +30,10 @@ def product(item):
     return {"title": item["title"], "brand": item["brand"], "bullets": item["bullets"]}
 
 
-def payload(item, corrections):
+def payload(item, corrections, key="past_corrections"):
     state = {"product": product(item)}
     if corrections:
-        state["past_corrections"] = corrections
+        state[key] = corrections
     return state
 
 
@@ -42,6 +42,8 @@ def lines(taxonomy):
 
 
 class Models:
+    memory_key, memory_note = "past_corrections", MEMORY_NOTE
+
     def __init__(self, client, workers=WORKERS, s1_options="names"):
         self.client = client
         self.s1_options = s1_options
@@ -54,13 +56,13 @@ class Models:
         """System 1 is billed for every option token, so "names" drops descriptions not in `full`."""
         if self.s1_options == "names":
             taxonomy = {k: v if k in full else v.split(":")[0] for k, v in taxonomy.items()}
-        instructions = TASK + (MEMORY_NOTE if corrections else "") + (f"\n{guidance}" if guidance else "")
-        return self.client.snap(payload(item, list(corrections)), instructions, taxonomy)
+        instructions = TASK + (self.memory_note if corrections else "") + (f"\n{guidance}" if guidance else "")
+        return self.client.snap(payload(item, list(corrections), self.memory_key), instructions, taxonomy)
 
     def s2(self, item, taxonomy, corrections=(), sample=0):
-        system = TASK + (MEMORY_NOTE if corrections else "") + "\nCategories:\n" + lines(taxonomy)
+        system = TASK + (self.memory_note if corrections else "") + "\nCategories:\n" + lines(taxonomy)
         answer, cost = self.client.savant(
-            system, json.dumps(payload(item, list(corrections))),
+            system, json.dumps(payload(item, list(corrections), self.memory_key)),
             obj(category={"type": "string", "enum": sorted(taxonomy)}), sample)
         return {"label": answer and answer.get("category"), "cost": cost}
 

@@ -242,7 +242,7 @@ def summarize(stream, prepared, results):
     return summary
 
 
-def plot(summary, path):
+def plot(summary, path, extra_styles=None):
     fig, (top, middle, bottom) = plt.subplots(3, 1, figsize=(10, 12))
     styles = {"ours": ("System 2/1/0", "C3", 2.2), "s2_only": ("S2 only", "C0", 1.2),
               "s1_only": ("S1 only", "C1", 1.2), "s0_only": ("S0 only", "C7", 1.0),
@@ -250,7 +250,7 @@ def plot(summary, path):
               "fallback_plain": ("plain fallback (equal cost)", "C5", 1.0),
               "evolving_prompt": ("S2-maintained S1 prompt", "C4", 1.2),
               "fallback_memory": ("post hoc: fallback + correction memory", "C6", 1.4)}
-    for name, (label, colour, width) in styles.items():
+    for name, (label, colour, width) in {**styles, **(extra_styles or {})}.items():
         if name in summary["_series"]:
             y = rolling(np.array(summary["_series"][name]))
             top.plot(np.arange(len(y)) + WINDOW, y, color=colour, lw=width, label=label)
