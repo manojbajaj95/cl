@@ -193,6 +193,11 @@ def summarize(stream, prepared, results):
         fallback["fallback_plain"] = Fallback(frozen["s1"], frozen["s2"], truth, 0.0)
         arms["s2_only_plain"] = single(frozen["s2"], truth, 0.0, 2)
         arms["s1_only_plain"] = single(frozen["s1"], truth, 0.0, 1)
+    if "memory" in results:
+        m = results["memory"]
+        fallback["fallback_memory"] = Fallback(m["s1"], m["s2"], truth, m["extra_cost"])
+        arms["s2_only_memory"] = single(m["s2"], truth, m["extra_cost"], 2)
+        arms["s1_only_memory"] = single(m["s1"], truth, m["extra_cost"], 1)
     budget = arm.cost_per_item
     matched = {name: f.at(budget) for name, f in fallback.items()}
     arms.update({k: v for k, v in matched.items() if v is not None})
@@ -243,7 +248,8 @@ def plot(summary, path):
               "s1_only": ("S1 only", "C1", 1.2), "s0_only": ("S0 only", "C7", 1.0),
               "fallback_refresh": ("confidence fallback (equal cost)", "C2", 1.4),
               "fallback_plain": ("plain fallback (equal cost)", "C5", 1.0),
-              "evolving_prompt": ("S2-maintained S1 prompt", "C4", 1.2)}
+              "evolving_prompt": ("S2-maintained S1 prompt", "C4", 1.2),
+              "fallback_memory": ("post hoc: fallback + correction memory", "C6", 1.4)}
     for name, (label, colour, width) in styles.items():
         if name in summary["_series"]:
             y = rolling(np.array(summary["_series"][name]))
@@ -280,8 +286,13 @@ def main(name="test", s1_options="names"):
     stream = run.load_stream(slice_, config, name)
     out = run.RESULTS / f"{name}_{s1_options}"
     results = {p: json.loads((out / f"{p}.json").read_text())
-               for p in ("refresh", "evolving", "ours", "frozen") if (out / f"{p}.json").exists()}
+               for p in ("refresh", "evolving", "ours", "frozen", "memory", "ours_norewrite") if (out / f"{p}.json").exists()}
     summary = summarize(stream, prepared, results)
+    if "ours_norewrite" in results:
+        post_hoc = summarize(stream, prepared, {**results, "ours": results["ours_norewrite"]})
+        summary["post_hoc_no_rewrite"] = {
+            "arm": post_hoc["arms"]["ours"], "comparisons": post_hoc["kill_line"]["comparisons"],
+            "share_by_level": post_hoc["ours"]["share_by_level"]}
     plot(summary, out / "plot.png")
     with (out / "items.jsonl").open("w") as f:
         for t, (item, truth) in enumerate(zip(stream.items, stream.truth)):

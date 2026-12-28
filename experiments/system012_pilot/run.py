@@ -1,7 +1,8 @@
 """Stream runner: baselines and the closed-loop System 2/1/0 router.
 
 Stages: `prepare` (category descriptions, System 2 calibration, initial System 0 rules),
-then `run --stream dev|test --arms refresh evolving ours frozen`.
+then `run --stream dev|test --arms refresh evolving ours frozen`
+(`memory` is a post-hoc ablation).
 """
 import argparse
 import collections
@@ -199,6 +200,31 @@ def run_refresh(models, stream, base):
     return {"s1": s1, "s2": s2, "extra_cost": categories.cost}
 
 
+def run_memory(models, stream, base):
+    """Post-hoc ablation: run_refresh plus the router's correction memory, with no routing state."""
+    categories = NewCategories(models, stream, base)
+    memory, s1, s2 = Memory(), [], []
+    for block in stream.blocks():
+        taxonomy = dict(categories.taxonomy)
+        memory.fit()
+
+        def both(t):
+            item = stream.items[t]
+            corrections = memory.retrieve(item["title"])
+            return (models.s1(item, taxonomy, corrections=corrections),
+                    models.s2(item, taxonomy, corrections))
+        for a, b in models.map(both, block):
+            s1.append(a)
+            s2.append(b)
+        revealed = stream.revealed_after(block)
+        categories.add(revealed)
+        for t in revealed:
+            truth = stream.truth[t]
+            if truth not in categories.base or {s1[t]["label"], s2[t]["label"]} != {truth}:
+                memory.add(stream.items[t]["title"], truth)
+    return {"s1": s1, "s2": s2, "extra_cost": categories.cost}
+
+
 def run_evolving(models, stream, base):
     """System 1 under a single System 2-maintained prompt, updated after failures."""
     categories = NewCategories(models, stream, base)
@@ -368,7 +394,8 @@ class Router:
             touched = self.score_labels(revealed)
             touched |= {x for i, a, b in self.ambiguous for x in (a, b)
                         if x in self.taxonomy and any(i is self.stream.items[t] for t in block)}
-            self.rewrite(block.stop, touched)
+            if self.params.get("rewrite", True):
+                self.rewrite(block.stop, touched)
             for c in sorted(touched):
                 if c in self.rules and not self.compile(block.stop, c):
                     del self.rules[c]
@@ -435,7 +462,8 @@ def main():
                     result = Router(models, stream, prepared, history, params).run()
                     result["params"] = params
                 else:
-                    run = {"refresh": run_refresh, "evolving": run_evolving, "frozen": run_frozen}[arm]
+                    run = {"refresh": run_refresh, "evolving": run_evolving, "frozen": run_frozen,
+                           "memory": run_memory}[arm]
                     result = run(models, stream, prepared["taxonomy"])
                 dump(out / f"{arm}{args.tag}.json", result)
                 print(f"{arm}{args.tag} done; total spend ${client.spent:.3f}", flush=True)

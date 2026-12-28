@@ -92,8 +92,12 @@ def test_baselines_and_analysis(setup, tmp_path):
     assert not any(p["label"] == "n_new" for p in frozen["s2"])
     assert "n_new" not in prepared["taxonomy"]
     assert evolving["prompts"]
+    memory = run.run_memory(models, stream, prepared["taxonomy"])
+    late = [t for t in range(450, 600) if stream.truth[t] == "n_new"]
+    assert sum(memory["s2"][t]["label"] == "n_new" for t in late) / len(late) > 0.8
     summary = analyze.summarize(stream, prepared, {
-        "frozen": frozen, "refresh": refresh, "evolving": evolving, "ours": ours})
+        "frozen": frozen, "refresh": refresh, "evolving": evolving, "ours": ours, "memory": memory})
+    assert "fallback_memory" in summary["kill_line"]["comparisons"]
     assert set(summary["arms"]) >= {"ours", "s2_only", "s1_only", "s0_only", "fallback_plain",
                                     "fallback_refresh", "hindsight_fixed", "evolving_prompt"}
     assert summary["verdict"] in ("GO", "NO-GO")
