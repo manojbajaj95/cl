@@ -1,0 +1,1 @@
+{"arms":["full_s210","static_3tier","no_s0","top_down_s210","plain_fallback"],"cap":5.5,"lag":25,"n":3000,"seed":42,"shocks":[1000,1750,2400],"slices":["billing","incidents","access","data_ops"],"spend_usd":0.65883624,"unreconciled_reservations_usd":0.00101392,"warmup":200,"worst_case_usd":1.42768928}

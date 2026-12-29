@@ -1,0 +1,1 @@
+{"event":"prompt_update","guidance":"Route authorized record processing with oncall auth, critical latency, record.v1, verifiedtrue to priority_page; route sign-in email or account credential changes to identity_review.","revision":1,"t":100}

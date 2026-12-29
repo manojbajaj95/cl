@@ -1,0 +1,102 @@
+{
+  "n_items": 3000,
+  "shocks": [
+    1000,
+    1750,
+    2400
+  ],
+  "total_subq_spend_usd": 0.65883624,
+  "unreconciled_reservations_usd": 0.00101392,
+  "arms": {
+    "full_s210": {
+      "accuracy_pct": 80.6667,
+      "cost_per_1k_usd": 0.194946,
+      "recovery_items": [
+        50,
+        155,
+        50
+      ],
+      "tier_load_pct": {
+        "S0": 0.2,
+        "S1": 21.9333,
+        "S2": 77.8667
+      }
+    },
+    "static_3tier": {
+      "accuracy_pct": 77.2333,
+      "cost_per_1k_usd": 0.06218,
+      "recovery_items": [
+        50,
+        154,
+        50
+      ],
+      "tier_load_pct": {
+        "S0": 10.3667,
+        "S1": 68.9333,
+        "S2": 20.7
+      }
+    },
+    "no_s0": {
+      "accuracy_pct": 80.8,
+      "cost_per_1k_usd": 0.08099,
+      "recovery_items": [
+        50,
+        396,
+        50
+      ],
+      "tier_load_pct": {
+        "S0": 0.0,
+        "S1": 82.0333,
+        "S2": 17.9667
+      }
+    },
+    "top_down_s210": {
+      "accuracy_pct": 80.0333,
+      "cost_per_1k_usd": 0.200737,
+      "recovery_items": [
+        50,
+        155,
+        50
+      ],
+      "tier_load_pct": {
+        "S0": 0.2,
+        "S1": 21.2333,
+        "S2": 78.5667
+      }
+    },
+    "plain_fallback": {
+      "accuracy_pct": 85.2333,
+      "cost_per_1k_usd": 0.096027,
+      "recovery_items": [
+        50,
+        435,
+        50
+      ],
+      "tier_load_pct": {
+        "S0": 0.0,
+        "S1": 77.8667,
+        "S2": 22.1333
+      }
+    }
+  },
+  "verdict": {
+    "status": "NO-GO",
+    "tier_load_pass": false,
+    "primary_comparisons": {
+      "static_3tier": {
+        "accuracy_delta": 0.03433333333333333,
+        "cost_ratio": 3.1351858306620017,
+        "accuracy_path": false,
+        "cost_path": false
+      },
+      "no_s0": {
+        "accuracy_delta": -0.0013333333333334085,
+        "cost_ratio": 2.4070364978765038,
+        "accuracy_path": false,
+        "cost_path": false
+      }
+    }
+  },
+  "profile": "calibrated_v2",
+  "additional_subq_spend_usd": 0.0
+}

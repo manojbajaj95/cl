@@ -1,0 +1,10 @@
+{"event":"prompt_update","guidance":"Route authorized record processing with oncall auth, critical latency, record.v1, verifiedtrue to priority_page; route sign-in email or account credential changes to identity_review.","revision":1,"t":100}
+{"event":"promote","slice":"incidents","t":756,"tier":1}
+{"event":"freeze_rule","rules":[{"guards":[["payload_schema","record.v2"],["auth_scope","oncall"],["region","us"],["latency_tier","critical"],["authorized",true]],"id_key":null,"label":"priority_page","prefix":null}],"slice":"incidents","t":1301}
+{"event":"promote","slice":"billing","t":1873,"tier":1}
+{"event":"freeze_rule","rules":[{"guards":[["payload_schema","event.v2"],["auth_scope","write"]],"id_key":"reference","label":"invoice_ingest","prefix":"hookbill"}],"slice":"billing","t":1982}
+{"event":"global_audit_boost","t":2192}
+{"event":"demote","slice":"billing","source":"gold","t":2192,"tier":2}
+{"event":"promote","slice":"billing","t":2405,"tier":1}
+{"event":"freeze_rule","rules":[{"guards":[["payload_schema","event.v2"],["auth_scope","write"]],"id_key":"reference","label":"invoice_ingest","prefix":"hookbill"}],"slice":"billing","t":2490}
+{"event":"promote","rules":[{"guards":[["payload_schema","event.v2"],["auth_scope","write"]],"id_key":"reference","label":"invoice_ingest","prefix":"hookbill"}],"slice":"billing","t":2948,"tier":0}
