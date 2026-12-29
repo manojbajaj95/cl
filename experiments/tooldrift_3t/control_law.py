@@ -16,6 +16,19 @@ A_MIN = .75
 HORIZON = 500
 
 
+@dataclass(frozen=True)
+class GateProfile:
+    teacher_gold_min: float = A_MIN
+    rule_alpha: float = ALPHA
+    rule_precision_min: float = .97
+    rule_false_positive_max: float = .01
+    rule_min_fires: int = 0
+
+
+PREREGISTERED = GateProfile()
+CALIBRATED_V2 = GateProfile(.60, .10, .90, .02, 20)
+
+
 @dataclass
 class Bernoulli:
     positive: int = 0
@@ -143,9 +156,10 @@ class Candidate:
         else:
             self.false_positive.add(fired)
 
-    def passes(self, alpha=ALPHA):
-        return (self.precision.lower(alpha) >= .97 and self.recall.mean >= .15
-                and self.false_positive.upper(alpha) <= .01)
+    def passes(self, alpha=ALPHA, profile=PREREGISTERED):
+        return (self.precision.total >= profile.rule_min_fires
+                and self.precision.lower(alpha) >= profile.rule_precision_min and self.recall.mean >= .15
+                and self.false_positive.upper(alpha) <= profile.rule_false_positive_max)
 
 
 @dataclass
@@ -174,9 +188,8 @@ class Slice:
     def alpha(self):
         return ALPHA / (self.episode * (self.episode + 1))
 
-    @property
-    def rule_alpha(self):
-        return ALPHA / (self.rule_episode * (self.rule_episode + 1))
+    def rule_alpha(self, profile=PREREGISTERED):
+        return profile.rule_alpha / (self.rule_episode * (self.rule_episode + 1))
 
     def can_promote_s1(self, teacher_gold_pass, c2, c1, maintenance):
         return (self.tier == 2 and not self.cooldown and self.student_errors.total >= 15

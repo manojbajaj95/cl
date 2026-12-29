@@ -178,6 +178,9 @@ def analyze(out_dir, draw=True):
                                                  for i, share in enumerate(m["tier_load"])}}
                         for name, m in metrics.items()},
                "verdict": verdict}
+    if "profile" in plan:
+        summary["profile"] = plan["profile"]
+        summary["additional_subq_spend_usd"] = plan["additional_subq_spend_usd"]
     (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     if draw:
         plot(out, series, metrics, cuts)

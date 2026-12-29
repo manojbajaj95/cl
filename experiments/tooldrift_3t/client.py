@@ -24,6 +24,10 @@ class BudgetExceeded(RuntimeError):
     pass
 
 
+class CacheMiss(RuntimeError):
+    pass
+
+
 def encode(value):
     return json.dumps(value, sort_keys=True, separators=(",", ":"))
 
@@ -67,18 +71,19 @@ def savant_body(system, user, schema, max_tokens):
 
 
 class Client:
-    def __init__(self, cache_path, cap=MAX_CAP, transport=None):
+    def __init__(self, cache_path, cap=MAX_CAP, transport=None, cache_only=False):
         if not 0 <= cap <= MAX_CAP:
             raise ValueError(f"cap must be between $0 and ${MAX_CAP:.2f}")
         self.path = Path(cache_path)
         self.cap = round(cap * 10**9)
         self.transport = transport or self._http
+        self.cache_only = cache_only
         self.lock = threading.Lock()
         self.halted = False
         self.retry_after = 0.
 
     def __enter__(self):
-        self.file = self.path.open("a+")
+        self.file = self.path.open("r" if self.cache_only else "a+")
         try:
             fcntl.flock(self.file, fcntl.LOCK_EX | fcntl.LOCK_NB)
             self.file.seek(0)
@@ -139,6 +144,8 @@ class Client:
         with self.lock:
             if key in self.cache:
                 return self.cache[key]
+            if self.cache_only:
+                raise CacheMiss(f"required {endpoint} request not in settled ledger; no call made")
             if self.halted or key in self.pending:
                 raise BudgetExceeded("unsettled request in ledger; refusing to potentially rebill")
             reserve = reservation(endpoint, body)

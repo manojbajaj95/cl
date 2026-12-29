@@ -6,8 +6,8 @@ import pytest
 
 from . import benchmark as bench
 from .analyze import analyze, decide, recover, wilson
-from .client import BudgetExceeded, Client, encode, obj
-from .control_law import Bernoulli, Candidate, Cusum, Slice, synthesize
+from .client import BudgetExceeded, CacheMiss, Client, encode, obj
+from .control_law import CALIBRATED_V2, Bernoulli, Candidate, Cusum, Slice, synthesize
 from .run import ARMS, PRIMARY, Arm, MAINTAIN, run, warmup, worst_case
 
 
@@ -120,6 +120,24 @@ def test_rule_uses_only_post_freeze_evidence_and_guarded_fields():
     assert candidate.precision.positive == 300 and candidate.precision.total == 301
 
 
+def test_calibrated_gate_keeps_validation_held_out():
+    rows = list(bench.generate(500))
+    good = next(i.request for i in rows if i.gold == "invoice_ingest")
+    other = next(i.request for i in rows if i.gold == "shipment_ingest")
+    rule = synthesize("invoice_ingest", [good] * 3)
+    candidate = Candidate(0, (rule,), 100)
+    alpha = Slice().rule_alpha(CALIBRATED_V2)
+    for t in range(101):
+        candidate.observe(t, good, "invoice_ingest")
+    assert not candidate.passes(alpha, CALIBRATED_V2)
+    for t in range(101, 141):
+        candidate.observe(t, good, "invoice_ingest")
+    for t in range(141, 341):
+        candidate.observe(t, other, "shipment_ingest")
+    assert candidate.passes(alpha, CALIBRATED_V2)
+    assert not candidate.passes()
+
+
 def response(data):
     return {"usage": {"prompt_tokens": 410, "completion_tokens": 20},
             "choices": [{"message": {"content": json.dumps(data)}}]}
@@ -144,6 +162,12 @@ def test_client_charges_list_price_caches_and_fails_closed(tmp_path):
     with Client(p, cap=.002, transport=transport) as client:
         assert client.savant(*args) == (result, cost)
     assert len(calls) == 1
+    cached_bytes = p.read_bytes()
+    with Client(p, cap=cost, transport=transport, cache_only=True) as client:
+        assert client.savant(*args) == (result, cost)
+        with pytest.raises(CacheMiss, match="no call made"):
+            client.savant("system", "uncached", args[2])
+    assert p.read_bytes() == cached_bytes and len(calls) == 1
     with Client(tmp_path / "zero.jsonl", cap=0, transport=transport) as client:
         with pytest.raises(BudgetExceeded, match="exceed"):
             client.savant(*args)
@@ -214,6 +238,13 @@ def test_default_preflight_and_five_arm_offline_run(tmp_path):
     assert (target / "summary.json").exists()
     count = len(calls)
     assert run(n, 5.5, ARMS, target, cache, transport=transport)["spend_usd"] == plan["spend_usd"]
+    assert len(calls) == count
+    v2_dir = tmp_path / "v2"
+    with pytest.raises(ValueError, match="at most"):
+        run(n, 5.5, ARMS, v2_dir, cache, calibrated_v2=True, cache_only=True)
+    v2 = run(n, plan["spend_usd"], ARMS, v2_dir, cache, calibrated_v2=True, cache_only=True)
+    assert v2["additional_subq_spend_usd"] == 0 and v2["profile"] == "calibrated_v2"
+    assert analyze(v2_dir, draw=False)["plan"]["cache_only"]
     assert len(calls) == count
     (target / "full_s210.jsonl").write_text("")
     with pytest.raises(ValueError, match="incomplete"):

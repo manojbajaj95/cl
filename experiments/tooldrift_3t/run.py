@@ -10,7 +10,8 @@ import random
 from . import benchmark as bench
 from .client import (Client, MAX_CAP, SAVANT_MAX_TOKENS, SYNTHESIS_MAX_TOKENS,
                      encode, obj, request_key, reservation, savant_body, snap_body)
-from .control_law import ALPHA, A_MIN, BOOST, Bernoulli, Candidate, Cusum, Slice, synthesize
+from .control_law import (ALPHA, BOOST, CALIBRATED_V2, PREREGISTERED, Bernoulli, Candidate,
+                          Cusum, Slice, synthesize)
 
 ARMS = ("full_s210", "static_3tier", "no_s0", "top_down_s210", "plain_fallback")
 PRIMARY = ARMS[:3]
@@ -98,11 +99,12 @@ class Observation:
 
 
 class Arm:
-    def __init__(self, name, client, prep, seed, event):
+    def __init__(self, name, client, prep, seed, event, profile=PREREGISTERED):
         self.name = name
         self.client = client
         self.prep = prep
         self.event = event
+        self.profile = profile
         self.adaptive = name in ("full_s210", "top_down_s210")
         self.static = name == "static_3tier"
         self.top = name == "top_down_s210"
@@ -154,7 +156,7 @@ class Arm:
                 obs.teacher, cost = self.classify(item.request)
                 costs["gold_screen_s2"] += cost
             self.teacher_gold.add(obs.teacher == gold)
-            self.teacher_gold_pass = self.teacher_gold.lower(ALPHA) >= A_MIN
+            self.teacher_gold_pass = self.teacher_gold.lower(ALPHA) >= self.profile.teacher_gold_min
         reference = gold or obs.teacher
         if reference is not None:
             wrong = [x for x in (obs.student, obs.teacher) if x is not None and x != reference]
@@ -244,7 +246,7 @@ class Arm:
                 state.promote(1, state.student_errors.mean, state.student_errors.mean)
                 self.log("promote", tier=1, slice=bench.SLICES[k])
             if state.tier == 1 and not state.cooldown and state.candidate is not None:
-                if state.candidate.passes(state.rule_alpha):
+                if state.candidate.passes(state.rule_alpha(self.profile), self.profile):
                     error = 1 - state.candidate.precision.mean
                     state.promote(0, error, error)
                     self.log("promote", tier=0, slice=bench.SLICES[k],
@@ -352,49 +354,67 @@ class Arm:
 
 
 def run(n, cap, arms, out_dir, cache, seed=42, dry_run=False, transport=None, workers=1,
-        hold_unsettled=False):
+        hold_unsettled=False, calibrated_v2=False, cache_only=False):
     if not 0 <= cap <= MAX_CAP:
         raise ValueError("invalid cap")
     if not arms or len(set(arms)) != len(arms) or set(arms) - set(ARMS):
         raise ValueError("supply distinct, known arms")
     if workers < 1:
         raise ValueError("workers must be positive")
+    if cache_only and hold_unsettled:
+        raise ValueError("a cache-only ledger must remain read-only")
+    profile = CALIBRATED_V2 if calibrated_v2 else PREREGISTERED
     items = list(bench.generate(n, seed, LAG))
     ceiling = worst_case(items, arms)
-    if (dry_run or not Path(cache).exists()) and ceiling > cap:
+    if not cache_only and (dry_run or not Path(cache).exists()) and ceiling > cap:
         raise ValueError(f"planned ceiling ${ceiling:.3f} exceeds cap ${cap:.2f}; reduce --n-items or arms")
     plan = {"n": n, "seed": seed, "lag": LAG, "shocks": bench.shocks(n), "arms": list(arms),
             "cap": cap, "worst_case_usd": ceiling, "warmup": warmup(n), "slices": bench.SLICES}
-    if dry_run:
+    if calibrated_v2:
+        plan["profile"] = "calibrated_v2"
+        plan["gate"] = asdict(profile)
+    if dry_run and not cache_only:
         return plan
     out_dir = Path(out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    with Client(cache, cap, transport) as client, ThreadPoolExecutor(max_workers=workers) as pool:
+    if not dry_run:
+        out_dir.mkdir(parents=True, exist_ok=True)
+    with Client(cache, cap, transport, cache_only=cache_only) as client, ThreadPoolExecutor(max_workers=workers) as pool:
         if client.pending:
             if not hold_unsettled:
                 raise ValueError("unsettled cache ledger; reconcile before more calls")
             client.hold_unsettled()
         manifest = out_dir / "plan.json"
         prior = json.loads(manifest.read_text()) if manifest.exists() else {}
-        identity = ("n", "seed", "lag", "shocks", "warmup", "slices")
-        if prior and any(encode(prior.get(key)) != encode(plan[key]) for key in identity):
-            raise ValueError("existing results use a different benchmark stream")
+        identity = ("n", "seed", "lag", "shocks", "warmup", "slices", "profile", "gate")
+        if prior and any(encode(prior.get(key)) != encode(plan.get(key)) for key in identity):
+            raise ValueError("existing results use a different benchmark stream or gate profile")
         prior_arms = prior["arms"] if "spend_usd" in prior else []
         appending = bool(prior_arms and set(prior_arms).isdisjoint(arms))
         if appending:
             plan["arms"] = prior_arms + list(arms)
         elif prior_arms and set(prior_arms) != set(arms):
             raise ValueError("append disjoint arms or replay all existing arms")
-        plan["worst_case_usd"] = (client.spent + client.held) / 10**9 + worst_case(items, arms, client.cache)
+        baseline = client.spent
+        if calibrated_v2:
+            baseline = round(prior.get("cache_spend_before_usd", client.spent / 10**9) * 10**9)
+            if client.cap > baseline + 10**9:
+                raise ValueError("calibrated replay may reserve at most $1.00 above its initial settled ledger")
+            plan["cache_spend_before_usd"] = baseline / 10**9
+        if cache_only:
+            plan["cache_only"] = True
+        reserve = 0. if cache_only else worst_case(items, arms, client.cache)
+        plan["worst_case_usd"] = (client.spent + client.held) / 10**9 + reserve
         if plan["worst_case_usd"] > cap:
             raise ValueError(f"planned ceiling ${plan['worst_case_usd']:.3f} exceeds cap ${cap:.2f}; reduce --n-items or arms")
+        if dry_run:
+            return plan
         if not appending:
             manifest.write_text(encode(plan) + "\n")
         if workers > 1:
             client.prefetch(pool, (teacher_call(item) for item in items))
         for name in arms:
             with (out_dir / f"{name}.jsonl").open("w") as rows, (out_dir / f"{name}.events.jsonl").open("w") as events:
-                arm = Arm(name, client, warmup(n), seed, lambda row: events.write(encode(row) + "\n"))
+                arm = Arm(name, client, warmup(n), seed, lambda row: events.write(encode(row) + "\n"), profile)
                 next_batch = 0
                 for item in items:
                     costs = None
@@ -406,6 +426,8 @@ def run(n, cap, arms, out_dir, cache, seed=42, dry_run=False, transport=None, wo
                     rows.write(encode(arm.step(item, costs)) + "\n")
         plan["spend_usd"] = client.spent / 10**9
         plan["unreconciled_reservations_usd"] = client.held / 10**9
+        if calibrated_v2:
+            plan["additional_subq_spend_usd"] = (client.spent - baseline) / 10**9
         manifest.write_text(encode(plan) + "\n")
     return plan
 
@@ -420,12 +442,15 @@ def main():
     parser.add_argument("--cache", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--calibrated-v2", action="store_true", help="use the exploratory calibrated gate profile")
+    parser.add_argument("--cache-only", action="store_true", help="reject cache misses without contacting SubQ")
     parser.add_argument("--hold-unsettled", action="store_true",
                         help="permanently retain unresolved previous reservations before a deliberate replay")
     args = parser.parse_args()
     print(encode(run(args.n_items, args.cap, args.arms, args.out_dir,
                      args.cache or args.out_dir / "subq-cache.jsonl", args.seed, args.dry_run,
-                     workers=args.workers, hold_unsettled=args.hold_unsettled)))
+                     workers=args.workers, hold_unsettled=args.hold_unsettled,
+                     calibrated_v2=args.calibrated_v2, cache_only=args.cache_only)))
 
 
 if __name__ == "__main__":
